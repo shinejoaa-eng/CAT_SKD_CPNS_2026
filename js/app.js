@@ -917,7 +917,6 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       const overallBadge = document.getElementById("result-overall-badge");
       const overallDesc = document.getElementById("result-overall-desc");
 
-      // Semua nilai ambang di aplikasi adalah target latihan; aplikasi tidak menetapkan kelulusan resmi.
       const thresholdName = "target latihan proporsional";
       if (passAll) {
         overallBadge.className = "inline-flex items-center gap-2 px-4 py-2 rounded-xl font-extrabold text-base sm:text-lg bg-emerald-100 text-emerald-900 border border-emerald-300";
