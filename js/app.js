@@ -162,17 +162,6 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       }
     }
 
-    // ==================== STATIC QUESTION BANK ====================
-    // Bank statis 330 soal bersama untuk seluruh sesi. Pemilihan soal dilakukan acak saat runtime.
-    // Audit revisi: dua soal verbal analogi diganti menjadi penalaran induktif; rasionalisasi numerik yang keliru diperbaiki; opsi tetap diacak saat runtime.
-    // ================================================================
-    // BANK SOAL — EDIT BAGIAN INI UNTUK MENAMBAH / MENGUBAH SOAL
-    // Struktur setiap soal:
-    // uid, subtest, category, question, options, correctIndex,
-    // optionScores (khusus TKP), dan explanation.
-    // PG: correctIndex adalah indeks jawaban benar (dimulai dari 0).
-    // TKP: optionScores berisi skor untuk setiap opsi (1 sampai 5).
-    // Pastikan jumlah options dan optionScores tetap konsisten.
     const MASTER_TWK_POOL = QUESTION_BANK.TWK;
     const MASTER_TIU_POOL = QUESTION_BANK.TIU;
     const MASTER_TKP_POOL = QUESTION_BANK.TKP;
