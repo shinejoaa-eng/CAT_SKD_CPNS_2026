@@ -107,7 +107,7 @@
     }
 
     #question-figure svg, #question-figure img {
-      max-width: 100%;
+      max-width: 110%;
       height: auto;
       overflow: visible !important;
       flex: 0 0 auto;
@@ -115,7 +115,7 @@
     }
 
     #options-container svg {
-      max-width: 100%;
+      max-width: 110%;
       height: auto;
       overflow: visible !important;
       display: block;
@@ -124,7 +124,7 @@
 
     #question-figure svg, #options-container svg {
       overflow: visible !important;
-      max-width: 100%;
+      max-width: 110%;
       height: auto;
       display: block;
       flex: 0 0 auto;
@@ -144,7 +144,7 @@
       padding: 6px;
     }
     #options-container .option-visual svg {
-      width: 100% !important;
+      width: 110% !important;
       max-width: 150px !important;
       height: auto !important;
       overflow: visible !important;
