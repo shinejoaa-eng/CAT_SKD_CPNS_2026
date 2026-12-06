@@ -2052,12 +2052,12 @@ const QUESTION_BANK = {
             "uid": "TIU-REBUILD-004",
             "subtest": "TIU",
             "category": "Verbal — Analitis",
-            "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pemeriksaan. P berada tepat sebelum S, Q berada tepat setelah S, T berada tepat setelah Q, dan R menempati posisi terakhir. Urutan yang memenuhi seluruh ketentuan adalah …",
+            "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pemeriksaan. P berada tepat di bilangan bulat ketiga, Q berada di faktor kedua dari 52, T berada di akar dari 16, dan R menempati salah satu posisi ganjil dengan S yang tidak didahului berkas manapun. Urutan yang memenuhi seluruh ketentuan adalah …",
             "options": [
                 "P–S–Q–R–T",
                 "T–P–S–Q–R",
                 "P–T–S–Q–R",
-                "P–S–Q–T–R",
+                "S–Q–P–T–R",
                 "S–Q–T–P–R"
             ],
             "correctIndex": 3,
@@ -2068,7 +2068,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "P harus langsung diikuti S, kemudian Q, lalu T. Karena R wajib berada di posisi terakhir, rangkaian yang memenuhi semua syarat hanya P–S–Q–T–R. Pemeriksaan perlu memperhatikan hubungan posisi langsung, bukan sekadar urutan relatif."
+            "explanation": "S berada di posisi pertama, Q di posisi kedua karena faktor kedua dari 52 adalah 2, P di posisi ketiga, T di posisi keempat karena √16 = 4, dan R di posisi kelima sebagai posisi ganjil yang tersisa. Jadi, urutan yang benar adalah S – Q – P – T – R."
         },
         {
             "uid": "TIU-REBUILD-005",
@@ -3548,11 +3548,11 @@ const QUESTION_BANK = {
             "uid": "TIU-HC3-002",
             "subtest": "TIU",
             "category": "Verbal — Analitis",
-            "question": "Lima analis A, B, C, D, dan E mempresentasikan laporan pada hari berbeda, Senin–Jumat. A sebelum C; B tepat sehari setelah D; E bukan Senin atau Jumat; C pada Jumat. Jika D pada Selasa, urutan yang mungkin adalah …",
+            "question": "Lima analis A, B, C, D, dan E mempresentasikan laporan pada hari berbeda, Senin hingga Jumat. A mempresentasikan laporan sebelum C; B tepat satu hari setelah D; E tidak menempati hari Senin maupun Jumat; C mempresentasikan laporan setelah E; A tidak mempresentasikan laporan pada hari Senin; dan D mempresentasikan laporan sebelum A. Jika B tidak mempresentasikan laporan pada hari Kamis, urutan presentasi yang memenuhi seluruh ketentuan adalah …",
             "options": [
                 "A–D–E–B–C",
-                "A–D–B–E–C",
-                "E–A–D–B–C",
+                "E–D–B–A–C",
+                "E–D–A–B–C",
                 "A–E–D–B–C",
                 "D–B–A–E–C"
             ],
@@ -3564,7 +3564,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Karena D ditempatkan pada Selasa dan B harus tepat sehari setelah D, B menempati Rabu. C sudah ditetapkan pada Jumat. A harus mendahului C, sedangkan E tidak boleh Senin atau Jumat. Slot tersisa untuk A dan E adalah Senin dan Kamis; E harus Kamis sehingga A berada pada Senin. Urutan yang memenuhi seluruh petunjuk adalah A–D–B–E–C."
+            "explanation": "D harus berada sebelum A dan B harus tepat sehari setelah D. Karena B tidak boleh Kamis, pasangan D–B hanya mungkin Senin–Selasa atau Selasa–Rabu. Pasangan Senin–Selasa tidak memenuhi ketentuan karena A harus berada setelah D, sedangkan C harus setelah A dan E harus sebelum C. Dengan demikian, D berada pada Selasa dan B pada Rabu. A dan E menempati Senin dan Kamis, tetapi A tidak boleh Senin, sehingga E berada pada Senin dan A pada Kamis. C menempati Jumat. Urutan yang memenuhi seluruh ketentuan adalah E–D–B–A–C."
         },
         {
             "uid": "TIU-HC3-003",
@@ -3944,7 +3944,7 @@ const QUESTION_BANK = {
             "uid": "TIU-HC3-020",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Perhatikan barisan berikut: 4, 7, 23, 28, 64, 71, .... Aturan pembentukannya adalah penambahan yang berselang-seling: pada langkah ganjil ditambahkan bilangan ganjil berurutan mulai dari 3, sedangkan pada langkah genap ditambahkan kuadrat bilangan genap berurutan mulai dari 4². Berapakah suku berikutnya?",
+            "question": "Perhatikan barisan berikut: 4, 7, 23, 28, 64, 71, .... Berapakah suku berikutnya?",
             "options": [
                 "136",
                 "127",
@@ -3960,7 +3960,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Kunci: 135.\n\nPola tambahannya +3, +4², +5, +6², +7, lalu +8²=64. Jadi suku berikutnya 71+64=135."
+            "explanation": "Kunci: 135.\n\nAturan pembentukannya adalah penambahan yang berselang-seling: pada langkah ganjil ditambahkan bilangan ganjil berurutan mulai dari 3, sedangkan pada langkah genap ditambahkan kuadrat bilangan genap berurutan mulai dari 4². Jadi, +3, +4², +5, +6², +7, lalu +8²=64. Sehingga suku berikutnya 71+64=135."
         },
         {
             "uid": "TIU-HC3-021",
@@ -4054,13 +4054,13 @@ const QUESTION_BANK = {
             "uid": "TIU-HC3-025",
             "subtest": "TIU",
             "category": "Verbal — Analitis",
-            "question": "Lima agenda A, B, C, D, dan E dijadwalkan berurutan. C tepat setelah A; B harus sebelum D; D harus sebelum A; dan E wajib terakhir. Urutan yang memenuhi seluruh syarat adalah …",
+            "question": "Lima agenda A, B, C, D, dan E dijadwalkan dalam lima slot berurutan. A harus dilaksanakan sebelum C dengan tepat satu agenda di antaranya; D dilaksanakan setelah B tetapi sebelum A; E tidak boleh berada pada slot pertama maupun terakhir; dan C tidak boleh berada pada slot keempat. Jika B dilaksanakan pada slot pertama, urutan agenda yang memenuhi seluruh ketentuan adalah …",
             "options": [
                 "D–A–C–B–E",
                 "B–D–C–A–E",
                 "A–C–B–D–E",
                 "B–A–C–D–E",
-                "B–D–A–C–E"
+                "B–D–E–A–C"
             ],
             "correctIndex": 4,
             "optionScores": [
@@ -4070,7 +4070,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "D harus berada sebelum A, dan C tepat setelah A, sehingga ketiganya membentuk urutan D–A–C. B harus mendahului D, sedangkan E wajib berada paling akhir. Setelah seluruh batas posisi diterapkan, urutan yang memenuhi semua syarat adalah B–D–A–C–E. Urutan yang hanya memenuhi satu atau dua petunjuk tidak cukup."
+            "explanation": "B menempati slot pertama. Karena D harus setelah B dan sebelum A, D menempati slot kedua atau ketiga. A harus sebelum C dengan tepat satu agenda di antaranya, sehingga pasangan A dan C harus berjarak dua slot. Dengan mempertimbangkan posisi D sebelum A, larangan C pada slot keempat, serta E yang tidak boleh berada di slot pertama maupun terakhir, diperoleh urutan B–D–E–A–C."
         },
         {
             "uid": "TIU-HC3-026",
@@ -4098,13 +4098,13 @@ const QUESTION_BANK = {
             "uid": "TIU-HC3-027",
             "subtest": "TIU",
             "category": "Verbal — Analitis",
-            "question": "Empat presentasi K, L, M, N dijadwalkan dalam empat slot. K tidak pertama; L tepat sebelum M; N setelah K. Urutan yang mungkin adalah …",
+            "question": "Enam presentasi A, B, C, D, E, dan F dijadwalkan dalam enam slot berurutan. B dilaksanakan tepat setelah D; A harus dilaksanakan sebelum C; E dilaksanakan setelah B tetapi sebelum F; C tidak boleh menempati slot terakhir; dan D harus dilaksanakan sebelum A. Jika F menempati slot keenam, urutan yang memenuhi seluruh ketentuan adalah …",
             "options": [
-                "K–L–M–N",
-                "L–M–K–N",
-                "M–L–K–N",
-                "N–L–M–K",
-                "L–K–M–N"
+                "D–B–A–E–C–F",
+                "D–B–E–A–C–F",
+                "A–D–B–E–C–F",
+                "D–A–B–E–C–F",
+                "D–B–E–C–A–F"
             ],
             "correctIndex": 1,
             "optionScores": [
@@ -4114,7 +4114,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "L harus langsung diikuti M, sehingga keduanya membentuk pasangan berurutan. K tidak boleh berada pada slot pertama dan N harus berada setelah K. Susunan L–M–K–N memenuhi ketiga batas tersebut. Susunan yang menempatkan K pertama, menukar urutan L dan M, atau menempatkan N sebelum K tidak memenuhi syarat."
+            "explanation": "F menempati slot keenam, sedangkan E harus berada setelah B dan sebelum F. Pasangan D–B harus berurutan dan D harus mendahului A. Karena A juga harus mendahului C, susunan D–B–E–A–C–F memenuhi seluruh hubungan urutan dan batasan posisi yang diberikan."
         },
         {
             "uid": "TIU-HC3-028",
