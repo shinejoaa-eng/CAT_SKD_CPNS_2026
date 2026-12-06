@@ -1,0 +1,235 @@
+:root {
+      --navy-primary: #0f294a;
+      --blue-accent: #2563eb;
+      --bg-soft: #f4f6f9;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-soft);
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+      border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+
+    .option-card {
+      transition: transform 0.14s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .option-card:hover {
+      transform: translateY(-1px);
+    }
+
+    .nav-num-btn {
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .nav-num-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .math-frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      font-size: 0.88em;
+      line-height: 1.08;
+      margin: 0 2px;
+    }
+
+    .math-frac span:first-child {
+      border-bottom: 1.5px solid currentColor;
+      padding: 0 4px;
+    }
+
+    .math-frac span:last-child {
+      padding: 0 4px;
+    }
+
+    /* UI hardening: mencegah teks panjang/opsi panjang merusak layout. */
+    button, label, input, select, textarea {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button:focus-visible, input:focus-visible, label:focus-within {
+      outline: 3px solid rgba(37, 99, 235, 0.28);
+      outline-offset: 2px;
+    }
+
+    #question-text, #options-container, #instant-explanation-text,
+    #result-overall-desc, #result-subtitle {
+      overflow-wrap: anywhere;
+      word-break: normal;
+    }
+
+    #question-text {
+      max-width: 82ch;
+    }
+
+    .option-card {
+      min-width: 0;
+    }
+
+    .option-card span, .option-card div {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    #question-figure {
+      overflow: visible;
+    }
+
+    #question-figure > div {
+      width: 100%;
+      overflow: visible;
+    }
+
+    #question-figure svg, #question-figure img {
+      max-width: 100%;
+      height: auto;
+      overflow: visible !important;
+      flex: 0 0 auto;
+      display: block;
+    }
+
+    #options-container svg {
+      max-width: 100%;
+      height: auto;
+      overflow: visible !important;
+      display: block;
+    }
+
+
+    /* FIGURAL SVG HARDENING: keep edge markers fully visible. */
+    #question-figure svg, #options-container svg {
+      overflow: visible !important;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      flex: 0 0 auto;
+    }
+    #question-figure, #question-figure > div {
+      overflow: visible !important;
+      min-width: 0;
+    }
+    #options-container .option-visual {
+      width: min(100%, 150px);
+      min-width: 110px;
+      overflow: visible !important;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      padding: 6px;
+    }
+    #options-container .option-visual svg {
+      width: 100% !important;
+      max-width: 150px !important;
+      height: auto !important;
+      overflow: visible !important;
+    }
+    @media (max-width: 639px) {
+      #options-container .option-visual {
+        width: 112px;
+        min-width: 112px;
+      }
+    }
+
+    @media (max-width: 1023px) {
+      #screen-exam main {
+        padding-top: 1rem;
+        padding-bottom: 1.25rem;
+      }
+
+      #screen-exam aside {
+        position: static;
+      }
+    }
+
+    @media (max-width: 639px) {
+      #screen-exam header > div:first-child {
+        align-items: flex-start;
+      }
+
+      #screen-exam main {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+      }
+
+      #question-text {
+        font-size: 1rem;
+        line-height: 1.75;
+      }
+
+      #options-container {
+        gap: 0.625rem;
+      }
+
+      #question-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        max-height: 300px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  
+    /* FINAL FIGURAL FRAME SIZE: generous safe area so edge markers never look clipped */
+    #question-figure .figural-sequence svg,
+    #options-container .option-visual svg {
+      width: 150px !important;
+      height: auto !important;
+      max-height: 118px;
+      max-width: 100%;
+      overflow: visible !important;
+    }
+    #options-container .option-visual {
+      width: 150px;
+      min-width: 150px;
+      height: 118px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: visible !important;
+    }
+    @media (max-width: 640px) {
+      #question-figure .figural-sequence svg,
+      #options-container .option-visual svg {
+        width: 132px !important;
+        height: auto !important;
+        max-height: 104px;
+      }
+      #options-container .option-visual {
+        width: 132px;
+        min-width: 132px;
+        height: 104px;
+      }
+    }
