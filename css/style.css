@@ -69,7 +69,6 @@
       padding: 0 4px;
     }
 
-    /* UI hardening: mencegah teks panjang/opsi panjang merusak layout. */
     button, label, input, select, textarea {
       -webkit-tap-highlight-color: transparent;
     }
@@ -123,7 +122,6 @@
     }
 
 
-    /* FIGURAL SVG HARDENING: keep edge markers fully visible. */
     #question-figure svg, #options-container svg {
       overflow: visible !important;
       max-width: 100%;
@@ -202,7 +200,6 @@
       }
     }
   
-    /* FINAL FIGURAL FRAME SIZE: generous safe area so edge markers never look clipped */
     #question-figure .figural-sequence svg,
     #options-container .option-visual svg {
       width: 150px !important;
