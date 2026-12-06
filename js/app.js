@@ -456,7 +456,7 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
     document.getElementById("btn-reset-history-home").addEventListener("click", () => {
       openConfirmModal({
         title: "Reset Riwayat Bank Soal?",
-        body: "Seluruh riwayat soal yang pernah ditampilkan akan dihapus. Soal akan muncul kembali dalam sesi berikutnya.",
+        body: "Seluruh riwayat soal yang pernah ditampilkan akan dihapus.",
         showStats: false,
         confirmText: "Ya, Bersihkan Riwayat",
         confirmClass: "bg-[#2563EB] hover:bg-blue-700",
