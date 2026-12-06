@@ -1,335 +1,243 @@
 const QUESTION_BANK = {
-    "TWK": [
-        {
-            "uid": "TWK-HC-001",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Sebuah pemerintah daerah mengubah prosedur layanan administrasi. Warga yang mengikuti kegiatan keagamaan mayoritas memperoleh layanan pada hari kerja, sedangkan warga lain hanya dapat mengurus dokumen pada satu hari khusus setiap bulan. Pemerintah menyatakan pengaturan itu lahir dari kesepakatan warga dan tidak menghapus hak secara formal. Penilaian konstitusional yang paling tepat adalah …",
-            "options": [
-                "Pembedaan jadwal dapat dibenarkan sebagai penyesuaian lokal selama setiap warga tetap memperoleh layanan pada akhirnya dan tidak ada penolakan permohonan secara tertulis.",
-                "Pengaturan tersebut perlu diuji dari dampak nyatanya; pembatasan akses berdasarkan agama tetap tidak dapat dibenarkan meskipun layanan alternatif disediakan secara terbatas.",
-                "Pemerintah daerah dapat mempertahankan jadwal berbeda apabila kesepakatan masyarakat diperoleh secara terbuka dan kelompok terdampak diberi kesempatan menyampaikan keberatan.",
-                "Perbedaan jadwal dapat diterapkan sebagai kebijakan afirmatif bagi kelompok mayoritas selama kapasitas layanan pada hari khusus masih mencukupi.",
-                "Pemerintah sebaiknya menunda kebijakan sampai dilakukan konsultasi ulang, sebab persetujuan masyarakat merupakan unsur utama dalam penetapan prosedur layanan lokal."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Ukuran konstitusionalnya bukan hanya apakah permohonan masih dapat diajukan, melainkan apakah negara memberi akses layanan secara setara. Penjadwalan yang membedakan warga berdasarkan agama tetap menimbulkan diskriminasi, sekalipun dibungkus sebagai kesepakatan lokal atau disertai kanal alternatif yang sangat terbatas. Kebijakan daerah harus tunduk pada jaminan persamaan dan kebebasan beragama dalam UUD 1945."
-        },
-        {
-            "uid": "TWK-HC-002",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Dalam rapat penyusunan kebijakan, sebagian besar peserta menghendaki pemungutan suara segera. Namun, kelompok yang akan menanggung dampak terbesar menyampaikan data bahwa rancangan tersebut berpotensi mengurangi akses layanan bagi mereka. Tenggat penetapan kebijakan tinggal satu hari dan beberapa alternatif belum dibahas. Sikap yang paling mencerminkan sila keempat adalah …",
-            "options": [
-                "Melanjutkan pemungutan suara karena seluruh peserta memiliki hak suara yang sama dan keberatan kelompok terdampak dapat dicatat sebagai pendapat minoritas.",
-                "Menguji data dampak dan memperdalam musyawarah untuk mencari rumusan yang bijaksana; pemungutan suara digunakan setelah upaya mufakat yang sungguh-sungguh tidak tercapai.",
-                "Menunda seluruh keputusan sampai kelompok terdampak menyetujui rancangan, sebab keputusan bersama tidak dapat diambil tanpa persetujuan setiap pihak.",
-                "Meminta pimpinan rapat memilih alternatif yang paling mungkin diterapkan dalam tenggat, setelah mendengar pandangan mayoritas peserta.",
-                "Mengadakan pemungutan suara untuk memilih rancangan, lalu meminta kelompok yang tidak setuju menyampaikan keberatan melalui mekanisme evaluasi setelah kebijakan berjalan."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Sila keempat menempatkan musyawarah yang mengutamakan hikmat kebijaksanaan sebagai cara utama mengambil keputusan. Data dari kelompok terdampak harus diuji dan dipertimbangkan sebelum keputusan ditetapkan. Pemungutan suara dapat menjadi jalan ketika mufakat tidak tercapai setelah proses musyawarah yang sungguh-sungguh, bukan pengganti pembahasan substansi."
-        },
-        {
-            "uid": "TWK-HC-003",
-            "subtest": "TWK",
-            "category": "Integritas dan Etika Publik",
-            "question": "Dalam seleksi tenaga profesional pada sebuah BUMN, direksi meminta panitia memberi nilai tambahan kepada kerabat pejabat yang dianggap dapat memperlancar koordinasi. Kerabat tersebut memenuhi syarat minimum, tetapi hasil uji kompetensinya berada di bawah beberapa pelamar lain. Panitia menolak permintaan itu dan mendokumentasikan potensi konflik kepentingan. Prinsip tata kelola yang paling langsung diwujudkan adalah …",
-            "options": [
-                "Akuntabilitas organisasi, karena setiap keputusan seleksi perlu dapat dijelaskan kepada pemangku kepentingan setelah proses rekrutmen selesai.",
-                "Kesetaraan kesempatan, karena seluruh pelamar harus memperoleh akses yang sama terhadap tahapan seleksi tanpa pengecualian administratif.",
-                "Objektivitas dan merit, karena keputusan akhir didasarkan pada kriteria kompetensi yang konsisten serta bebas dari intervensi hubungan pribadi.",
-                "Loyalitas kelembagaan, karena panitia perlu menjaga kepercayaan direksi sambil menghindari keputusan yang dapat merugikan reputasi perusahaan.",
-                "Transparansi, karena seluruh hasil penilaian dan identitas pihak yang terlibat perlu diumumkan agar publik dapat mengawasi proses seleksi."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Prinsip yang paling langsung diterapkan ialah objektivitas dan merit: penilaian harus mengikuti kriteria kompetensi yang relevan, konsisten, dan bebas dari intervensi hubungan pribadi. Dokumentasi konflik kepentingan memperkuat akuntabilitas, tetapi tidak menggantikan kewajiban menjaga independensi keputusan seleksi. Karena konteksnya BUMN, penerapan aturan ASN tidak otomatis menjadi dasar untuk seluruh hubungan kerja."
-        },
-        {
-            "uid": "TWK-HC-004",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Pemerintah membatasi sementara kegiatan berkumpul untuk menekan wabah. Setelah beberapa pekan, data menunjukkan risiko menurun tajam di sebagian wilayah, tetapi pembatasan tetap diberlakukan dengan cakupan dan durasi yang sama. Pemerintah menyatakan kebijakan awal telah memiliki dasar hukum. Evaluasi konstitusional yang paling tepat adalah …",
-            "options": [
-                "Mempertahankan kebijakan sampai seluruh wilayah bebas risiko, karena perubahan kebijakan sebelum keadaan normal dapat mengurangi kepastian hukum.",
-                "Mengurangi pembatasan hanya jika mayoritas warga menyatakan setuju, sebab legitimasi sosial menjadi dasar utama pembatasan hak dalam keadaan darurat.",
-                "Mengevaluasi ulang kebutuhan dan dampak per wilayah, lalu menyesuaikan atau mengakhiri pembatasan yang tidak lagi perlu dan proporsional.",
-                "Mempertahankan cakupan kebijakan nasional demi konsistensi, tetapi menambah mekanisme keberatan bagi warga yang terdampak secara langsung.",
-                "Menyerahkan penentuan durasi kepada pejabat pelaksana setempat karena perubahan risiko merupakan persoalan teknis yang tidak memerlukan evaluasi norma."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Dasar hukum dan tujuan yang sah tidak membuat pembatasan hak dapat dipertahankan tanpa batas. Pembatasan harus terus memenuhi syarat kebutuhan dan proporsionalitas berdasarkan keadaan aktual. Ketika risiko menurun secara berbeda antarwilayah, pemerintah wajib menilai ulang cakupan dan durasi serta menyesuaikannya bila pembatasan tidak lagi diperlukan."
-        },
-        {
-            "uid": "TWK-HC-005",
-            "subtest": "TWK",
-            "category": "Integritas dan Etika Publik",
-            "question": "Dalam verifikasi penerima bantuan, seorang aparatur menemukan instruksi atasannya untuk mengubah kategori kerentanan sejumlah warga agar pendukung politik tertentu masuk daftar prioritas. Perubahan itu belum dilakukan, tetapi draf daftar sudah diminta untuk segera disahkan. Tindakan yang paling tepat adalah …",
-            "options": [
-                "Meminta instruksi tertulis dan menahan pengesahan daftar sampai dasar perubahan dapat diperiksa oleh pejabat yang berwenang.",
-                "Mengembalikan draf kepada tim verifikasi dengan catatan bahwa kategori penerima perlu diperiksa ulang tanpa menyebut dugaan intervensi.",
-                "Menyampaikan keberatan kepada atasan dan meminta keputusan ditinjau oleh pimpinan unit sebelum daftar diproses lebih lanjut.",
-                "Mempertahankan daftar awal, tetapi meminta rekan lain melakukan pemeriksaan ulang agar tanggung jawab perubahan tidak terpusat pada satu petugas.",
-                "Menolak perubahan yang manipulatif, menjaga dokumen dan jejak proses secara sah, serta melaporkan dugaan intervensi melalui kanal pengawasan yang berwenang."
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Penetapan penerima bantuan harus mengikuti kriteria objektif dan kebutuhan yang dapat diverifikasi. Aparatur tidak boleh mengesahkan manipulasi data atas dasar instruksi jabatan. Bukti dan jejak proses perlu dijaga secara sah, kemudian dugaan penyalahgunaan kewenangan disampaikan melalui mekanisme pengawasan agar koreksi dan pemeriksaan dapat dilakukan tanpa merusak integritas data."
-        },
-        {
-            "uid": "TWK-HC-006",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Pembangunan infrastruktur strategis di wilayah adat telah memperoleh persetujuan awal pemerintah. Kajian teknis menunjukkan manfaat ekonomi yang besar, tetapi pemetaan sosial menemukan bahwa sebagian lokasi merupakan ruang hidup dan sumber penghidupan komunitas adat. Pemerintah ingin menghindari keputusan yang hanya sah secara administratif tetapi menimbulkan ketidakadilan. Pendekatan yang paling sesuai dengan Pancasila adalah …",
-            "options": [
-                "Membuka dialog bermakna sejak penilaian alternatif lokasi, menguji dampak sosial-budaya, menghormati hak masyarakat adat, dan merumuskan mitigasi yang dapat dipantau bersama.",
-                "Melanjutkan lokasi yang telah disetujui, kemudian menghitung kompensasi berdasarkan aset fisik dan kehilangan pendapatan yang dapat dibuktikan.",
-                "Meminta persetujuan tokoh adat yang diakui pemerintah, lalu menggunakan persetujuan tersebut sebagai dasar untuk mewakili seluruh warga terdampak.",
-                "Menjalankan proyek setelah konsultasi publik dan menyediakan program pemberdayaan ekonomi sebagai pengganti dampak terhadap ruang hidup masyarakat.",
-                "Menunda proyek sampai seluruh warga terdampak menyampaikan persetujuan individual, tanpa membedakan jenis dampak atau mekanisme pengambilan keputusan komunitas."
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Pembangunan harus menimbang kepentingan umum sekaligus martabat, hak, dan keberlanjutan hidup masyarakat terdampak. Dialog bermakna perlu dilakukan sebelum pilihan proyek dikunci, disertai kajian dampak dan pembahasan alternatif serta mitigasi. Kompensasi saja tidak selalu memulihkan kehilangan ruang hidup atau nilai sosial-budaya; proses juga harus menghormati tata cara representasi komunitas."
-        },
-        {
-            "uid": "TWK-HC-007",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Seorang warga mengunggah kritik terhadap kebijakan pemerintah disertai tuduhan faktual bahwa kelompok tertentu sengaja meracuni sumber air. Pemeriksaan awal menunjukkan bukti tuduhan tersebut tidak dapat dipertanggungjawabkan dan unggahan memicu ancaman terhadap kelompok yang disebut. Respons yang paling tepat dalam negara hukum demokratis adalah …",
-            "options": [
-                "Meminta penghapusan seluruh kritik dan tuduhan dalam unggahan karena dampak sosialnya menunjukkan bahwa konten tersebut tidak lagi termasuk kebebasan berekspresi.",
-                "Membedakan kritik kebijakan dari tuduhan faktual yang berpotensi melanggar hukum, mengamankan bukti, dan menindaklanjuti bagian yang melanggar melalui prosedur yang sah.",
-                "Memberi kesempatan kepada pengunggah menyampaikan klarifikasi terlebih dahulu dan menunda tindakan lain sampai pihak yang dituduh mengajukan laporan resmi.",
-                "Meminta platform membatasi jangkauan unggahan dan memberi hak jawab kepada pihak yang dirugikan, tanpa perlu menilai dasar hukum tuduhan tersebut.",
-                "Mendorong mediasi antarkelompok dan meminta pengunggah menghapus konten, dengan menghindari proses hukum agar kritik terhadap pemerintah tidak terhambat."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kebebasan berekspresi melindungi kritik terhadap kebijakan, tetapi tidak otomatis melindungi setiap tuduhan faktual atau ajakan yang melanggar hukum. Penanganan harus memisahkan bagian kritik yang sah dari dugaan pelanggaran, menjaga bukti, dan mengikuti proses hukum yang proporsional. Penghapusan seluruh kritik justru berisiko membatasi hak secara berlebihan."
-        },
-        {
-            "uid": "TWK-HC-008",
-            "subtest": "TWK",
-            "category": "Bhinneka Tunggal Ika",
-            "question": "Sebuah instansi menetapkan format pelayanan nasional yang seragam. Dalam pelaksanaannya, sebagian warga menggunakan bahasa daerah dan membutuhkan penjelasan istilah administratif dengan konteks lokal. Pimpinan khawatir penyesuaian bahasa akan mengurangi kesatuan standar pelayanan. Kebijakan yang paling mencerminkan Persatuan Indonesia tanpa terjebak pada penyeragaman adalah …",
-            "options": [
-                "Mempertahankan satu bentuk komunikasi resmi untuk semua warga, lalu menyediakan penerjemah hanya apabila pemohon mengajukan permintaan tertulis.",
-                "Memberi ruang penggunaan bahasa daerah pada tahap konsultasi, tetapi seluruh informasi dan keputusan layanan tetap disampaikan hanya dalam bahasa nasional.",
-                "Menjaga standar hak, prosedur, dan hasil layanan tetap sama, sambil menyesuaikan cara komunikasi agar dapat dipahami warga dengan latar budaya berbeda.",
-                "Menyerahkan bentuk komunikasi kepada masing-masing petugas agar pendekatan lokal berkembang sesuai kebiasaan masyarakat di wilayahnya.",
-                "Membuat kanal layanan budaya terpisah bagi warga yang tidak terbiasa dengan bahasa administratif nasional, tanpa mengubah prosedur layanan utama."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Persatuan tidak identik dengan penyeragaman ekspresi atau cara komunikasi. Standar hak, prosedur, dan mutu layanan harus konsisten, sedangkan penyampaian informasi dapat disesuaikan agar seluruh warga memahami dan mengakses layanan secara setara. Penyesuaian komunikasi justru membantu menjaga kesatuan dalam keberagaman."
-        },
-        {
-            "uid": "TWK-HC-009",
-            "subtest": "TWK",
-            "category": "Bhinneka Tunggal Ika",
-            "question": "Dua kelompok warga mengajukan klaim penggunaan sebuah fasilitas umum. Kelompok pertama memiliki bukti pengelolaan selama bertahun-tahun, sedangkan kelompok kedua menunjukkan bahwa fasilitas tersebut dibangun dari anggaran publik dan selama ini sulit mereka akses. Belum ada dasar yang memastikan hak eksklusif salah satu kelompok. Langkah pemerintah yang paling sesuai dengan Bhinneka Tunggal Ika adalah …",
-            "options": [
-                "Mempertahankan pola penggunaan yang telah berjalan sampai kedua kelompok mengajukan bukti hukum yang lebih kuat untuk menentukan hak masing-masing.",
-                "Membagi waktu penggunaan sama rata terlebih dahulu, kemudian menilai apakah pembagian tersebut sesuai dengan kebutuhan dan kemampuan pengelolaan fasilitas.",
-                "Memberi prioritas sementara kepada kelompok yang paling lama mengelola fasilitas karena keberlanjutan pengelolaan merupakan kepentingan publik.",
-                "Memeriksa dasar klaim dan fungsi publik fasilitas, memfasilitasi dialog, lalu menetapkan akses yang adil dengan mekanisme evaluasi yang terbuka.",
-                "Menyerahkan pengelolaan kepada kelompok yang memiliki kapasitas operasional lebih besar, dengan kewajiban menyediakan sebagian waktu bagi kelompok lain."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Fasilitas publik tidak boleh dialihkan menjadi hak eksklusif hanya berdasarkan penguasaan historis atau kapasitas pengelolaan. Pemerintah perlu memeriksa dasar hukum dan fungsi fasilitas, mendengar kebutuhan semua pihak, serta menetapkan pengaturan akses yang adil, transparan, dan dapat dievaluasi. Dialog menjadi sarana penyelesaian, bukan pengganti pemeriksaan hak dan kepentingan publik."
-        },
-        {
-            "uid": "TWK-HC-010",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Seorang warga menolak membayar pajak karena menilai pemerintah tidak transparan menggunakan penerimaan negara. Ia juga menemukan perbedaan antara data kewajiban pajak yang tercatat dan dokumen transaksinya. Pernyataan yang paling tepat mengenai hak dan kewajibannya adalah …",
-            "options": [
-                "Warga dapat menangguhkan seluruh kewajiban sampai pemerintah membuka laporan penggunaan pajak, karena kewajiban fiskal bergantung pada pemenuhan kewajiban pemerintah.",
-                "Warga tetap wajib membayar jumlah yang tercatat sambil menyampaikan kritik, sebab keberatan atas perhitungan tidak dapat memengaruhi kewajiban yang sudah ditetapkan.",
-                "Warga dapat mengurangi sendiri jumlah pembayaran sesuai perhitungan pribadinya, kemudian meminta pemerintah menyesuaikan catatan administrasi.",
-                "Warga perlu memisahkan keberatan atas penggunaan penerimaan dari sengketa perhitungan kewajiban, lalu menggunakan prosedur keberatan atau pembetulan yang tersedia tanpa mengabaikan kewajiban yang sah.",
-                "Warga dapat menolak pembayaran sampai sengketa perhitungan dan laporan penggunaan penerimaan diselesaikan melalui forum pengawasan publik."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kewajiban perpajakan yang sah tidak gugur hanya karena warga tidak puas terhadap kinerja pemerintah. Namun, warga tetap memiliki hak untuk mengawasi penggunaan penerimaan dan mengajukan keberatan atau pembetulan jika terdapat kesalahan perhitungan. Kritik terhadap kebijakan fiskal dan penyelesaian sengketa pajak merupakan dua jalur yang berbeda."
-        },
-        {
-            "uid": "TWK-HC-011",
-            "subtest": "TWK",
-            "category": "Nasionalisme dan NKRI",
-            "question": "Dalam sebuah forum internasional, delegasi Indonesia menerima kritik terhadap kebijakan nasional. Sebagian anggota delegasi ingin langsung menolak seluruh kritik demi menjaga harga diri bangsa. Sikap nasionalisme yang paling tepat adalah …",
-            "options": [
-                "Menilai kritik secara objektif, mempertahankan kepentingan nasional, dan menerima masukan yang terbukti bermanfaat.",
-                "Mencatat kritik sebagai bahan hubungan diplomatik dan meneruskannya kepada instansi terkait untuk ditelaah setelah forum.",
-                "Menanggapi kritik dengan menjelaskan kebijakan Indonesia, lalu membahas bagian yang dianggap relevan setelah forum selesai.",
-                "Menyampaikan bahwa kritik akan dikaji, dengan memprioritaskan isu yang langsung berkaitan dengan kepentingan nasional.",
-                "Menanggapi kritik berdasarkan data yang tersedia, sambil membatasi pembahasan pada aspek yang telah menjadi posisi resmi pemerintah."
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Menilai kritik secara objektif, mempertahankan kepentingan nasional, dan menerima masukan yang terbukti bermanfaat.\nDasar materi: Pembukaan UUD 1945, Pasal 1 ayat (1), serta prinsip persatuan dan kedaulatan dalam kerangka Negara Kesatuan Republik Indonesia. Nasionalisme konstitusional menjaga kepentingan nasional dan keutuhan NKRI tanpa menolak kritik yang objektif atau mengabaikan hak warga."
-        },
-        {
-            "uid": "TWK-HC-012",
-            "subtest": "TWK",
-            "category": "Integritas dan Etika Publik",
-            "question": "Seorang pegawai menemukan kerentanan pada aplikasi layanan publik yang memproses data pribadi. Ia memiliki akses pengguna biasa, tetapi tidak memiliki surat penugasan pengujian keamanan. Tim teknis baru dapat meninjau laporan pada hari kerja berikutnya. Tindakan paling tepat adalah …",
-            "options": [
-                "Menguji kerentanan menggunakan beberapa akun warga yang telah bersedia membantu, lalu menghapus data yang sempat terbuka setelah bukti terkumpul.",
-                "Mendokumentasikan gejala tanpa mengambil data, segera melaporkan melalui kanal insiden yang tersedia, dan meminta otorisasi sebelum pengujian lanjutan pada lingkungan yang aman.",
-                "Mencoba satu kali eksploitasi dengan data uji yang menyerupai data warga agar dampak kerentanan dapat dijelaskan secara konkret kepada pimpinan.",
-                "Mengirim rincian teknis kepada ahli keamanan di luar instansi untuk memperoleh penilaian independen sebelum melapor kepada pengelola sistem.",
-                "Menunggu tim teknis melakukan pemeriksaan pada hari kerja berikutnya agar pegawai tidak mengambil tindakan yang berada di luar tugasnya."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Temuan keamanan perlu ditindaklanjuti tanpa memperluas akses atau mengambil data pribadi di luar kewenangan. Pegawai dapat mencatat gejala yang terlihat secara sah, segera menyampaikan laporan melalui kanal insiden, dan meminta otorisasi sebelum melakukan pengujian. Pengujian lanjutan sebaiknya memakai lingkungan serta data uji yang disetujui."
-        },
-        {
-            "uid": "TWK-HC-013",
-            "subtest": "TWK",
-            "category": "Bela Negara",
-            "question": "Di tengah meningkatnya konflik akibat disinformasi, seorang warga membuat konten edukasi yang memeriksa sumber berita, menjelaskan konteks, dan mengajak masyarakat berdiskusi secara sehat. Perilaku tersebut merupakan bentuk bela negara terutama melalui …",
-            "options": [
-                "Pembatasan penyebaran informasi yang berpotensi memicu keresahan tanpa menilai sumber dan konteksnya.",
-                "Pengutamaan kepentingan komunitas sendiri dalam menyaring informasi yang beredar.",
-                "Penguatan ketahanan sosial dan kesadaran berbangsa di ruang digital.",
-                "Penguatan literasi informasi warga sebagai pelengkap, tanpa menggantikan peran pendidikan formal.",
-                "Mengutamakan klarifikasi dari lembaga berwenang sebagai rujukan utama, sementara diskusi publik diarahkan pada informasi yang telah terverifikasi."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Penguatan ketahanan sosial dan kesadaran berbangsa di ruang digital.\nDasar materi: Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945. Keikutsertaan dalam upaya pembelaan negara merupakan hak dan kewajiban warga; dalam konteks sipil, kontribusi harus dilakukan secara bertanggung jawab, taat hukum, menjaga persatuan, dan tidak menyebarkan disinformasi."
-        },
-        {
-            "uid": "TWK-HC-014",
-            "subtest": "TWK",
-            "category": "Integritas dan Etika Publik",
-            "question": "Seorang ASN menerima undangan menghadiri acara komunitas pada akhir pekan. Setelah memeriksa susunan acara, ia mengetahui bahwa kegiatan tersebut juga menjadi ajang penggalangan dukungan bagi calon kepala daerah dan peserta diminta berfoto bersama calon. Penyelenggara menyatakan kehadiran tidak mewajibkan peserta berbicara atau memakai atribut kampanye. Sikap yang paling tepat adalah …",
-            "options": [
-                "Hadir sebagai warga pribadi tanpa atribut instansi, tetapi tidak ikut berfoto atau menyampaikan dukungan secara lisan.",
-                "Hadir hanya pada sesi komunitas yang tidak membahas calon, lalu meninggalkan lokasi sebelum penggalangan dukungan dimulai.",
-                "Meminta atasan memberi arahan tertulis karena kegiatan berlangsung di luar jam kerja dan undangan ditujukan kepada pribadi.",
-                "Menolak hadir pada kegiatan yang menjadi ajang dukungan politik dan menjaga netralitas ASN, meskipun undangan disampaikan secara pribadi di luar jam kerja.",
-                "Hadir sebagai pengamat dan tidak mengunggah dokumentasi, selama tidak menggunakan fasilitas, simbol, atau akun resmi instansi."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Netralitas ASN tidak hanya menyangkut penggunaan fasilitas kantor atau penyampaian dukungan secara terbuka. Kehadiran dalam kegiatan yang secara nyata menjadi ajang kampanye atau penggalangan dukungan dapat menimbulkan keberpihakan dan persepsi publik yang tidak netral. Karena itu, pegawai perlu menghindari keterlibatan dalam kegiatan tersebut."
-        },
-        {
-            "uid": "TWK-HC-015",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Dalam bencana banjir, data awal menunjukkan bahwa sebagian warga yang paling membutuhkan bantuan justru tinggal di wilayah yang mayoritas mendukung kelompok politik berbeda dari pemerintah daerah. Stok bantuan terbatas dan tim harus menentukan urutan distribusi. Prinsip yang wajib menjadi dasar keputusan adalah …",
-            "options": [
-                "Menggunakan urutan kedatangan permohonan agar petugas tidak dituduh memilih penerima berdasarkan kedekatan politik.",
-                "Memprioritaskan wilayah yang paling mudah dijangkau untuk memastikan bantuan tersalurkan sebelum kondisi logistik memburuk.",
-                "Mendistribusikan bantuan secara merata per wilayah terlebih dahulu, kemudian menilai kebutuhan khusus setelah seluruh wilayah menerima bagian awal.",
-                "Mengutamakan kelompok yang paling terdampak menurut laporan aparat setempat, dengan mempertimbangkan stabilitas dukungan masyarakat terhadap program pemerintah.",
-                "Menetapkan prioritas berdasarkan tingkat kebutuhan, kerentanan, dan urgensi yang terverifikasi tanpa membedakan pilihan politik penerima."
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Dalam penanganan bencana, alokasi bantuan harus didasarkan pada kebutuhan nyata, tingkat kerentanan, dan urgensi yang dapat diverifikasi. Pilihan politik tidak relevan sebagai dasar pemberian bantuan. Prinsip kemanusiaan dan keadilan menuntut pelayanan tanpa diskriminasi sekaligus penggunaan sumber daya terbatas secara bertanggung jawab."
-        },
+    "uid": "TWK-HC-001",
+    "subtest": "TWK",
+    "category": "Konstitusi dan Tata Negara",
+    "question": "Pemerintah kabupaten menetapkan dua pola pelayanan administrasi. Pada hari kerja reguler, seluruh petugas tersedia, tetapi sebagian warga dari kelompok agama minoritas menghadapi hambatan untuk hadir karena jadwal pelayanan bertepatan dengan kewajiban keagamaan mereka. Pemerintah kemudian menyediakan satu hari pelayanan khusus setiap bulan dengan kapasitas terbatas. Evaluasi menunjukkan antrean kelompok tersebut meningkat dan beberapa permohonan melewati tenggat administrasi. Pemerintah berpendapat bahwa tidak terjadi diskriminasi karena semua warga secara formal tetap memiliki hak yang sama. Penilaian yang paling tepat adalah ...",
+    "options": [
+      "Kebijakan dapat dipertahankan selama perbedaan jadwal tidak didasarkan pada larangan eksplisit dan kelompok terdampak tetap memiliki kesempatan mengajukan permohonan.",
+      "Kebijakan harus dinilai berdasarkan kesetaraan akses substantif; pemerintah perlu menguji apakah penyesuaian yang tersedia benar-benar efektif dan tidak membebankan kerugian yang tidak proporsional.",
+      "Kebijakan dapat dibenarkan sebagai diskresi administratif apabila pemerintah dapat menunjukkan bahwa pembagian jadwal meningkatkan efisiensi pelayanan bagi sebagian besar penduduk.",
+      "Pemerintah wajib menyeragamkan seluruh jadwal pelayanan karena setiap diferensiasi administratif berpotensi bertentangan dengan prinsip persamaan di hadapan hukum.",
+      "Kebijakan dapat dipertahankan sementara dengan memberikan kompensasi administratif kepada warga yang terlambat, selama penyebab keterlambatan berasal dari keterbatasan jadwal."
+    ],
+    "correctIndex": 1,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Persamaan di hadapan hukum tidak berhenti pada kesamaan hak secara formal. Negara juga harus memperhatikan dampak nyata suatu kebijakan terhadap akses warga. Penyesuaian administratif dapat dibenarkan apabila efektif, proporsional, dan tidak menghasilkan hambatan yang secara tidak wajar membebani kelompok tertentu. Penyeragaman mutlak juga bukan satu-satunya jalan karena akomodasi yang tepat justru dapat mewujudkan kesetaraan substantif."
+  },
+  {
+    "uid": "TWK-HC-002",
+    "subtest": "TWK",
+    "category": "Pancasila",
+    "question": "Dalam musyawarah penyusunan kebijakan anggaran, 80 persen peserta menyetujui pengalihan dana pelayanan kesehatan dasar untuk pembangunan fasilitas ekonomi. Kelompok minoritas mengajukan data bahwa wilayah mereka belum memiliki akses kesehatan yang memadai. Pimpinan telah memberi kesempatan menyampaikan pendapat, tetapi belum menguji validitas data maupun membandingkan alternatif pembiayaan. Sebagian peserta menganggap penolakan untuk segera melakukan pemungutan suara sebagai pengabaian demokrasi. Tindakan yang paling tepat berdasarkan sila keempat adalah ...",
+    "options": [
+      "Melaksanakan pemungutan suara karena seluruh peserta memiliki kedudukan setara, sedangkan keberatan minoritas dapat menjadi bahan evaluasi setelah kebijakan disahkan.",
+      "Menangguhkan keputusan tanpa batas sampai seluruh peserta mencapai persetujuan, karena hasil musyawarah tidak dapat dianggap sah apabila masih terdapat pihak yang menolak.",
+      "Meminta pimpinan menetapkan prioritas berdasarkan mandat mayoritas, kemudian memberikan ruang keberatan melalui mekanisme pengawasan anggaran.",
+      "Menguji relevansi data, memperbandingkan konsekuensi alternatif, dan melanjutkan musyawarah sebelum menggunakan pemungutan suara apabila mufakat tidak tercapai secara wajar.",
+      "Menerima rancangan mayoritas dengan mengalokasikan sebagian dana kompensasi kepada wilayah terdampak agar keseimbangan kepentingan tetap terjaga."
+    ],
+    "correctIndex": 3,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Sila keempat tidak menyamakan demokrasi dengan kemenangan suara terbanyak. Hikmat kebijaksanaan mengharuskan pendapat dan bukti yang relevan dipertimbangkan sebelum keputusan diambil. Namun, musyawarah juga tidak berarti setiap peserta memiliki hak veto. Pemungutan suara dapat menjadi mekanisme penyelesaian setelah upaya musyawarah dilakukan secara sungguh-sungguh."
+  },
+  {
+    "uid": "TWK-HC-003",
+    "subtest": "TWK",
+    "category": "Integritas dan Etika Publik",
+    "question": "Dalam seleksi profesional BUMN, dua pelamar memperoleh nilai akhir hampir identik. Pelamar pertama unggul dalam pengalaman kerja yang relevan, sedangkan pelamar kedua memiliki sertifikasi tambahan yang tidak tercantum sebagai kriteria penilaian. Direksi meminta pelamar kedua diprioritaskan karena memiliki hubungan keluarga dengan pejabat mitra strategis. Panitia kemudian menemukan bahwa salah satu anggota tim penilai juga pernah bekerja bersama pelamar pertama. Tindakan yang paling tepat untuk menjaga integritas keputusan adalah ...",
+    "options": [
+      "Mempertahankan hasil awal karena pengalaman kerja merupakan indikator paling relevan, sedangkan hubungan profesional antara penilai dan pelamar pertama tidak otomatis memengaruhi objektivitas.",
+      "Memberikan bobot tambahan pada sertifikasi pelamar kedua sepanjang dapat dikaitkan dengan kebutuhan organisasi dan memperoleh persetujuan direksi.",
+      "Mendokumentasikan potensi konflik kepentingan, menilai kebutuhan pengunduran diri penilai terkait, serta menerapkan kembali kriteria yang telah ditetapkan secara konsisten.",
+      "Mengganti seluruh anggota tim penilai agar keputusan baru tidak dipengaruhi hubungan profesional maupun kepentingan direksi.",
+      "Meminta direksi menetapkan pelamar terpilih berdasarkan kepentingan strategis organisasi, sementara panitia bertanggung jawab memastikan seluruh prosedur administratif terpenuhi."
+    ],
+    "correctIndex": 2,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Meritokrasi menuntut kriteria yang relevan, konsisten, dan ditetapkan secara transparan. Potensi konflik kepentingan harus diungkap serta dikelola, tetapi tidak otomatis membatalkan seluruh proses. Mengganti seluruh penilai juga tidak selalu proporsional. Intervensi hubungan keluarga dan penambahan bobot yang tidak ditetapkan sebelumnya tidak dapat menjadi dasar pemilihan."
+  },
+  {
+    "uid": "TWK-HC-004",
+    "subtest": "TWK",
+    "category": "Konstitusi dan Tata Negara",
+    "question": "Dalam keadaan wabah, pemerintah menerapkan pembatasan kegiatan masyarakat berdasarkan rekomendasi ahli dan dasar hukum yang berlaku. Tiga bulan kemudian, data epidemiologis menunjukkan penurunan risiko secara signifikan, tetapi pemerintah mempertahankan pembatasan nasional karena sebagian daerah masih memiliki tingkat penularan tinggi. Pemerintah juga menghadapi risiko peningkatan mobilitas lintas daerah apabila pembatasan dilonggarkan secara tidak seragam. Pendekatan konstitusional yang paling tepat adalah ...",
+    "options": [
+      "Mempertahankan pembatasan nasional karena keseragaman penerapan merupakan bagian dari kepastian hukum dan mencegah perbedaan perlakuan antarwilayah.",
+      "Mengakhiri pembatasan di seluruh wilayah karena penurunan risiko secara nasional menunjukkan bahwa tujuan pembatasan awal telah tercapai.",
+      "Mempertahankan kebijakan sampai tersedia keputusan politik baru karena perubahan pembatasan hak memerlukan legitimasi yang setara dengan penetapan awal.",
+      "Menyerahkan penyesuaian kepada masing-masing kepala daerah karena variasi epidemiologis merupakan persoalan teknis yang tidak memerlukan standar nasional.",
+      "Mengevaluasi pembatasan berdasarkan risiko aktual, dampak lintas wilayah, dan alternatif yang lebih ringan, kemudian menyesuaikan cakupan secara berkala dengan indikator yang dapat dipertanggungjawabkan."
+    ],
+    "correctIndex": 4,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Pembatasan hak harus terus memenuhi asas legalitas, kebutuhan, dan proporsionalitas. Perbedaan risiko antardaerah perlu diperhitungkan, tetapi dampak lintas wilayah juga tidak boleh diabaikan. Karena itu, pendekatan berbasis indikator dan evaluasi berkala lebih tepat daripada mempertahankan atau menghapus seluruh pembatasan secara otomatis."
+  },
+  {
+    "uid": "TWK-HC-005",
+    "subtest": "TWK",
+    "category": "Integritas dan Etika Publik",
+    "question": "Seorang aparatur menemukan bahwa atasannya meminta perubahan kategori kerentanan penerima bantuan. Alasan yang disampaikan adalah terdapat warga yang secara administratif memenuhi syarat, tetapi dianggap lebih membutuhkan bantuan karena memiliki kedekatan dengan pemerintah daerah. Data awal menunjukkan sebagian warga yang akan dikeluarkan justru memiliki tingkat kerentanan lebih tinggi. Atasan meminta pengesahan dilakukan sebelum audit berikutnya. Aparatur tersebut juga mengetahui bahwa kanal pengaduan internal dikelola oleh unit yang berada di bawah koordinasi atasan yang sama. Tindakan paling dapat dipertanggungjawabkan adalah ...",
+    "options": [
+      "Menunda pengesahan, mempertahankan integritas data awal, mendokumentasikan dasar perubahan, dan menggunakan mekanisme pengawasan yang independen serta sah sesuai kewenangannya.",
+      "Meminta atasan memberikan instruksi tertulis, kemudian meneruskan daftar kepada unit pengawasan internal agar penilaian tanggung jawab dapat dilakukan setelah pengesahan.",
+      "Melakukan verifikasi ulang bersama tim berbeda dan menerima perubahan apabila hasil pemeriksaan menunjukkan penerima baru memenuhi persyaratan administratif.",
+      "Menyampaikan keberatan secara langsung kepada atasan, kemudian mengikuti keputusan akhir pimpinan selama perubahan tidak menghapus seluruh hak warga untuk mengajukan bantuan.",
+      "Mengembalikan daftar kepada unit verifikasi tanpa memberikan alasan terperinci agar petugas tidak terlibat dalam konflik antara kebijakan pimpinan dan hasil pemeriksaan data."
+    ],
+    "correctIndex": 0,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Integritas aparatur mengharuskan penolakan terhadap manipulasi kriteria dan data. Instruksi tertulis tidak otomatis melegalkan tindakan yang bertentangan dengan ketentuan. Dokumentasi yang sah, perlindungan jejak administrasi, serta pemilihan kanal pengawasan yang memiliki independensi relevan diperlukan agar pelaporan tidak berhenti pada unit yang berpotensi memiliki konflik kepentingan."
+  }
+  {
+    "uid": "TWK-HC-006",
+    "subtest": "TWK",
+    "category": "Pancasila",
+    "question": "Pemerintah menetapkan proyek infrastruktur strategis yang melewati wilayah adat. Kajian ekonomi menunjukkan manfaat nasional yang besar, sedangkan kajian sosial menunjukkan adanya potensi hilangnya sumber penghidupan dan situs budaya. Sebagian perwakilan komunitas menyetujui proyek dengan syarat kompensasi, tetapi kelompok lain mempertanyakan legitimasi perwakilan tersebut. Pemerintah menghadapi tenggat pendanaan dan berpendapat bahwa persetujuan awal telah memenuhi prosedur administratif. Dalam perspektif Pancasila, keputusan yang paling tepat adalah ...",
+    "options": [
+      "Melanjutkan proyek berdasarkan persetujuan perwakilan yang telah diakui, kemudian memastikan kompensasi mencakup kerugian ekonomi dan pelestarian budaya.",
+      "Menghentikan proyek sampai seluruh anggota komunitas memberikan persetujuan individual, karena kepentingan masyarakat adat tidak dapat diwakili melalui mekanisme kolektif.",
+      "Mempertahankan keputusan awal dengan menambahkan program pemulihan ekonomi, karena kepentingan pembangunan nasional dapat didahulukan apabila manfaat agregatnya lebih besar.",
+      "Memeriksa legitimasi representasi, membuka penilaian alternatif secara bermakna, dan menyeimbangkan kepentingan pembangunan dengan hak komunitas melalui mitigasi yang dapat dipertanggungjawabkan.",
+      "Menyerahkan penyelesaian kepada lembaga adat karena legitimasi sosial dan budaya merupakan ranah internal komunitas yang tidak seharusnya ditentukan pemerintah."
+    ],
+    "correctIndex": 3,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Keadilan sosial dan penghormatan terhadap martabat manusia harus berjalan bersama kepentingan pembangunan. Persetujuan awal tidak otomatis menyelesaikan persoalan apabila representasi komunitas dipertanyakan atau dampak belum dinilai secara memadai. Sebaliknya, persetujuan individual seluruh anggota bukan satu-satunya mekanisme yang sah. Pemerintah harus menghormati mekanisme representasi komunitas sekaligus memastikan partisipasi bermakna dan perlindungan hak."
+  },
+  {
+    "uid": "TWK-HC-007",
+    "subtest": "TWK",
+    "category": "Konstitusi dan Tata Negara",
+    "question": "Seorang aktivis mengkritik kebijakan distribusi air pemerintah dengan menyertakan dokumen yang sebagian datanya belum terverifikasi. Unggahan tersebut juga menyebut suatu kelompok masyarakat sebagai pihak yang sengaja meracuni sumber air. Pemeriksaan awal menemukan bahwa klaim tersebut belum memiliki dukungan bukti memadai, sementara kritik terhadap distribusi air justru didukung sejumlah dokumen resmi. Pemerintah meminta seluruh unggahan dihapus dengan alasan menjaga ketertiban umum. Respons yang paling sesuai dengan prinsip negara hukum demokratis adalah ...",
+    "options": [
+      "Mendukung penghapusan seluruh unggahan karena penyebaran informasi yang belum terverifikasi dapat menimbulkan gangguan ketertiban, terlepas dari substansi kritiknya.",
+      "Mempertahankan seluruh unggahan karena kritik terhadap pemerintah merupakan bentuk pengawasan publik yang harus memperoleh perlindungan luas.",
+      "Memisahkan substansi kritik yang dilindungi dari klaim faktual yang perlu diverifikasi, kemudian menilai dugaan pelanggaran berdasarkan unsur hukum dan prosedur yang berlaku.",
+      "Meminta pengunggah memperbaiki informasi terlebih dahulu dan menganggap persoalan selesai apabila ia bersedia menyampaikan klarifikasi kepada publik.",
+      "Menyerahkan penilaian kepada platform digital karena pembatasan konten merupakan persoalan tata kelola informasi, bukan persoalan perlindungan hak konstitusional."
+    ],
+    "correctIndex": 2,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Kebebasan berekspresi dan pengawasan publik harus dilindungi, tetapi tidak menjadikan setiap klaim faktual kebal dari pemeriksaan hukum. Negara harus membedakan kritik kebijakan dari dugaan pelanggaran, menguji unsur hukum secara objektif, serta menerapkan pembatasan secara sah dan proporsional. Ketidakakuratan informasi saja tidak otomatis membuktikan adanya tindak pidana."
+  },
+  {
+    "uid": "TWK-HC-008",
+    "subtest": "TWK",
+    "category": "Bhinneka Tunggal Ika",
+    "question": "Pemerintah menerapkan sistem pelayanan digital nasional dengan terminologi dan prosedur yang seragam. Evaluasi menunjukkan bahwa sistem tersebut meningkatkan efisiensi secara keseluruhan, tetapi tingkat kegagalan pengajuan lebih tinggi pada wilayah yang menggunakan bahasa daerah dalam komunikasi sehari-hari. Sebagian pejabat mengusulkan sistem terpisah berdasarkan bahasa lokal, sedangkan pejabat lain menilai semua warga harus mengikuti format yang sama demi integrasi nasional. Kebijakan yang paling mencerminkan Persatuan Indonesia adalah ...",
+    "options": [
+      "Mempertahankan sistem nasional tanpa perubahan, tetapi memperluas sosialisasi agar seluruh masyarakat secara bertahap menguasai terminologi administrasi yang telah ditetapkan.",
+      "Mengembangkan antarmuka dan pendampingan multibahasa dengan tetap mempertahankan standar hukum, data, dan interoperabilitas sistem pelayanan nasional.",
+      "Membentuk sistem administratif daerah yang terpisah agar setiap wilayah dapat menentukan terminologi dan prosedur sesuai karakteristik budayanya.",
+      "Mengizinkan setiap petugas menerjemahkan prosedur berdasarkan pemahaman lokal, kemudian menyelaraskan perbedaan administrasi ketika data dikumpulkan secara nasional.",
+      "Menyediakan layanan penerjemahan hanya untuk pemohon yang gagal menggunakan sistem utama agar keseragaman nasional tidak terganggu oleh penyesuaian tambahan."
+    ],
+    "correctIndex": 1,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Persatuan Indonesia tidak mensyaratkan keseragaman seluruh bentuk komunikasi. Integrasi nasional justru dapat diperkuat dengan mempertahankan standar substantif dan interoperabilitas sambil menyesuaikan antarmuka agar akses setara. Sistem terpisah berisiko memecah standar, sedangkan penerjemahan tanpa pedoman dapat menimbulkan inkonsistensi administratif."
+  },
+  {
+    "uid": "TWK-HC-009",
+    "subtest": "TWK",
+    "category": "Bhinneka Tunggal Ika",
+    "question": "Sebuah fasilitas olahraga dibangun menggunakan anggaran publik dan sejak awal dirancang untuk melayani masyarakat umum. Selama delapan tahun, satu kelompok warga mengelola fasilitas tersebut dengan biaya swadaya. Kelompok lain kemudian mengajukan akses berdasarkan kebutuhan kegiatan komunitas yang juga bersifat publik. Kelompok pengelola berpendapat bahwa penguasaan historis dan kontribusi pemeliharaan memberi mereka hak prioritas. Pemerintah menemukan bahwa pengaturan sebelumnya tidak pernah menetapkan hak eksklusif maupun mekanisme pembagian akses. Keputusan yang paling tepat adalah ...",
+    "options": [
+      "Memberikan prioritas kepada kelompok pengelola dengan kewajiban menyediakan waktu penggunaan bagi kelompok lain berdasarkan kapasitas fasilitas yang tersisa.",
+      "Membagi waktu penggunaan secara sama rata karena kesetaraan antarkelompok harus menjadi pertimbangan utama dalam pemanfaatan fasilitas publik.",
+      "Menyerahkan pengelolaan kepada kelompok yang memiliki kontribusi pembiayaan terbesar karena keberlanjutan aset publik membutuhkan kepastian tanggung jawab operasional.",
+      "Mengembalikan seluruh pengelolaan kepada pemerintah dan menghentikan penggunaan oleh kedua kelompok sampai aturan baru ditetapkan secara formal.",
+      "Mengakui kontribusi pemeliharaan sebagai faktor relevan tanpa mengubah status fasilitas publik, kemudian menetapkan akses berdasarkan kebutuhan, fungsi, dan aturan yang transparan."
+    ],
+    "correctIndex": 4,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Kontribusi historis merupakan pertimbangan yang relevan dalam pengelolaan, tetapi tidak otomatis melahirkan hak eksklusif atas fasilitas publik. Kesetaraan juga tidak selalu berarti pembagian waktu identik tanpa memperhitungkan kebutuhan dan fungsi. Pemerintah perlu menjaga sifat publik fasilitas sekaligus merumuskan mekanisme akses yang adil, terbuka, dan dapat dievaluasi."
+  },
+  {
+    "uid": "TWK-HC-010",
+    "subtest": "TWK",
+    "category": "Konstitusi dan Tata Negara",
+    "question": "Seorang wajib pajak menerima surat ketetapan pajak yang menurut perhitungannya memuat transaksi ganda. Pada saat bersamaan, ia menemukan laporan penggunaan penerimaan pajak yang tidak menjelaskan sejumlah pengeluaran pemerintah. Ia berpendapat bahwa kedua persoalan tersebut saling berkaitan karena kewajiban warga seharusnya sejalan dengan akuntabilitas negara. Ia mempertimbangkan untuk menunda pembayaran seluruh ketetapan sampai pemerintah memberikan penjelasan. Sikap yang paling tepat adalah ...",
+    "options": [
+      "Memisahkan pengawasan terhadap penggunaan penerimaan negara dari penyelesaian sengketa ketetapan, menggunakan prosedur keberatan atau pembetulan yang tersedia, dan memenuhi kewajiban yang tetap sah sesuai ketentuan.",
+      "Menunda seluruh pembayaran sampai pemerintah menjelaskan penggunaan penerimaan, karena hubungan timbal balik antara hak dan kewajiban merupakan dasar keadilan perpajakan.",
+      "Membayar berdasarkan perhitungan pribadi terlebih dahulu dan meminta koreksi administrasi kemudian, karena kewajiban material lebih penting daripada ketepatan ketetapan formal.",
+      "Membayar seluruh ketetapan tanpa mengajukan keberatan, kemudian menyampaikan pengawasan terhadap penggunaan penerimaan melalui mekanisme transparansi publik.",
+      "Mengajukan keberatan terhadap ketetapan sekaligus menuntut audit penggunaan penerimaan sebagai satu rangkaian penyelesaian agar kedua persoalan memperoleh kepastian bersamaan."
+    ],
+    "correctIndex": 0,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Hak mengawasi keuangan negara dan hak menggugat ketetapan pajak merupakan dua mekanisme yang berbeda. Wajib pajak dapat mengajukan keberatan atau pembetulan sesuai prosedur yang berlaku, tetapi ketidakpuasan terhadap transparansi pengeluaran tidak otomatis menghapus kewajiban perpajakan. Ketentuan pembayaran selama sengketa harus mengikuti aturan perpajakan yang relevan."
+    }
+    {
+    "uid": "TWK-HC-011",
+    "subtest": "TWK",
+    "category": "Nasionalisme dan NKRI",
+    "question": "Dalam perundingan internasional mengenai standar pengelolaan sumber daya strategis, Indonesia menghadapi usulan ketentuan yang secara teknis dapat meningkatkan keberlanjutan lingkungan, tetapi berpotensi membatasi ruang kebijakan industri nasional. Sebagian delegasi menilai penerimaan ketentuan tersebut merupakan bentuk kepatuhan terhadap komitmen global, sedangkan pihak lain menganggap penolakannya merupakan keharusan untuk mempertahankan kedaulatan. Hasil kajian independen menunjukkan bahwa beberapa ketentuan dapat diadopsi tanpa menghilangkan kewenangan nasional, sementara ketentuan lainnya memerlukan penyesuaian. Strategi diplomasi yang paling mencerminkan nasionalisme konstitusional adalah ...",
+    "options": [
+      "Menerima keseluruhan standar karena keterlibatan dalam kesepakatan internasional merupakan bagian dari tanggung jawab Indonesia sebagai anggota masyarakat dunia.",
+      "Menolak ketentuan yang berpotensi membatasi kebijakan nasional, kemudian menyampaikan alternatif domestik sebagai bentuk perlindungan kedaulatan.",
+      "Memilah ketentuan berdasarkan konsekuensi hukum dan kepentingan strategis, merundingkan penyesuaian yang diperlukan, serta mempertahankan ruang pengambilan keputusan nasional.",
+      "Menunda seluruh komitmen sampai pemerintah menyelesaikan harmonisasi regulasi domestik agar tidak muncul pertentangan antara kewajiban internasional dan kepentingan nasional.",
+      "Menerima ketentuan yang memiliki manfaat lingkungan, tetapi meminta pengecualian bagi sektor strategis nasional berdasarkan pertimbangan kepentingan ekonomi jangka panjang."
+    ],
+    "correctIndex": 2,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Nasionalisme konstitusional tidak identik dengan penolakan terhadap kerja sama internasional ataupun penerimaan tanpa pertimbangan. Indonesia perlu menjaga kedaulatan dan kepentingan nasional sekaligus menjalankan tanggung jawab internasional. Pemilahan ketentuan, negosiasi penyesuaian, serta perlindungan ruang kebijakan nasional merupakan pendekatan yang paling seimbang. Pembukaan UUD 1945 juga menegaskan komitmen Indonesia untuk ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial."
+  },
+  {
+    "uid": "TWK-HC-012",
+    "subtest": "TWK",
+    "category": "Integritas dan Etika Publik",
+    "question": "Seorang pegawai menerima laporan dari peneliti keamanan independen bahwa aplikasi instansinya memiliki celah yang berpotensi membuka data pribadi. Peneliti tersebut menyertakan tangkapan layar yang memperlihatkan sebagian informasi sensitif dan meminta kepastian bahwa laporannya tidak akan diabaikan. Pengelola aplikasi belum memberikan tanggapan, sementara pimpinan meminta pegawai memastikan terlebih dahulu apakah celah tersebut benar-benar dapat dieksploitasi sebelum meneruskannya. Pegawai tidak memiliki kewenangan pengujian keamanan. Tindakan yang paling dapat dipertanggungjawabkan adalah ...",
+    "options": [
+      "Meminta peneliti memperluas bukti teknis dengan menunjukkan lebih banyak sampel data agar tingkat ancaman dapat dinilai sebelum insiden dilaporkan.",
+      "Meneruskan tangkapan layar kepada seluruh pejabat terkait agar tanggung jawab penanganan tidak hanya berada pada pengelola aplikasi.",
+      "Mencoba mereproduksi celah menggunakan akun internal yang tidak aktif agar pegawai dapat memastikan kebenaran laporan tanpa melibatkan pengguna lain.",
+      "Meminta peneliti mempublikasikan temuannya apabila pengelola aplikasi tidak segera merespons, sehingga instansi memperoleh tekanan untuk melakukan perbaikan.",
+      "Mengamankan laporan melalui mekanisme yang sah, membatasi penyebaran bukti sensitif, segera meneruskannya kepada fungsi penanganan insiden, dan meminta pengujian terotorisasi oleh pihak kompeten."
+    ],
+    "correctIndex": 4,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Integritas dan tanggung jawab profesional menuntut pegawai melindungi data sekaligus memastikan kerentanan ditangani. Pegawai tidak perlu melakukan eksploitasi sendiri untuk membuktikan laporan apabila tidak memiliki kewenangan. Bukti harus dijaga dengan prinsip pembatasan akses, laporan diteruskan melalui mekanisme insiden, dan validasi teknis dilakukan oleh pihak yang berwenang. Tindakan ini menghindari perluasan risiko sekaligus mencegah pengabaian temuan."
+  },
+  {
+    "uid": "TWK-HC-013",
+    "subtest": "TWK",
+    "category": "Bela Negara",
+    "question": "Sebuah perusahaan yang mengoperasikan infrastruktur energi nasional menghadapi gangguan besar akibat bencana alam. Pemerintah meminta perusahaan mempertahankan layanan minimum, sementara sejumlah tenaga ahli mengusulkan pemulihan cepat dengan mengabaikan sebagian prosedur keselamatan karena keterlambatan pasokan energi dapat berdampak pada fasilitas publik. Manajemen harus menentukan tindakan yang mencerminkan tanggung jawab warga negara dalam pembelaan negara tanpa mengabaikan hukum dan keselamatan. Keputusan yang paling tepat adalah ...",
+    "options": [
+      "Mengutamakan pemulihan seluruh kapasitas energi secepat mungkin karena keberlangsungan infrastruktur strategis merupakan kepentingan pertahanan nasional.",
+      "Mempertahankan layanan minimum berdasarkan prioritas fasilitas vital, menjalankan pemulihan bertahap sesuai standar keselamatan, dan mengoordinasikan sumber daya dengan otoritas terkait.",
+      "Menyerahkan seluruh keputusan operasional kepada pemerintah karena penanganan infrastruktur strategis pada keadaan darurat merupakan kewenangan negara.",
+      "Memprioritaskan fasilitas yang memiliki dampak ekonomi terbesar agar pemulihan aktivitas nasional dapat berlangsung sebelum layanan lainnya dinormalisasi.",
+      "Menunda seluruh pemulihan sampai kondisi dinyatakan aman sepenuhnya, kemudian melaksanakan perbaikan secara serentak untuk mencegah perbedaan standar keselamatan."
+    ],
+    "correctIndex": 1,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Bela negara dalam kehidupan sipil dapat diwujudkan melalui pengabdian profesional dan kontribusi menjaga keberlangsungan kepentingan nasional. Namun, kepentingan strategis tidak membenarkan pengabaian hukum dan keselamatan. Penentuan layanan minimum, prioritas fasilitas vital, pemulihan bertahap, dan koordinasi antarlembaga menunjukkan tanggung jawab yang seimbang. Hal ini sejalan dengan Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945."
+  },
+  {
+    "uid": "TWK-HC-014",
+    "subtest": "TWK",
+    "category": "Integritas dan Etika Publik",
+    "question": "Seorang ASN bertugas sebagai pejabat teknis yang memeriksa kelayakan administrasi penggunaan fasilitas publik. Menjelang pemilihan kepala daerah, saudaranya mencalonkan diri dan mengajukan permohonan penggunaan fasilitas tersebut untuk kegiatan dialog publik. Permohonan serupa juga diajukan oleh kandidat lain dengan persyaratan yang hampir identik. Atasan meminta ASN tersebut tetap memproses seluruh permohonan karena penarikan diri dari tugas dapat memperlambat pelayanan. Tindakan yang paling tepat adalah ...",
+    "options": [
+      "Memproses seluruh permohonan dengan standar yang sama dan tidak mengungkap hubungan keluarga karena keputusan administratif dapat diuji melalui dokumen persyaratan.",
+      "Menolak seluruh permohonan yang berkaitan dengan kandidat politik agar tidak muncul persepsi keberpihakan terhadap salah satu peserta pemilihan.",
+      "Memproses permohonan saudaranya terlebih dahulu dengan pemeriksaan tambahan agar tidak muncul dugaan bahwa hubungan keluarga menyebabkan perlakuan diskriminatif.",
+      "Mengungkap potensi konflik kepentingan dan meminta penugasan pemeriksaan dialihkan kepada pejabat yang tidak memiliki hubungan pribadi, tanpa menghambat layanan berdasarkan kriteria yang berlaku.",
+      "Meminta seluruh kandidat mengajukan permohonan melalui pimpinan instansi agar keputusan penggunaan fasilitas tidak lagi menjadi tanggung jawab pejabat teknis."
+    ],
+    "correctIndex": 3,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Netralitas ASN harus dijaga bersamaan dengan profesionalitas pelayanan. Hubungan keluarga tidak otomatis membuat seluruh proses administratif tidak sah, tetapi menciptakan potensi konflik kepentingan yang perlu dikelola. Pengungkapan hubungan tersebut dan pengalihan pemeriksaan kepada pejabat independen merupakan langkah yang lebih tepat daripada mempertahankan keterlibatan langsung atau menolak seluruh permohonan. Pelayanan tetap harus mengikuti persyaratan yang objektif dan setara."
+  },
+  {
+    "uid": "TWK-HC-015",
+    "subtest": "TWK",
+    "category": "Pancasila",
+    "question": "Dalam operasi penyelamatan setelah gempa, pemerintah hanya memiliki sumber daya evakuasi yang cukup untuk menangani satu dari dua lokasi dalam tahap pertama. Lokasi A memiliki jumlah warga terdampak lebih besar, tetapi sebagian besar masih dapat mengakses tempat aman secara mandiri. Lokasi B memiliki jumlah warga lebih sedikit, tetapi hasil pemantauan menunjukkan adanya kelompok dengan kondisi kritis dan waktu keselamatan yang lebih terbatas. Kedua lokasi memiliki tingkat kerusakan infrastruktur yang hampir sama. Prinsip pengambilan keputusan yang paling mencerminkan kemanusiaan dan keadilan sosial adalah ...",
+    "options": [
+      "Menetapkan prioritas berdasarkan urgensi keselamatan, tingkat kerentanan, dan kemungkinan manfaat intervensi, kemudian mengevaluasi ulang alokasi sumber daya ketika kondisi berubah.",
+      "Membagi sumber daya secara proporsional berdasarkan jumlah penduduk terdampak agar setiap kelompok memperoleh bagian yang sebanding dengan skala bencana.",
+      "Memprioritaskan lokasi dengan jumlah korban potensial terbesar karena penyelamatan dengan dampak agregat tertinggi merupakan bentuk tanggung jawab kemanusiaan.",
+      "Menggunakan urutan laporan resmi sebagai dasar prioritas agar keputusan dapat dipertanggungjawabkan melalui prosedur administratif yang konsisten.",
+      "Memilih lokasi dengan akses operasional paling mudah agar sumber daya terbatas dapat dimanfaatkan secara maksimal dan risiko petugas dapat dikendalikan."
+    ],
+    "correctIndex": 0,
+    "optionScores": [0, 0, 0, 0, 0],
+    "explanation": "Keadilan dalam situasi darurat tidak selalu berarti pembagian sumber daya secara identik. Keputusan harus mempertimbangkan urgensi keselamatan, kerentanan, dan efektivitas intervensi. Jumlah penduduk, aksesibilitas, serta urutan laporan dapat menjadi informasi pendukung, tetapi tidak boleh menjadi satu-satunya dasar. Evaluasi berkelanjutan diperlukan agar perubahan kondisi tidak menyebabkan ketidakadilan dalam penyaluran bantuan. Prinsip ini mencerminkan kemanusiaan yang adil dan beradab serta keadilan sosial."
+  },
         {
             "uid": "TWK-HC-016",
             "subtest": "TWK",
@@ -397,48 +305,36 @@ const QUESTION_BANK = {
             "explanation": "Kesalahan yang dapat memengaruhi keputusan harus dikoreksi secara terbuka kepada pihak yang telah menerima data, bukan hanya diperbaiki pada salinan internal. Pembinaan dilakukan dengan mengingatkan prosedur dan mencari penyebab agar tidak berulang, sementara pencatatan serta pelaporan mengikuti ketentuan yang berlaku."
         },
         {
-            "uid": "TWK-HC-019",
-            "subtest": "TWK",
-            "category": "Bhinneka Tunggal Ika",
-            "question": "Sebuah kelompok menyebarkan ajakan aksi dengan mengutip kebebasan berekspresi dan identitas kebangsaan. Sebagian unggahannya berisi kritik kebijakan yang sah, tetapi unggahan lain secara spesifik mengajak menyerang kelompok warga tertentu. Respons yang paling tepat dalam negara demokratis adalah …",
-            "options": [
-                "Meminta platform menghapus seluruh unggahan kelompok tersebut karena pencampuran kritik dan ajakan kekerasan menunjukkan ancaman terhadap persatuan.",
-                "Membiarkan seluruh unggahan beredar sampai kekerasan benar-benar terjadi agar kebebasan berekspresi tidak dibatasi berdasarkan dugaan.",
-                "Mengutamakan dialog dengan pengelola kelompok dan menghindari pelaporan agar konflik tidak semakin meluas di ruang publik.",
-                "Melindungi kritik yang sah, tetapi menindak ajakan kekerasan melalui mekanisme hukum yang proporsional dengan bukti dan prosedur yang berlaku.",
-                "Membatasi kegiatan kelompok secara keseluruhan apabila sebagian anggotanya menyebarkan ajakan kekerasan, tanpa perlu membedakan peran atau konten."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Negara demokratis wajib melindungi kritik dan ekspresi yang sah, tetapi perlindungan tersebut tidak mencakup ajakan melakukan kekerasan terhadap warga lain. Respons harus membedakan konten dan perbuatan, didasarkan pada bukti, serta menggunakan mekanisme hukum yang proporsional. Menyamakan seluruh kritik dengan hasutan justru berisiko membatasi kebebasan secara berlebihan."
-        },
-        {
-            "uid": "TWK-HC-020",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Layanan administrasi digital menurunkan biaya dan waktu pemrosesan. Evaluasi menemukan bahwa sebagian warga di wilayah terpencil terkendala jaringan, sementara warga lanjut usia dan penyandang disabilitas menghadapi hambatan antarmuka. Pemerintah ingin mempertahankan efisiensi tanpa menciptakan ketidaksetaraan akses. Kebijakan yang paling tepat adalah …",
-            "options": [
-                "Menjadikan kanal digital sebagai satu-satunya jalur setelah masa sosialisasi, karena keseragaman kanal akan mendorong peningkatan literasi digital masyarakat.",
-                "Menyediakan loket manual permanen dengan prosedur berbeda untuk kelompok yang mengalami hambatan, agar layanan digital tetap dapat berjalan tanpa penyesuaian sistem.",
-                "Memberikan pengecualian berdasarkan permohonan individual, sementara instansi mempertahankan rancangan digital yang sama untuk seluruh pengguna.",
-                "Memperluas jaringan dan pelatihan terlebih dahulu, kemudian mengalihkan seluruh layanan ke kanal digital setelah indikator penggunaan meningkat.",
-                "Mempertahankan manfaat kanal digital, memperbaiki aksesibilitas dan infrastruktur, serta menyediakan bantuan atau kanal alternatif yang setara selama hambatan belum teratasi."
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Keadilan sosial menuntut manfaat digitalisasi dapat diakses oleh kelompok dengan kondisi berbeda. Pemerintah perlu memperbaiki aksesibilitas, infrastruktur, dan pendampingan, serta mempertahankan kanal alternatif yang setara ketika hambatan belum dapat diatasi. Efisiensi tidak boleh dicapai dengan memindahkan beban eksklusi kepada warga yang paling sulit mengakses teknologi."
+              "uid": "TWK-HC-019",
+              "subtest": "TWK",
+              "category": "Bhinneka Tunggal Ika",
+              "question": "Sebuah museum daerah sedang menyusun pameran sejarah pembentukan wilayahnya. Tim kurator menemukan bahwa arsip resmi lebih banyak mendokumentasikan kontribusi kelompok masyarakat yang memiliki hubungan dekat dengan pemerintahan pada masa lalu. Kelompok lain menyampaikan bukti bahwa komunitas mereka juga berperan penting, tetapi kontribusinya jarang dicatat dalam arsip resmi. Sebagian kurator khawatir penambahan narasi tersebut akan mengubah sejarah yang selama ini dikenal masyarakat. Pendekatan paling tepat adalah …",
+              "options": [
+                "Mempertahankan narasi utama berdasarkan arsip resmi karena sumber tertulis yang telah dilembagakan memiliki tingkat kepastian lebih tinggi daripada ingatan komunitas.",
+                "Memberikan ruang pamer yang sama besar kepada setiap kelompok agar tidak muncul kesan bahwa museum mengutamakan satu identitas masyarakat.",
+                "Memverifikasi berbagai sumber sejarah, melibatkan komunitas terkait dalam proses kurasi, dan menyajikan kontribusi yang beragam secara proporsional tanpa mengabaikan konteks sejarah bersama.",
+                "Mengutamakan kesaksian kelompok yang selama ini kurang terwakili sebagai bentuk koreksi terhadap ketimpangan dokumentasi sejarah sebelumnya.",
+                "Menyerahkan penentuan narasi kepada lembaga adat dan tokoh masyarakat agar museum tidak dianggap memihak dalam perbedaan ingatan sejarah."
+              ],
+              "correctIndex": 2,
+              "optionScores": [0, 0, 0, 0, 0],
+              "explanation": "Bhinneka Tunggal Ika menuntut penghormatan terhadap keberagaman tanpa menghilangkan identitas kebangsaan bersama. Kurasi sejarah harus mempertimbangkan berbagai sumber yang dapat diverifikasi dan memberi ruang bagi kelompok yang kurang terwakili. Kesetaraan tidak berarti setiap narasi harus memperoleh porsi identik atau seluruh kesaksian diterima tanpa pengujian. Penyajian yang proporsional, kontekstual, dan partisipatif merupakan pendekatan paling dapat dipertanggungjawabkan."
+         },
+         {
+              "uid": "TWK-HC-020",
+              "subtest": "TWK",
+              "category": "Pancasila",
+              "question": "Sebuah instansi menggunakan model analisis otomatis untuk menentukan calon penerima program pelatihan kerja. Evaluasi menunjukkan bahwa model tersebut cenderung memberikan nilai rendah kepada warga yang memiliki riwayat pekerjaan informal, meskipun sebagian dari mereka mempunyai kompetensi yang sesuai. Tim pengembang menyatakan bahwa model telah bekerja sesuai data historis dan menghasilkan keputusan yang konsisten. Langkah paling tepat berdasarkan prinsip keadilan sosial adalah …",
+              "options": [
+                "Mempertahankan hasil model karena konsistensi penerapan kriteria merupakan syarat objektivitas dan mencegah intervensi subjektif petugas.",
+                "Mengaudit relevansi variabel dan dampak keputusan model, memperbaiki kriteria yang menghasilkan bias, serta menyediakan peninjauan manusia dan mekanisme keberatan.",
+                "Menghapus seluruh penggunaan model otomatis karena keputusan yang menyangkut kesempatan warga harus sepenuhnya ditentukan melalui penilaian manual.",
+                "Memberikan tambahan nilai yang sama kepada seluruh pelamar dengan pengalaman kerja informal agar perbedaan hasil akibat data historis dapat dikompensasi.",
+                "Mempertahankan model untuk seleksi awal, tetapi memberikan pengecualian kepada pelamar yang mengajukan bukti bahwa pekerjaannya tidak tercatat secara formal."
+              ],
+              "correctIndex": 1,
+              "optionScores": [0, 0, 0, 0, 0],
+              "explanation": "Keadilan sosial mengharuskan kesempatan warga dinilai berdasarkan kriteria yang relevan, bukan semata-mata pola historis yang dapat membawa bias. Konsistensi algoritma tidak otomatis menjamin keadilan hasil. Audit variabel, evaluasi dampak, perbaikan model, peninjauan manusia, dan mekanisme keberatan memungkinkan teknologi tetap dimanfaatkan tanpa menghilangkan akuntabilitas keputusan publik."
         },
         {
             "uid": "TWK-HC-021",
@@ -492,7 +388,7 @@ const QUESTION_BANK = {
             "options": [
                 "Perppu merupakan peraturan pemerintah biasa yang kedudukannya selalu berada di bawah undang-undang dan tidak dapat menggantikan fungsi undang-undang.",
                 "Perppu hanya boleh berlaku setelah disetujui terlebih dahulu oleh DPR karena semua norma setingkat undang-undang harus mendapat persetujuan sebelum berlaku.",
-                "Perppu berlaku pada saat ditetapkan, tetapi harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan atau ditolak sesuai konstitusi.",
+                "Perppu berlaku setelah diundangkan, kemudian harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan atau ditolak sesuai konstitusi.",
                 "Perppu tetap berlaku selama Presiden mempertahankan penilaian kegentingan, sementara DPR dapat meminta penjelasan pada masa sidang berikutnya.",
                 "Perppu langsung berkedudukan sebagai undang-undang permanen sehingga tidak memerlukan pembahasan lebih lanjut."
             ],
@@ -504,7 +400,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Perppu berlaku pada saat ditetapkan, tetapi harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan atau ditolak sesuai konstitusi.\nDasar materi: Pasal 22 ayat (1)–(3) UUD 1945. Presiden berwenang menetapkan Perppu dalam hal ihwal kegentingan yang memaksa; Perppu harus mendapat persetujuan DPR pada persidangan berikut dan jika tidak mendapat persetujuan harus dicabut. Perppu berlaku sejak ditetapkan, tetapi tidak otomatis menjadi undang-undang permanen tanpa proses konstitusional tersebut."
+            "explanation": "Inti jawaban: Perppu berlaku setelah diundangkan, tetapi harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan. Jika tidak mendapat persetujuan DPR, Perppu harus dicabut.\nDasar materi: Pasal 22 ayat (1)–(3) UUD 1945 dan Pasal 87 UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan. Presiden berwenang menetapkan Perppu dalam hal ihwal kegentingan yang memaksa. Perppu harus memperoleh persetujuan DPR pada persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut. Mulai berlakunya peraturan juga perlu memperhatikan ketentuan pengundangan."
         },
         {
             "uid": "TWK-HC-024",
@@ -604,7 +500,7 @@ const QUESTION_BANK = {
                 "Hak menyatakan pendapat, karena setiap kritik terhadap kebijakan pemerintah harus diawali dengan keputusan politik DPR.",
                 "Hak interpelasi, karena DPR meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas.",
                 "Hak angket, karena DPR perlu menelaah pelaksanaan kebijakan untuk menentukan apakah dampaknya memerlukan penyelidikan lebih lanjut.",
-                "Hak angket, karena dampak kebijakan yang luas memberi dasar bagi DPR untuk menyelidiki pelaksanaannya sebelum meminta keterangan resmi."
+                "Hak budget, karena setiap kebijakan yang berdampak pada biaya layanan publik harus dinilai melalui kewenangan DPR dalam pembahasan dan persetujuan anggaran."
             ],
             "correctIndex": 2,
             "optionScores": [
@@ -617,27 +513,21 @@ const QUESTION_BANK = {
             "explanation": "Inti jawaban: Hak interpelasi, karena DPR meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas.\nDasar materi: Pasal 20A ayat (2) UUD 1945. Hak interpelasi digunakan untuk meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas; hak angket dan hak menyatakan pendapat memiliki fungsi serta prasyarat berbeda."
         },
         {
-            "uid": "TWK-HC-029",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Suatu kebijakan pembatasan kegiatan warga diterbitkan untuk mengurangi risiko keselamatan. Tujuannya sah, tetapi naskah kebijakan tidak menyebut dasar kewenangan secara jelas, berlaku tanpa batas waktu, dan tidak menyediakan mekanisme keberatan. Pemerintah beralasan bahwa manfaat kebijakan lebih besar daripada dampaknya. Evaluasi negara hukum yang paling tepat adalah …",
-            "options": [
-                "Tujuan keselamatan dan dampak kebijakan dapat menjadi pertimbangan utama, sedangkan kekurangan dasar kewenangan dapat diklarifikasi melalui evaluasi pelaksanaan.",
-                "Ketiadaan mekanisme keberatan dapat diterima jika kebijakan diterapkan sama kepada seluruh warga tanpa membedakan kelompok.",
-                "Tujuan yang bermanfaat cukup untuk membenarkan kebijakan, sepanjang mayoritas warga mendukung pelaksanaannya.",
-                "Kebijakan harus memiliki dasar kewenangan dan prosedur yang sah, serta pembatasannya perlu, proporsional, terbatas, dan dapat diuji atau dikoreksi.",
-                "Pembatasan dapat dipertahankan selama risiko belum terkendali, dengan peninjauan berkala yang ditetapkan oleh instansi pelaksana."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Kebijakan harus memiliki dasar kewenangan dan prosedur yang sah, serta pembatasannya perlu, proporsional, terbatas, dan dapat diuji atau dikoreksi.\nDasar materi: Pasal 1 ayat (3) UUD 1945 tentang negara hukum, ketentuan hak konstitusional yang relevan dalam Bab XA, serta peraturan sektoral sesuai pokok masalah. Uji kewenangan, dasar hukum, prosedur, perlindungan hak, dan proporsionalitas; rujukan sektoral harus dibaca sesuai ruang lingkup norma."
-        },
+          "uid": "TWK-HC-029",
+          "subtest": "TWK",
+          "category": "Konstitusi dan Tata Negara",
+          "question": "Dalam proses pembentukan undang-undang, sebuah rancangan undang-undang telah disetujui bersama oleh DPR dan Presiden. Namun, sebelum pengesahan, muncul keberatan bahwa salah satu ketentuan rancangan tersebut berpotensi bertentangan dengan UUD 1945. Pernyataan yang paling tepat mengenai mekanisme konstitusional adalah …",
+          "options": [
+            "Mahkamah Agung dapat membatalkan rancangan undang-undang sebelum disahkan karena berwenang menguji seluruh produk hukum nasional.",
+            "DPR dapat meminta Mahkamah Konstitusi memberikan pendapat pendahuluan yang mengikat sebelum rancangan undang-undang diundangkan.",
+            "Setiap warga negara dapat langsung meminta Mahkamah Konstitusi membatalkan rancangan undang-undang yang belum berlaku.",
+            "Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi setelah undang-undang terbentuk, bukan pengujian rancangan undang-undang sebelum berlaku sebagai undang-undang.",
+            "Presiden dapat meminta Mahkamah Agung menguji rancangan undang-undang terhadap UUD 1945 sebelum menandatangani hasil persetujuan bersama."
+          ],
+          "correctIndex": 3,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi setelah undang-undang terbentuk, bukan pengujian rancangan undang-undang sebelum berlaku sebagai undang-undang. Dasar materi: Pasal 24C ayat (1) UUD 1945 memberikan kewenangan kepada Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD. Pengujian konstitusional tersebut merupakan pengujian norma undang-undang yang telah menjadi hukum positif, bukan mekanisme pemeriksaan pendahuluan terhadap rancangan undang-undang."
+        }
         {
             "uid": "TWK-HC-030",
             "subtest": "TWK",
@@ -664,243 +554,177 @@ const QUESTION_BANK = {
             "uid": "TWK-HC2-001",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Sebuah pemerintah kabupaten mengalokasikan anggaran lebih besar bagi kecamatan terpencil karena biaya akses layanan di wilayah itu jauh lebih tinggi. Sebagian warga kota menilai kebijakan tersebut tidak adil karena pembagian anggaran tidak sama rata. Prinsip Pancasila yang paling tepat menjadi dasar kebijakan itu adalah …",
+            "question": "Pemerintah daerah menyusun formula alokasi anggaran pelayanan dasar untuk tiga wilayah. Wilayah A memiliki penduduk terbanyak, wilayah B memiliki biaya pelayanan per warga paling tinggi karena kondisi geografis, sedangkan wilayah C memiliki capaian layanan terendah. Jika pemerintah hanya menggunakan jumlah penduduk sebagai dasar pembagian, wilayah B dan C berpotensi terus tertinggal. Pendekatan yang paling mencerminkan keadilan sosial adalah …",
             "options": [
-                "Keadilan substantif dapat menuntut perlakuan berbeda secara proporsional agar warga memperoleh kesempatan layanan yang setara.",
-                "Pemerataan anggaran perlu mempertimbangkan indikator kebutuhan dan biaya layanan agar perbedaan alokasi dapat dipertanggungjawabkan.",
-                "Pemerintah daerah dapat menetapkan alokasi berdasarkan pertimbangan internal, lalu menyampaikan hasilnya kepada DPRD untuk memperoleh persetujuan.",
-                "Kontribusi pendapatan wilayah dapat dipertimbangkan dalam alokasi, dengan tetap memperhatikan kebutuhan layanan dan kondisi tiap wilayah.",
-                "Persamaan perlakuan dapat diwujudkan dengan alokasi yang seragam bagi setiap wilayah, meskipun kebutuhan dan biaya layanannya berbeda."
+              "Menggabungkan jumlah penduduk, kesenjangan capaian, dan kebutuhan biaya pelayanan dalam formula yang transparan, kemudian mengevaluasi dampaknya terhadap pemerataan.",
+              "Mengutamakan wilayah dengan penduduk terbanyak karena manfaat anggaran dapat menjangkau lebih banyak warga dalam satu periode.",
+              "Memberikan tambahan anggaran kepada wilayah dengan capaian terendah, tanpa mengubah formula dasar agar konsistensi alokasi tetap terjaga.",
+              "Menyamakan nilai anggaran per wilayah, kemudian menyerahkan penyesuaian kebutuhan kepada pemerintah masing-masing wilayah.",
+              "Mengalokasikan anggaran berdasarkan biaya pelayanan tertinggi, karena perbedaan biaya merupakan indikator paling objektif untuk menentukan kebutuhan."
             ],
             "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Keadilan substantif dapat menuntut perlakuan berbeda secara proporsional agar warga memperoleh kesempatan layanan yang setara.\nDasar materi: Sila kelima Pancasila tentang keadilan sosial, dibaca bersama Pasal 28D ayat (1) UUD 1945 tentang kepastian hukum dan perlakuan yang sama. Kebijakan afirmatif dapat dibenarkan bila berbasis data kesenjangan, proporsional, transparan, berorientasi pemerataan, dan dievaluasi."
-        },
-        {
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Formula perlu menggabungkan jumlah penduduk, kesenjangan capaian, dan kebutuhan biaya pelayanan secara transparan. Sila kelima Pancasila tidak selalu menuntut pembagian nominal yang sama. Keadilan sosial dapat memerlukan alokasi berbeda berdasarkan kebutuhan dan hambatan nyata. Namun, satu indikator saja tidak cukup karena jumlah penduduk, biaya, dan kesenjangan capaian mengukur dimensi kebutuhan yang berbeda. Formula harus dapat dipertanggungjawabkan dan dievaluasi."
+          },
+          {
             "uid": "TWK-HC2-002",
             "subtest": "TWK",
             "category": "Konstitusi dan Tata Negara",
-            "question": "Dalam keadaan darurat kesehatan, pemerintah membatasi sementara kegiatan berkumpul. Kebijakan itu memiliki dasar hukum, tujuan perlindungan keselamatan, batas waktu, dan mekanisme evaluasi. Unsur yang paling menentukan agar pembatasan hak tetap konstitusional ialah …",
+            "question": "Pemerintah telah menyelesaikan perundingan suatu perjanjian internasional. Materinya mengikat Indonesia pada kewajiban pembiayaan jangka panjang yang signifikan dan mengharuskan pembentukan undang-undang baru. Presiden berpendapat bahwa persetujuan DPR tidak diperlukan karena substansi perjanjian telah dibahas oleh kementerian teknis. Penilaian konstitusional yang paling tepat adalah …",
             "options": [
-                "Pembatasan dapat ditetapkan melalui arahan pejabat daerah dengan mempertimbangkan urgensi, meskipun dasar kewenangannya belum dirinci.",
-                "Pembatasan dilakukan secara legal, perlu, proporsional, dan dapat diuji.",
-                "Pembatasan dapat diperpanjang selama risiko kesehatan dinilai masih ada, dengan memperhatikan perkembangan keadaan dan masukan masyarakat.",
-                "Pembatasan dapat diberlakukan selama pemerintah menilai keadaan darurat masih berlangsung, dengan evaluasi dampak pada tahap-tahap tertentu.",
-                "Pembatasan diterapkan pada kegiatan yang berisiko tinggi, dengan pengaturan yang sama bagi kegiatan sejenis agar pengawasannya konsisten."
+              "Presiden dapat mengesahkan perjanjian secara mandiri karena hubungan luar negeri merupakan kewenangan eksekutif, sedangkan DPR hanya mengawasi pelaksanaannya.",
+              "Persetujuan DPR diperlukan hanya apabila perjanjian mengubah wilayah negara atau menyangkut pertahanan dan keamanan.",
+              "Pembahasan kementerian teknis dapat menggantikan persetujuan DPR selama seluruh kewajiban pembiayaan telah dicantumkan dalam dokumen perjanjian.",
+              "Persetujuan DPR diperlukan karena perjanjian menimbulkan akibat luas dan mendasar, membebani keuangan negara, dan berkaitan dengan pembentukan undang-undang.",
+              "DPR baru dapat dilibatkan setelah perjanjian berlaku, sebab persetujuan legislatif merupakan bagian dari pengawasan pelaksanaan perjanjian."
             ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Pembatasan dilakukan secara legal, perlu, proporsional, dan dapat diuji.\nDasar materi: Pasal 1 ayat (3) UUD 1945 tentang negara hukum, ketentuan hak konstitusional yang relevan dalam Bab XA, serta peraturan sektoral sesuai pokok masalah. Uji kewenangan, dasar hukum, prosedur, perlindungan hak, dan proporsionalitas; rujukan sektoral harus dibaca sesuai ruang lingkup norma."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Perjanjian tersebut memerlukan persetujuan DPR karena memenuhi beberapa kriteria konstitusional. Pasal 11 ayat (2) UUD 1945 mengatur bahwa Presiden dalam membuat perjanjian internasional lainnya yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat, terkait beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang harus memperoleh persetujuan DPR. Persetujuan DPR bukan sekadar pengawasan setelah perjanjian berlaku."
+          },
+          {
             "uid": "TWK-HC2-003",
             "subtest": "TWK",
             "category": "Integritas dan Etika Publik",
-            "question": "Seorang pejabat menjadi anggota tim penilai pengadaan. Salah satu peserta tender adalah perusahaan milik saudara kandungnya, tetapi pejabat itu yakin dapat bersikap objektif. Tindakan paling tepat adalah …",
+            "question": "Dalam tender sistem pengelolaan data, panitia menetapkan spesifikasi yang secara teknis hanya dapat dipenuhi oleh satu merek. Unit pengguna menyatakan bahwa sistem tersebut kompatibel dengan infrastruktur lama dan perubahan teknologi akan menambah biaya. Namun, dokumen kajian tidak memuat perbandingan alternatif maupun pengujian independen. Tindakan paling akuntabel sebelum proses dilanjutkan adalah …",
             "options": [
-                "Tetap menilai dengan menerapkan kriteria yang sama bagi semua peserta, karena ia merasa mampu menjaga objektivitas.",
-                "Mengungkapkan hubungan keluarga kepada tim dan meminta anggota lain meninjau hasil penilaiannya sebelum keputusan ditetapkan.",
-                "Mengundurkan diri dari proses penilaian dan mengungkapkan hubungan tersebut melalui mekanisme resmi.",
-                "Memberi nilai berdasarkan dokumen yang tersedia dan meminta anggota tim lain melakukan pemeriksaan silang setelah penilaian selesai.",
-                "Meminta saudaranya tidak menghubungi selama proses tender, lalu melanjutkan penilaian dengan mengikuti prosedur yang berlaku."
+              "Mempertahankan spesifikasi karena unit pengguna paling memahami kebutuhan teknis, lalu meminta peserta tender membuktikan kemampuan produknya.",
+              "Meminta kajian kebutuhan dan kompatibilitas yang dapat diverifikasi, menguji alternatif yang setara, serta mendokumentasikan alasan pembatasan spesifikasi jika memang diperlukan.",
+              "Mengubah spesifikasi menjadi lebih umum tanpa kajian tambahan agar jumlah peserta meningkat dan persaingan berlangsung lebih terbuka.",
+              "Melanjutkan tender dengan satu merek sepanjang harga penawaran masih berada di bawah pagu anggaran yang ditetapkan.",
+              "Membatalkan tender dan mengganti seluruh infrastruktur lama karena spesifikasi yang mengarah pada satu merek selalu menunjukkan pelanggaran."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Mengundurkan diri dari proses penilaian dan mengungkapkan hubungan tersebut melalui mekanisme resmi.\nDasar materi: Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah, terakhir dengan Perpres 46/2025, beserta prinsip pengadaan yang efisien, efektif, transparan, terbuka, bersaing, adil, dan akuntabel. Penilaian harus mengikuti spesifikasi serta kriteria objektif dan menghindari konflik kepentingan."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Kebutuhan teknis harus dibuktikan melalui kajian yang dapat diverifikasi, termasuk pengujian alternatif dan alasan objektif apabila spesifikasi membatasi persaingan. Spesifikasi yang mengarah pada satu produk tidak otomatis selalu dilarang dalam setiap keadaan, tetapi alasan kompatibilitas tidak boleh hanya menjadi klaim unit pengguna. Prinsip pengadaan menuntut persaingan, transparansi, keadilan, dan akuntabilitas. Dasar materi: prinsip pengadaan dalam Perpres 16/2018 sebagaimana telah diubah, termasuk Perpres 46/2025."
+          },
+          {
             "uid": "TWK-HC2-004",
             "subtest": "TWK",
             "category": "Bhinneka Tunggal Ika",
-            "question": "Dalam penyusunan kalender pelayanan, sebuah kantor ingin mengakomodasi hari besar beberapa kelompok masyarakat tanpa menghentikan layanan esensial. Pendekatan paling sesuai dengan Bhinneka Tunggal Ika adalah …",
+            "question": "Sebuah sekolah negeri menyusun kurikulum muatan lokal. Kelompok pertama mengusulkan seluruh materi budaya daerah dijadikan mata pelajaran wajib, sedangkan kelompok kedua menilai materi tersebut tidak relevan karena sekolah harus membangun identitas nasional yang seragam. Tim kurikulum menemukan bahwa budaya lokal memiliki nilai sejarah dan pengetahuan lingkungan yang relevan, tetapi kemampuan peserta didik dan konteks wilayah berbeda. Kebijakan yang paling sesuai dengan Bhinneka Tunggal Ika adalah …",
             "options": [
-                "Menetapkan satu hari libur bersama untuk semua kelompok, lalu menyediakan penyesuaian layanan bagi kelompok yang masih memerlukan akomodasi.",
-                "Menyusun jadwal layanan dengan berkonsultasi kepada tokoh masyarakat yang mewakili sebagian besar warga dan mempertimbangkan kebutuhan operasional.",
-                "Memprioritaskan hari besar kelompok dengan jumlah anggota terbanyak, sambil mencatat kebutuhan kelompok lain untuk dipertimbangkan dalam pengaturan berikutnya.",
-                "Menyusun pengaturan yang inklusif berdasarkan kebutuhan, kesetaraan hak, dan kesinambungan layanan.",
-                "Menetapkan jadwal berdasarkan kebutuhan operasional kantor, disertai pemberitahuan dan penyesuaian terbatas bagi kelompok masyarakat."
+              "Menetapkan satu paket budaya lokal yang sama untuk seluruh sekolah agar identitas daerah tidak berkembang secara terpisah dari identitas nasional.",
+              "Menghapus muatan budaya lokal dari kurikulum inti dan menyerahkannya sepenuhnya kepada keluarga agar sekolah tetap netral.",
+              "Mewajibkan seluruh peserta didik menguasai praktik budaya lokal yang paling dominan sebagai bentuk penghormatan terhadap tradisi setempat.",
+              "Menempatkan budaya lokal sebagai materi tambahan yang tidak dinilai agar tidak menimbulkan perbedaan capaian antarpeserta didik.",
+              "Mengintegrasikan pengetahuan dan budaya lokal secara kontekstual dalam kerangka pendidikan nasional, dengan tetap menghormati keragaman latar belakang peserta didik."
             ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Menyusun pengaturan yang inklusif berdasarkan kebutuhan, kesetaraan hak, dan kesinambungan layanan.\nDasar materi: semboyan Bhinneka Tunggal Ika dalam Pasal 36A UUD 1945, Pasal 28I ayat (2)–(3), dan Pasal 32 UUD 1945. Persatuan dibangun dengan menghormati kesetaraan, identitas budaya, dan martabat kelompok yang berbeda, bukan dengan diskriminasi atau penyeragaman."
-        },
-        {
+            "correctIndex": 4,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Budaya lokal dapat diintegrasikan secara kontekstual tanpa menghilangkan kerangka pendidikan nasional maupun memaksakan satu identitas budaya kepada seluruh peserta didik. Bhinneka Tunggal Ika menempatkan keragaman sebagai bagian dari identitas bersama. Penyeragaman tidak sama dengan persatuan, sedangkan pengakuan terhadap budaya lokal tidak berarti meniadakan identitas nasional. Dasar materi: Pasal 32 UUD 1945 mengenai kebudayaan nasional dan penghormatan terhadap bahasa daerah."
+          },
+          {
             "uid": "TWK-HC2-005",
             "subtest": "TWK",
             "category": "Nasionalisme dan NKRI",
-            "question": "Sebuah proyek nasional mengalami keterlambatan karena ditemukan pencemaran lingkungan. Pimpinan meminta pegawai tidak mengungkapkan masalah itu agar citra negara tidak terganggu. Sikap nasionalisme yang matang adalah …",
+            "question": "Dalam evaluasi proyek strategis nasional, seorang analis menemukan bahwa laporan capaian lingkungan menggunakan metode pengukuran yang berbeda dari standar yang ditetapkan. Jika laporan itu diterima, proyek dapat terus berjalan tanpa koreksi; jika dipersoalkan, pembiayaan dan target proyek berpotensi tertunda. Atasan meminta analis menyampaikan hanya kesimpulan yang mendukung kelanjutan proyek. Tindakan yang paling mencerminkan nasionalisme dan tanggung jawab kenegaraan adalah …",
             "options": [
-                "Menyampaikan dugaan pencemaran kepada publik sebagai peringatan awal, kemudian mendorong pemeriksaan lebih lanjut oleh pihak berwenang.",
-                "Mendukung kelanjutan proyek sebagai agenda nasional, sambil meminta dampak lokal dicatat dan ditangani oleh pihak terkait.",
-                "Menyampaikan temuan kepada atasan melalui jalur resmi dan mempertimbangkan langkah lanjutan setelah mendapat arahan mengenai penanganannya.",
-                "Menahan informasi untuk sementara sambil meminta pimpinan memeriksa temuan agar komunikasi publik tidak menimbulkan kesalahpahaman.",
-                "Melaporkan temuan melalui kanal yang sah, mendorong pemulihan, dan menjaga komunikasi berbasis fakta."
+              "Menyampaikan perbedaan metode kepada atasan secara lisan dan menunggu keputusan pimpinan sebelum membuat catatan resmi.",
+              "Menerbitkan temuan kepada publik agar tekanan masyarakat dapat mendorong pemerintah menghentikan proyek.",
+              "Mendokumentasikan ketidaksesuaian, memeriksa validitasnya, melaporkannya melalui mekanisme pengawasan yang sah, dan merekomendasikan koreksi berbasis bukti.",
+              "Mengikuti format laporan yang diminta atasan karena kesinambungan proyek nasional merupakan kepentingan negara yang harus diutamakan.",
+              "Menunda penyampaian temuan sampai proyek selesai agar evaluasi tidak mengganggu target pembangunan."
             ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Nasionalisme tidak berarti menutupi persoalan yang merugikan masyarakat atau lingkungan demi menjaga citra. Kepentingan bangsa justru dilindungi dengan menyampaikan temuan secara faktual melalui kanal yang sah, mendorong penghentian pencemaran dan pemulihan dampak, serta memastikan komunikasi publik tidak menyesatkan. Akuntabilitas dan keberanian memperbaiki masalah merupakan bentuk tanggung jawab kepada negara dan warga."
-        },
-        {
+            "correctIndex": 2,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Temuan harus diverifikasi, didokumentasikan, dan disampaikan melalui mekanisme yang sah disertai rekomendasi koreksi. Nasionalisme bukan kepatuhan tanpa kritik terhadap keputusan pimpinan. Kepentingan negara dan masyarakat justru menuntut informasi yang akurat serta pertanggungjawaban atas dampak kebijakan. Publikasi tanpa proses verifikasi dan kanal yang tepat juga bukan langkah pertama yang paling akuntabel."
+          },
+          {
             "uid": "TWK-HC2-006",
             "subtest": "TWK",
             "category": "Konstitusi dan Tata Negara",
-            "question": "Sebuah peraturan kepala daerah memuat larangan yang bertentangan dengan undang-undang. Pejabat pelaksana mengetahui konflik norma tersebut. Sikap yang tepat adalah …",
+            "question": "Presiden mempertimbangkan pemberian grasi kepada seorang terpidana yang telah memperoleh putusan pengadilan berkekuatan hukum tetap. Dalam rapat internal, seorang pejabat menyatakan bahwa keputusan tersebut sepenuhnya merupakan kewenangan Presiden sehingga tidak memerlukan pertimbangan lembaga lain. Berdasarkan UUD 1945, mekanisme yang tepat adalah …",
             "options": [
-                "Menggunakan mekanisme pengujian atau evaluasi peraturan sesuai kewenangan serta menghindari tindakan yang melanggar hukum.",
-                "Melaksanakan ketentuan peraturan daerah sambil menyampaikan kepada atasan bahwa terdapat potensi pertentangan dengan undang-undang.",
-                "Menyampaikan perbedaan norma kepada warga dan memberi ruang bagi mereka untuk menyampaikan pandangan sebelum menentukan tindak lanjut.",
-                "Mengusulkan penyesuaian melalui surat edaran internal sambil menunggu perubahan peraturan dilakukan secara formal.",
-                "Menunda penerapan larangan yang dipersoalkan dan mencatat alasan tersebut, sambil menunggu arahan lebih lanjut dari pimpinan."
+              "Presiden memberikan grasi setelah memperoleh persetujuan DPR karena grasi mengubah akibat hukum putusan pengadilan.",
+              "Presiden memberikan grasi setelah memperoleh pertimbangan Mahkamah Agung, sedangkan kewenangan mengadili perkara tetap berada pada badan peradilan.",
+              "Mahkamah Agung menetapkan grasi, sedangkan Presiden hanya mengumumkan keputusan tersebut kepada masyarakat.",
+              "Presiden meminta pertimbangan Mahkamah Konstitusi karena grasi merupakan bentuk pengujian terhadap konstitusionalitas putusan pidana.",
+              "Komisi Yudisial memberikan rekomendasi yang mengikat karena grasi berkaitan dengan perilaku hakim dalam menjatuhkan putusan."
             ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Peraturan kepala daerah tidak boleh bertentangan dengan undang-undang. Konflik norma perlu ditangani melalui evaluasi atau mekanisme pengujian peraturan di bawah undang-undang terhadap undang-undang pada Mahkamah Agung, sesuai kewenangan dan prosedur. Pejabat pelaksana tetap harus bertindak berdasarkan hukum dan tidak boleh menyelesaikan konflik norma dengan tindakan sewenang-wenang."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Grasi merupakan kewenangan Presiden dengan memperhatikan pertimbangan Mahkamah Agung. Pasal 14 ayat (1) UUD 1945 mengatur bahwa Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung. Hal ini berbeda dari amnesti dan abolisi yang diberikan Presiden dengan memperhatikan pertimbangan DPR. Pertimbangan MA tidak memindahkan kewenangan pemberian grasi dari Presiden."
+          },
+          {
             "uid": "TWK-HC2-007",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Dalam musyawarah, mayoritas peserta menyetujui kebijakan yang membebani kelompok kecil tanpa alasan objektif. Kelompok kecil menyampaikan data dampak yang belum dibahas. Tindakan pimpinan rapat paling tepat adalah …",
+            "question": "Seorang anggota DPR menerima aspirasi mayoritas konstituennya untuk mendukung proyek pembangunan di daerah pemilihan. Setelah mempelajari dokumen, ia menemukan bahwa rancangan proyek mengabaikan dampak terhadap kelompok warga yang jumlahnya kecil dan tidak terwakili dalam forum konsultasi. Ia menghadapi tuntutan untuk segera menyatakan dukungan. Sikap yang paling sesuai dengan prinsip perwakilan dalam sila keempat Pancasila adalah …",
             "options": [
-                "Menjadikan usulan kelompok kecil sebagai dasar keputusan sementara, kemudian meminta peserta lain menyesuaikan pandangannya.",
-                "Menguji alasan dan dampak kebijakan, memberi ruang setara, lalu mencari keputusan yang adil dan dapat dipertanggungjawabkan.",
-                "Meminta tambahan waktu untuk membahas data kelompok kecil dan mengupayakan kesepakatan sebelum menetapkan keputusan.",
-                "Menetapkan kebijakan sesuai hasil suara mayoritas setelah memastikan seluruh peserta memahami usulan yang dipilih.",
-                "Mengingatkan peserta agar mempertimbangkan kepentingan bersama, lalu melanjutkan keputusan mayoritas setelah kelompok kecil menyampaikan keberatan."
+              "Menunda dukungan sampai dampak terhadap kelompok yang belum terwakili diperiksa dan alasan keputusan dapat dipertanggungjawabkan kepada seluruh konstituen.",
+              "Mengikuti aspirasi mayoritas karena mandat perwakilan terutama berasal dari jumlah pemilih yang memberikan dukungan.",
+              "Menolak proyek secara langsung karena setiap dampak terhadap kelompok kecil menunjukkan bahwa proses perwakilan telah gagal.",
+              "Mendukung proyek dengan syarat kompensasi diberikan setelah pelaksanaan agar kepentingan mayoritas tidak tertunda.",
+              "Menyerahkan penilaian sepenuhnya kepada pemerintah karena anggota DPR tidak seharusnya mengubah aspirasi yang telah disampaikan konstituen."
             ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Menguji alasan dan dampak kebijakan, memberi ruang setara, lalu mencari keputusan yang adil dan dapat dipertanggungjawabkan.\nDasar materi: Sila keempat Pancasila, yaitu Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan. Pengambilan keputusan perlu mengutamakan musyawarah yang mempertimbangkan kepentingan dan hak pihak terdampak; pemungutan suara bukan pembenaran untuk mengabaikan kelompok minoritas."
-        },
-        {
+            "correctIndex": 0,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Wakil rakyat perlu memastikan pihak yang terdampak telah dipertimbangkan sebelum mengambil keputusan yang dapat dipertanggungjawabkan. Prinsip perwakilan dalam sila keempat tidak berarti mengikuti suara terbanyak secara mekanis. Mandat perwakilan harus dijalankan dengan hikmat kebijaksanaan, pertimbangan kepentingan umum, dan tanggung jawab terhadap seluruh warga yang terdampak."
+          },
+          {
             "uid": "TWK-HC2-008",
             "subtest": "TWK",
             "category": "Bela Negara",
-            "question": "Seorang analis menemukan celah keamanan pada sistem layanan kependudukan. Atasannya meminta temuan itu ditunda karena sistem sedang dipakai untuk program nasional. Bentuk bela negara yang paling relevan adalah …",
+            "question": "Sebuah instansi pemerintah menggunakan perangkat lunak tidak resmi untuk mengolah data layanan publik karena dianggap lebih cepat dan tidak memerlukan biaya lisensi. Audit internal menemukan bahwa perangkat tersebut tidak memiliki dukungan pembaruan keamanan dan tidak jelas pihak yang mengelola aksesnya. Pimpinan meminta pegawai tetap menggunakannya sampai anggaran tahun berikutnya tersedia. Tindakan yang paling mencerminkan bela negara dalam konteks tugas sipil adalah …",
             "options": [
-                "Mencatat keberatan terhadap penundaan dan meminta atasan mempertimbangkan kembali setelah program nasional selesai.",
-                "Mengusulkan penghentian sementara sistem kepada tim teknis, lalu menunggu persetujuan atasan sebelum mengambil langkah lebih lanjut.",
-                "Melaporkan secara aman melalui jalur insiden, mengusulkan mitigasi, dan membantu pemulihan tanpa membuka data sensitif.",
-                "Menyampaikan ringkasan risiko kepada pihak terkait agar perhatian segera diberikan, tanpa terlebih dahulu memastikan kanal pelaporan yang aman.",
-                "Menyimpan salinan temuan dan membatasi aksesnya sambil menunggu arahan atasan mengenai tindak lanjut."
+              "Tetap menggunakan perangkat tersebut dengan membatasi jumlah pegawai yang memiliki akses agar risiko dapat dikendalikan.",
+              "Mendokumentasikan risiko, mengusulkan migrasi ke perangkat yang sah dan terkelola, serta memastikan keberlangsungan layanan melalui prosedur transisi yang aman.",
+              "Menghentikan seluruh layanan pengolahan data tanpa koordinasi sampai instansi memperoleh perangkat lunak pengganti.",
+              "Memindahkan data ke perangkat pribadi pegawai yang memiliki perlindungan lebih baik agar pekerjaan tetap berjalan.",
+              "Menunggu anggaran berikutnya karena keputusan penggunaan perangkat lunak merupakan tanggung jawab pimpinan, bukan pegawai pelaksana."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Melaporkan secara aman melalui jalur insiden, mengusulkan mitigasi, dan membantu pemulihan tanpa membuka data sensitif.\nDasar materi: UU 27/2022 tentang Pelindungan Data Pribadi serta ketentuan penyelenggaraan sistem elektronik yang berlaku. Pengujian keamanan harus berada dalam kewenangan dan prosedur yang sah; data pribadi tidak boleh diakses, diunduh, atau disebarkan tanpa dasar pemrosesan dan otorisasi."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Pegawai perlu mengidentifikasi risiko, mengusulkan solusi yang sah dan terkelola, serta menjaga kesinambungan pelayanan melalui transisi aman. Bela negara dalam tugas sipil dapat diwujudkan dengan melindungi kepentingan publik, menjaga keandalan layanan, dan bertanggung jawab atas pengelolaan sumber daya negara. Membatasi akses saja tidak menyelesaikan risiko perangkat lunak yang tidak terkelola."
+          },
+          {
             "uid": "TWK-HC2-009",
             "subtest": "TWK",
             "category": "Bahasa Indonesia",
-            "question": "Dalam dokumen kerja sama internasional, tim menyusun naskah dwibahasa. Salah satu anggota mengusulkan agar versi bahasa Indonesia hanya menjadi lampiran karena mitra asing lebih nyaman membaca bahasa Inggris. Sikap yang tepat adalah …",
+            "question": "Sebuah lembaga Indonesia menyusun perjanjian kerja sama dengan lembaga asing. Draf awal dibuat dalam bahasa Inggris, kemudian diterjemahkan ke bahasa Indonesia. Dalam pemeriksaan akhir ditemukan satu ketentuan yang memiliki cakupan kewajiban berbeda pada kedua versi. Pihak asing mengusulkan agar versi Inggris dianggap sebagai satu-satunya naskah autentik karena menjadi bahasa utama perundingan. Langkah yang paling tepat adalah …",
             "options": [
-                "Menggunakan bahasa Indonesia pada bagian utama dan menghilangkan versi bahasa asing agar tidak terjadi perbedaan penafsiran.",
-                "Mengutamakan versi bahasa Inggris karena menjadi bahasa kerja yang lebih lazim dalam komunikasi internasional.",
-                "Menggunakan bahasa daerah sebagai pendamping untuk membantu pemahaman pihak-pihak yang terlibat dalam dokumen.",
-                "Memastikan bahasa Indonesia tetap digunakan sesuai kedudukannya sebagai bahasa negara, dengan versi asing sebagai padanan yang diperlukan.",
-                "Menyusun dua naskah terpisah dan meminta masing-masing pihak meninjau versi yang paling mudah mereka pahami."
+              "Menerima usulan tersebut karena bahasa yang digunakan dalam perundingan menentukan bahasa yang memiliki kekuatan hukum utama.",
+              "Menghapus versi bahasa Indonesia dan menggunakan terjemahan tidak resmi untuk kebutuhan administrasi dalam negeri.",
+              "Menyatakan kedua versi otomatis tidak berlaku sampai seluruh pihak menyepakati ulang seluruh isi perjanjian dari awal.",
+              "Mempertahankan kedua versi tanpa perubahan karena perbedaan redaksi dapat diselesaikan oleh penerjemah setelah perjanjian berlaku.",
+              "Memastikan naskah bahasa Indonesia tetap disediakan sesuai ketentuan, menyelaraskan substansi kedua versi, dan merumuskan ketentuan bahasa yang digunakan jika terjadi perbedaan penafsiran."
             ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Bahasa Indonesia tetap wajib digunakan dalam nota kesepahaman atau perjanjian yang melibatkan lembaga negara, instansi pemerintah, lembaga swasta Indonesia, atau warga negara Indonesia. Jika perjanjian melibatkan pihak asing, naskah juga ditulis dalam bahasa nasional pihak asing dan/atau bahasa Inggris. Jadi, versi bahasa Inggris tidak boleh menggantikan Bahasa Indonesia sebagai satu-satunya naskah. Dasar yang tepat ialah Pasal 36 UUD 1945 dan Pasal 31 ayat (1)–(2) UU 24/2009."
-        },
-        {
+            "correctIndex": 4,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Naskah bahasa Indonesia tetap harus digunakan sesuai ketentuan, dan perbedaan substansi perlu diselaraskan sebelum perjanjian ditetapkan. Pasal 31 ayat (1)–(2) UU 24/2009 mewajibkan penggunaan bahasa Indonesia dalam perjanjian yang melibatkan lembaga negara, instansi pemerintah, lembaga swasta Indonesia, atau warga negara Indonesia; apabila melibatkan pihak asing, perjanjian juga ditulis dalam bahasa nasional pihak asing dan/atau bahasa Inggris. Ketentuan mengenai bahasa yang digunakan jika terjadi perbedaan penafsiran perlu dirumuskan secara jelas."
+          },
+          {
             "uid": "TWK-HC2-010",
             "subtest": "TWK",
             "category": "Integritas dan Etika Publik",
-            "question": "Petugas menemukan data penerima bantuan ganda. Jika seluruh data ganda langsung dihapus, ada risiko sebagian warga yang sah kehilangan hak. Langkah paling berintegritas adalah …",
+            "question": "Dalam pemeriksaan laporan kinerja, seorang pejabat menemukan bahwa indikator keberhasilan program telah diubah setelah periode pelaksanaan berakhir. Perubahan tersebut membuat target terlihat tercapai, tetapi tidak disertai catatan persetujuan maupun alasan metodologis. Pimpinan meminta laporan segera ditandatangani karena angka akhir telah digunakan dalam rapat evaluasi. Tindakan yang paling berintegritas adalah …",
             "options": [
-                "Menandai data ganda untuk ditinjau kemudian agar proses penyaluran bantuan tetap berjalan sesuai jadwal.",
-                "Memilih entri yang paling lengkap berdasarkan data yang tersedia, lalu mencatat alasan pemilihan tersebut.",
-                "Menahan penyaluran untuk seluruh data yang terindikasi ganda sampai pemeriksaan administratif selesai.",
-                "Meminta operator senior menentukan entri yang dipertahankan dan mendokumentasikan hasilnya setelah keputusan dibuat.",
-                "Melakukan pencocokan identitas, verifikasi sumber, jejak audit, dan koreksi dengan mekanisme keberatan."
+              "Menandatangani laporan dengan catatan bahwa indikator telah disesuaikan, karena tanggung jawab perubahan berada pada unit penyusun.",
+              "Mengembalikan laporan untuk diperbaiki tanpa menyimpan versi sebelumnya agar hanya satu dokumen resmi yang beredar.",
+              "Meminta dasar perubahan, membandingkan indikator awal dan akhir, menjaga jejak revisi, serta menunda pengesahan sampai ketidaksesuaian dapat dipertanggungjawabkan.",
+              "Menyetujui laporan apabila hasil program secara umum dinilai bermanfaat, meskipun metode pengukuran berubah setelah periode berakhir.",
+              "Melaporkan pimpinan kepada aparat penegak hukum sebelum meminta klarifikasi karena perubahan indikator merupakan bukti pemalsuan laporan."
             ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Data ganda merupakan indikasi yang harus diverifikasi, bukan alasan untuk menghapus salah satu catatan secara otomatis. Petugas perlu mencocokkan identitas dan sumber data, memastikan apakah satu orang tercatat lebih dari sekali atau ada dua orang berbeda dengan data serupa, menjaga jejak audit, lalu mengoreksi daftar melalui prosedur yang dapat ditelusuri. Mekanisme sanggah memberi kesempatan kepada warga untuk membetulkan data atau membuktikan kelayakannya. Prinsip yang diuji ialah integritas administrasi, keadilan sosial, kepastian hukum, dan perlakuan setara sebagaimana nilai sila kelima Pancasila serta Pasal 28D ayat (1) UUD 1945."
-        },
-        {
-            "uid": "TWK-HC2-011",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Dua daerah memiliki kebijakan layanan berbeda karena karakteristik geografisnya. Pemerintah pusat menilai perbedaan itu mengancam persatuan. Penilaian paling tepat adalah …",
-            "options": [
-                "Otonomi daerah dapat menghasilkan variasi kebijakan sepanjang berada dalam kerangka konstitusi, standar nasional, dan kepentingan umum.",
-                "Pemerintah pusat perlu mengambil alih kebijakan layanan yang berbeda agar pelaksanaannya tidak mengganggu persatuan.",
-                "Daerah dapat menyesuaikan pelaksanaan kebijakan nasional dengan kondisi lokal, termasuk bila penyesuaian itu belum dikoordinasikan dengan pusat.",
-                "Perbedaan kebijakan dapat menunjukkan ketidaksamaan penerapan hukum sehingga perlu diselaraskan dengan menempuh koordinasi antarpemerintah.",
-                "Pemerintah pusat sebaiknya menetapkan prosedur layanan yang seragam, dengan ruang penyesuaian terbatas untuk kondisi geografis tertentu."
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Otonomi daerah memberi ruang bagi pemerintah daerah menyesuaikan cara penyelenggaraan layanan dengan kondisi geografis, sosial, dan kebutuhan setempat. Variasi tersebut tidak dengan sendirinya mengancam persatuan selama tetap berada dalam pembagian urusan pemerintahan, standar minimum nasional, jaminan hak warga, dan kerangka NKRI. Yang harus dicegah adalah kebijakan daerah yang diskriminatif atau melampaui kewenangan."
+            "correctIndex": 2,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Inti jawaban: Perubahan indikator harus ditelusuri, dibandingkan dengan dasar awal, dan didokumentasikan sebelum laporan disahkan. Integritas pelaporan menuntut konsistensi metodologi, keterlacakan perubahan, dan akuntabilitas. Perubahan indikator tidak otomatis membuktikan tindak pidana, tetapi tidak boleh diterima tanpa dasar dan prosedur yang dapat diuji. Menjaga versi sebelumnya penting untuk memastikan jejak audit tetap utuh."
+          },
+          {
+          "uid": "TWK-HC2-011",
+          "subtest": "TWK",
+          "category": "Konstitusi dan Tata Negara",
+          "question": "DPD mengajukan rancangan undang-undang mengenai hubungan keuangan antara pemerintah pusat dan daerah. Dalam pembahasan, sebagian anggota DPR berpendapat bahwa DPD hanya boleh menyampaikan aspirasi daerah dan tidak memiliki kedudukan dalam pembahasan rancangan undang-undang. Penilaian yang paling tepat berdasarkan UUD 1945 adalah …",
+          "options": [
+            "DPD dapat mengajukan dan ikut membahas rancangan undang-undang yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, serta perimbangan keuangan pusat dan daerah, tetapi tidak memiliki kewenangan persetujuan akhir bersama Presiden.",
+            "DPD dapat mengajukan rancangan undang-undang terkait hubungan pusat dan daerah, tetapi pembahasannya sepenuhnya menjadi kewenangan DPR setelah rancangan diterima.",
+            "DPD memiliki kewenangan membahas dan menyetujui rancangan undang-undang tersebut bersama DPR karena materi yang diatur menyangkut kepentingan daerah.",
+            "DPD hanya dapat memberikan pertimbangan setelah DPR menyelesaikan pembahasan karena fungsi legislasi sepenuhnya berada pada DPR dan Presiden.",
+            "DPD dapat mengajukan rancangan undang-undang mengenai seluruh urusan pemerintahan daerah, termasuk urusan yang tidak berkaitan dengan kewenangan konstitusionalnya."
+          ],
+          "correctIndex": 0,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: DPD memiliki kewenangan konstitusional untuk mengajukan dan ikut membahas rancangan undang-undang dalam bidang tertentu yang berkaitan dengan daerah, tetapi tidak memiliki kewenangan persetujuan akhir bersama Presiden. Pasal 22D ayat (1) dan (2) UUD 1945 mengatur kewenangan tersebut, termasuk bidang otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah. Kewenangan DPD tidak identik dengan kewenangan legislasi DPR."
         },
         {
             "uid": "TWK-HC2-012",
@@ -925,26 +749,20 @@ const QUESTION_BANK = {
             "explanation": "Perusahaan yang sedang mengajukan izin di unit pegawai memiliki kepentingan langsung terhadap keputusan unit. Honor besar untuk pekerjaan di luar tugas dapat menimbulkan konflik kepentingan aktual atau potensial, sehingga pegawai tidak cukup hanya mengandalkan pernyataan bahwa dirinya tetap objektif. Hubungan dan tawaran tersebut harus dideklarasikan kepada atasan, dinilai menurut mekanisme pengendalian konflik kepentingan, dan ditolak apabila berhubungan dengan jabatan serta berlawanan dengan kewajiban atau tugas. Rujukan yang relevan untuk pejabat pemerintahan tertentu ialah PermenPANRB 17/2024 tentang Pengelolaan Konflik Kepentingan. Jika penerima merupakan pegawai negeri atau penyelenggara negara, ketentuan gratifikasi yang relevan terdapat pada Pasal 12B–12C UU 31/1999 sebagaimana diubah UU 20/2001, dengan tata pelaporan berdasarkan Peraturan KPK 2/2019 sebagaimana diubah Peraturan KPK 1/2026. Untuk konteks hukum 2026, jangan mengutip seluruh pasal UU Tipikor lama seolah-olah tetap berlaku: Pasal 622 UU 1/2023 mencabut beberapa ketentuan tertentu (antara lain Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13), sedangkan analisis gratifikasi harus merujuk ketentuan yang masih berlaku dan peraturan pelaporan terkini. Tidak setiap honor otomatis merupakan tindak pidana; hubungan dengan jabatan dan pertentangan dengan kewajiban/tugas harus dinilai."
         },
         {
-            "uid": "TWK-HC2-013",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Algoritma penentuan penerima bantuan terbukti lebih sering menolak warga di daerah dengan akses internet rendah. Kebijakan korektif paling sejalan dengan Pancasila adalah …",
-            "options": [
-                "Meninjau sebagian hasil algoritma melalui petugas, tanpa mengubah mekanisme pengajuan bagi warga yang tidak memiliki akses internet.",
-                "Menambah data dari wilayah yang paling sering terhubung ke internet dan membandingkan hasilnya dengan sampel wilayah lain.",
-                "Mengaudit bias data, menyediakan verifikasi luring, dan memastikan keputusan dapat dijelaskan serta diajukan keberatan.",
-                "Membuka pengajuan bantuan secara manual bagi warga terdampak, tanpa menelaah apakah ketimpangan juga muncul pada kelompok lain.",
-                "Mempertahankan algoritma sebagai dasar penilaian awal dan memperbaiki hasilnya ketika evaluasi berkala menemukan perbedaan antardaerah."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Mengaudit bias data, menyediakan verifikasi luring, dan memastikan keputusan dapat dijelaskan serta diajukan keberatan.\nDasar materi: Sila kelima Pancasila tentang keadilan sosial, dibaca bersama Pasal 28D ayat (1) UUD 1945 tentang kepastian hukum dan perlakuan yang sama. Kebijakan afirmatif dapat dibenarkan bila berbasis data kesenjangan, proporsional, transparan, berorientasi pemerataan, dan dievaluasi."
+          "uid": "TWK-HC2-013",
+          "subtest": "TWK",
+          "category": "Integritas dan Etika Publik",
+          "question": "Dua instansi pemerintah ingin menggabungkan basis data warga untuk mempercepat penyaluran bantuan. Instansi pertama memiliki data identitas, sedangkan instansi kedua memiliki data kondisi sosial ekonomi. Tim teknis mengusulkan seluruh data digabung dan dapat diakses semua pegawai kedua instansi agar proses lebih cepat. Audit awal menunjukkan bahwa sebagian atribut tidak diperlukan untuk menentukan kelayakan bantuan. Keputusan paling akuntabel adalah …",
+          "options": [
+            "Menggabungkan seluruh data karena tujuan pelayanan publik merupakan dasar yang cukup untuk memberikan akses kepada pegawai kedua instansi.",
+            "Membatasi akses berdasarkan jabatan, tetapi tetap menggabungkan seluruh atribut agar analisis kelayakan dapat dilakukan tanpa permintaan data tambahan.",
+            "Menunda integrasi sampai seluruh warga memberikan persetujuan tertulis, tanpa mempertimbangkan dasar pemrosesan data lain yang mungkin berlaku.",
+            "Menentukan dasar dan tujuan pemrosesan, membatasi atribut yang diperlukan, mengatur hak akses, serta menetapkan pengamanan dan pertanggungjawaban antarinstansi.",
+            "Menyerahkan seluruh pengelolaan kepada penyedia teknologi agar instansi tidak perlu menentukan pembagian tanggung jawab pemrosesan data."
+          ],
+          "correctIndex": 3,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Integrasi data harus memiliki dasar pemrosesan yang sah, tujuan yang jelas, pembatasan data sesuai kebutuhan, pengendalian akses, serta pembagian tanggung jawab yang dapat diaudit. Tujuan pelayanan publik tidak otomatis membenarkan akses tanpa batas terhadap seluruh data pribadi. Dasar materi: UU 27/2022 tentang Pelindungan Data Pribadi, khususnya prinsip pemrosesan data pribadi dan kewajiban pengendali data pribadi. Persetujuan bukan satu-satunya kemungkinan dasar pemrosesan; dasar yang digunakan harus sesuai dengan ketentuan hukum dan tujuan pemrosesan."
         },
         {
             "uid": "TWK-HC2-014",
@@ -969,70 +787,52 @@ const QUESTION_BANK = {
             "explanation": "Mengubah tanggal penerimaan agar capaian tampak memenuhi target berarti memanipulasi catatan kinerja. Pegawai harus mempertahankan tanggal dan fakta yang sebenarnya, mendokumentasikan gangguan sistem, serta melaporkan capaian beserta penjelasan kendalanya. Kinerja yang dapat dipertanggungjawabkan lebih penting daripada angka target yang tampak baik tetapi tidak sesuai keadaan."
         },
         {
-            "uid": "TWK-HC2-015",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Dalam forum publik, seseorang mengkritik kebijakan pemerintah dengan argumen keras tetapi tidak menghasut kekerasan atau menyebarkan kebencian. Sikap aparatur yang tepat adalah …",
-            "options": [
-                "Mengimbau peserta forum menghindari kritik yang bernada keras agar diskusi tetap tertib dan kepercayaan publik terjaga.",
-                "Menanggapi kritik dengan meminta penyampai menjaga pilihan kata, kemudian menjelaskan kebijakan apabila situasi memungkinkan.",
-                "Membiarkan pernyataan tersebut tanpa tanggapan karena aparatur sebaiknya tidak terlibat dalam perdebatan publik.",
-                "Menganjurkan agar kritik disampaikan melalui kanal resmi terlebih dahulu, sambil tetap membuka ruang bagi tanggapan publik yang santun.",
-                "Membedakan kritik kebijakan yang sah dari tindakan melanggar hukum, serta merespons dengan data dan mekanisme dialog."
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Membedakan kritik kebijakan yang sah dari tindakan melanggar hukum, serta merespons dengan data dan mekanisme dialog.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
+          "uid": "TWK-HC2-015",
+          "subtest": "TWK",
+          "category": "Nasionalisme dan NKRI",
+          "question": "Dalam penyusunan rencana pembangunan, pemerintah daerah menerima usulan proyek yang menguntungkan satu kawasan ekonomi, tetapi berpotensi memutus akses transportasi dan distribusi hasil produksi beberapa daerah di sekitarnya. Pengusul menyatakan bahwa proyek tersebut merupakan prioritas daerah dan tidak perlu mempertimbangkan dampak lintas wilayah. Sikap yang paling mencerminkan nasionalisme dalam kerangka NKRI adalah …",
+          "options": [
+            "Mendukung proyek karena pemerintah daerah memiliki kewenangan menentukan prioritas pembangunan berdasarkan kebutuhan wilayahnya.",
+            "Menolak proyek karena setiap kebijakan yang menimbulkan dampak lintas wilayah harus menjadi kewenangan pemerintah pusat.",
+            "Memastikan dampak lintas wilayah dikaji dan dikoordinasikan antarpemerintah, kemudian menyelaraskan kepentingan daerah dengan konektivitas dan kepentingan nasional.",
+            "Melanjutkan proyek dengan kompensasi bagi daerah terdampak setelah kerugian benar-benar terjadi agar manfaat pembangunan tidak tertunda.",
+            "Memberikan prioritas kepada kawasan yang menyumbang pendapatan terbesar, kemudian menggunakan sebagian pendapatan untuk memperbaiki akses wilayah lain."
+          ],
+          "correctIndex": 2,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Kepentingan pembangunan daerah perlu dipertimbangkan bersama dampak lintas wilayah dan kepentingan nasional. Nasionalisme dalam kerangka NKRI bukan penyeragaman seluruh kebijakan daerah, tetapi memastikan kewenangan daerah dijalankan tanpa mengabaikan keterhubungan, keadilan, dan kepentingan masyarakat di wilayah lain. Koordinasi dan kajian dampak perlu dilakukan sebelum keputusan final."
         },
         {
-            "uid": "TWK-HC2-016",
-            "subtest": "TWK",
-            "category": "Pancasila",
-            "question": "Pembangunan fasilitas umum memenuhi standar teknis minimum, tetapi tidak dapat digunakan penyandang disabilitas. Pemerintah menyatakan semua warga telah diperlakukan sama karena fasilitas tersedia untuk umum. Evaluasi paling tepat adalah …",
-            "options": [
-                "Keliru, karena keadilan menuntut aksesibilitas dan akomodasi yang layak agar hak dapat dinikmati secara nyata.",
-                "Meninjau kebutuhan aksesibilitas dan menyiapkan fasilitas tambahan terpisah bagi pengguna disabilitas jika anggaran tersedia.",
-                "Mempertahankan fasilitas yang ada sambil mengkaji kemungkinan penyesuaian, dengan mendahulukan kebutuhan operasional dan anggaran.",
-                "Membatasi penggunaan fasilitas bagi penyandang disabilitas sampai rancangan aksesibilitas dapat dibahas dalam penganggaran berikutnya.",
-                "Menugaskan petugas untuk membantu pengguna disabilitas saat diperlukan, sembari mengusulkan perbaikan akses pada tahap berikutnya."
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Keliru, karena keadilan menuntut aksesibilitas dan akomodasi yang layak agar hak dapat dinikmati secara nyata.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
+          "uid": "TWK-HC2-016",
+          "subtest": "TWK",
+          "category": "Pancasila",
+          "question": "Sebuah perusahaan memperoleh izin untuk mengembangkan kawasan industri. Kajian awal menunjukkan manfaat ekonomi dan penyerapan tenaga kerja, tetapi masyarakat di sekitar lokasi mengkhawatirkan dampak terhadap sumber air yang juga digunakan oleh wilayah lain. Perusahaan menyatakan bahwa kompensasi hanya perlu diberikan kepada warga yang lahannya dibebaskan. Kebijakan pemerintah yang paling sesuai dengan nilai Pancasila adalah …",
+          "options": [
+            "Menerima skema kompensasi perusahaan karena warga yang tidak kehilangan tanah tidak mengalami kerugian langsung yang perlu diperhitungkan.",
+            "Menghentikan seluruh kegiatan investasi sampai semua warga menyetujui proyek tanpa pengecualian.",
+            "Membatasi konsultasi pada pemilik lahan karena hanya mereka yang memiliki hubungan hukum langsung dengan lokasi proyek.",
+            "Menyerahkan penilaian dampak kepada perusahaan selama dokumen perizinan telah dinyatakan lengkap oleh instansi teknis.",
+            "Menilai dampak terhadap seluruh kelompok yang berpotensi terdampak, memastikan partisipasi bermakna, dan menetapkan pencegahan serta pemulihan berdasarkan kewajiban hukum."
+          ],
+          "correctIndex": 4,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Penilaian kebijakan tidak boleh dibatasi pada pemilik lahan yang dibebaskan apabila dampak lingkungan berpotensi mengenai masyarakat yang lebih luas. Sila kedua dan kelima Pancasila menuntut penghormatan terhadap martabat manusia dan keadilan sosial. Manfaat ekonomi harus dinilai bersama risiko sosial dan lingkungan. Partisipasi masyarakat, pencegahan dampak, serta pemulihan harus mengikuti ketentuan hukum yang berlaku."
         },
         {
-            "uid": "TWK-HC2-017",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Sebuah lembaga pengawas menemukan indikasi penyalahgunaan kewenangan oleh pejabat tinggi. Pejabat itu meminta laporan dihentikan karena dapat mengganggu stabilitas. Prinsip yang harus diutamakan adalah …",
-            "options": [
-                "Menyampaikan ringkasan indikasi kepada publik setelah pemeriksaan awal, sambil menjaga identitas sumber dan rincian bukti.",
-                "Pengawasan dijalankan independen sesuai mandat dan prosedur, dengan praduga tak bersalah serta perlindungan bukti.",
-                "Menjadwalkan pemeriksaan lanjutan setelah pejabat menyerahkan tugas yang berpotensi terkait dengan temuan.",
-                "Memberi pejabat yang diperiksa kesempatan menyampaikan tanggapan sebelum lembaga pengawas menetapkan kelanjutan pemeriksaan.",
-                "Meminta pimpinan lembaga menilai urgensi pemeriksaan terlebih dahulu agar tindak lanjut tidak mengganggu pelaksanaan tugas pemerintahan."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Pengawasan dijalankan independen sesuai mandat dan prosedur, dengan praduga tak bersalah serta perlindungan bukti.\nDasar materi: Pasal 1 ayat (3) UUD 1945 tentang negara hukum, ketentuan hak konstitusional yang relevan dalam Bab XA, serta peraturan sektoral sesuai pokok masalah. Uji kewenangan, dasar hukum, prosedur, perlindungan hak, dan proporsionalitas; rujukan sektoral harus dibaca sesuai ruang lingkup norma."
+          "uid": "TWK-HC2-017",
+          "subtest": "TWK",
+          "category": "Konstitusi dan Tata Negara",
+          "question": "Seorang warga melaporkan dugaan pelanggaran kode etik oleh hakim dalam suatu perkara. Ia juga tidak puas terhadap pertimbangan hukum dalam putusan dan meminta lembaga pengawas hakim membatalkan putusan tersebut. Tindakan kelembagaan yang paling tepat adalah …",
+          "options": [
+            "Komisi Yudisial memeriksa dugaan pelanggaran kode etik dan sekaligus membatalkan putusan apabila ditemukan perilaku hakim yang tidak patut.",
+            "Komisi Yudisial menindaklanjuti laporan dalam lingkup kewenangan pengawasan etik, sedangkan keberatan terhadap putusan ditempuh melalui upaya hukum yang tersedia.",
+            "Mahkamah Konstitusi memeriksa dugaan pelanggaran etik hakim dan menilai kembali putusan karena memiliki kewenangan menjaga konstitusi.",
+            "Mahkamah Agung menyerahkan seluruh pemeriksaan etik kepada Komisi Yudisial, termasuk penentuan ulang substansi putusan perkara.",
+            "Komisi Yudisial dapat mengubah putusan apabila laporan masyarakat menunjukkan bahwa pertimbangan hakim tidak mencerminkan rasa keadilan."
+          ],
+          "correctIndex": 1,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Komisi Yudisial menjalankan kewenangan yang berkaitan dengan kehormatan, keluhuran martabat, dan perilaku hakim, bukan bertindak sebagai pengadilan banding atau kasasi. Pasal 24B UUD 1945 mengatur kewenangan Komisi Yudisial dalam mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim. Keberatan terhadap substansi putusan harus diselesaikan melalui mekanisme upaya hukum sesuai hukum acara."
         },
         {
             "uid": "TWK-HC2-018",
@@ -1056,291 +856,213 @@ const QUESTION_BANK = {
             ],
             "explanation": "Candaan yang merendahkan logat dapat menciptakan lingkungan kerja yang mengecualikan anggota berdasarkan identitas budaya atau daerah. Ketua tim harus menghentikan perilaku merendahkan, menetapkan norma komunikasi yang menghormati perbedaan, dan memastikan orang yang terdampak tetap memperoleh ruang bicara yang setara. Teguran pribadi dapat membantu, tetapi tidak cukup bila norma kelompok dan dampak terhadap partisipasi tidak diperbaiki. Landasan nilainya ialah Bhinneka Tunggal Ika, persatuan dalam keberagaman, serta jaminan bebas dari perlakuan diskriminatif dan penghormatan identitas budaya dalam Pasal 28I ayat (2)–(3) UUD 1945.\n\n• Menegur pelaku secara langsung dan meminta semua anggota menghindari candaan serupa. — Tindakan ini menghentikan perilaku, tetapi belum secara eksplisit memulihkan rasa aman dan memastikan anggota yang terdampak kembali dilibatkan.\n• Mengatur giliran berbicara dalam rapat berikutnya dan memindahkan pembahasan sensitif ke forum yang lebih kecil. — Pengaturan giliran dapat membantu, tetapi memindahkan pembahasan tidak menyelesaikan perilaku merendahkan yang menjadi sumber masalah.\n• Menegaskan norma komunikasi saling menghormati, menghentikan candaan merendahkan, dan memastikan kontribusi setiap anggota didengar. — Tindakan ini menangani perilaku sekaligus memperbaiki iklim partisipasi agar perbedaan daerah tidak menjadi alasan pengucilan.\n• Mengingatkan tim agar candaan tentang logat dibatasi dalam rapat, lalu mengajak anggota yang terdampak menyampaikan masukan secara pribadi. — Ada upaya membatasi candaan, tetapi pembatasan hanya pada rapat dan penyelesaian secara pribadi belum menjamin perilaku berhenti di lingkungan kerja secara keseluruhan.\n• Meminta anggota yang menjadi sasaran menyampaikan keberatannya secara langsung agar tim dapat menjaga hubungan kerja. — Beban untuk menghentikan perilaku justru diletakkan pada orang yang terdampak; ketua tim seharusnya mengambil tanggung jawab menetapkan norma yang aman."
         },
-        {
-            "uid": "TWK-HC2-019",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Pemerintah daerah diminta membeli seluruh produk dari satu pemasok lokal meskipun kualitasnya tidak memenuhi standar keselamatan. Alasan yang digunakan adalah nasionalisme ekonomi. Keputusan paling tepat adalah …",
-            "options": [
-                "Memilih pemasok terdekat yang mampu memenuhi jadwal pengiriman, dengan mempertimbangkan efisiensi biaya dan koordinasi.",
-                "Memprioritaskan pemasok yang direkomendasikan tokoh daerah setelah memastikan kebutuhan pengadaan dan mempertimbangkan masukan masyarakat.",
-                "Memberi bobot lebih besar pada asal produk lokal dalam penilaian, meskipun sebagian persyaratan mutu belum terpenuhi.",
-                "Menerapkan persyaratan mutu, keselamatan, dan persaingan yang adil; keberpihakan lokal hanya dapat dilakukan sesuai aturan.",
-                "Memilih pemasok lokal karena kedekatan wilayah dan kemudahan koordinasi, meskipun persyaratan mutu atau keselamatan yang ditetapkan belum terpenuhi."
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Dukungan terhadap produk lokal tidak membolehkan panitia mengabaikan persyaratan teknis, mutu, atau keselamatan. Pengadaan harus mengikuti spesifikasi dan prinsip efisien, efektif, transparan, terbuka, bersaing, adil, serta akuntabel. Preferensi terhadap produk dalam negeri atau produk lokal hanya dapat diterapkan dalam bentuk dan syarat yang dibolehkan peraturan pengadaan; preferensi tidak dapat dipakai untuk meluluskan barang yang gagal memenuhi persyaratan wajib. Dasar rujukan ialah Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah terakhir dengan Perpres 46/2025."
+       {
+          "uid": "TWK-HC2-019",
+          "subtest": "TWK",
+          "category": "Nasionalisme dan NKRI",
+          "question": "Dalam perundingan kerja sama pengelolaan sumber daya alam lintas negara, pihak mitra mengusulkan agar sengketa kebijakan domestik Indonesia secara otomatis diputus oleh badan internasional tanpa mempertimbangkan mekanisme hukum nasional. Tim perunding menilai kerja sama tersebut memberi manfaat ekonomi besar. Sikap yang paling tepat adalah …",
+          "options": [
+            "Menerima usulan karena manfaat ekonomi dapat menjadi dasar untuk mengesampingkan mekanisme hukum nasional dalam kerja sama internasional.",
+            "Menolak seluruh bentuk penyelesaian sengketa internasional karena kedaulatan negara tidak memungkinkan Indonesia terikat pada mekanisme eksternal.",
+            "Menerima klausul tersebut selama perjanjian ditandatangani Presiden karena kewenangan hubungan luar negeri berada pada eksekutif.",
+            "Mengkaji kesesuaian klausul dengan konstitusi, peraturan nasional, dan konsekuensi kewajiban internasional sebelum menyepakati ruang lingkup serta mekanisme penyelesaian sengketa.",
+            "Menyerahkan penentuan mekanisme penyelesaian sengketa kepada badan internasional setelah kerja sama berjalan agar negosiasi tidak terhambat."
+          ],
+          "correctIndex": 3,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Kepentingan ekonomi tidak menghapus kewajiban untuk menilai kesesuaian perjanjian dengan konstitusi dan hukum nasional serta konsekuensi kewajiban internasional. Nasionalisme tidak berarti menolak semua mekanisme internasional, tetapi memastikan komitmen dibuat secara sadar, melalui kewenangan dan prosedur yang tepat, serta tidak mengabaikan kepentingan nasional dan perlindungan hukum. Dasar materi: Pasal 11 UUD 1945 dan prinsip kedaulatan negara dalam hubungan internasional."
         },
         {
-            "uid": "TWK-HC2-020",
-            "subtest": "TWK",
-            "category": "Bahasa Indonesia",
-            "question": "Sebuah surat keputusan memuat frasa ambigu sehingga dua unit menafsirkan kewajiban berbeda. Perbaikan paling tepat ialah …",
-            "options": [
-                "Membiarkan kedua tafsir digunakan sementara dan meminta unit mencatat kendala yang muncul selama pelaksanaan.",
-                "Menyusun ulang kalimat dengan menyebut subjek, kewajiban, batas waktu, dan pihak yang bertanggung jawab secara eksplisit.",
-                "Menghapus bagian yang dianggap ambigu setelah berkonsultasi dengan unit terkait.",
-                "Mempertahankan frasa yang ada dan meminta setiap unit mengonfirmasi tafsirnya sebelum melaksanakan keputusan.",
-                "Menyusun ulang kalimat dengan istilah baku, subjek-predikat jelas, definisi konsisten, dan uji pemahaman pengguna."
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kalimat dinas perlu menyampaikan pelaku, tindakan, objek, dan batas waktu secara jelas. Bentuk 'setiap masing-masing', 'agar supaya', serta pengulangan 'laporan-laporan' merupakan pemborosan kata. Rumusan 'Setiap unit harus menyerahkan laporan yang telah diperiksa paling lambat hari Jumat' mempertahankan makna dengan subjek dan predikat yang tegas serta pilihan kata baku."
+          "uid": "TWK-HC2-020",
+          "subtest": "TWK",
+          "category": "Bahasa Indonesia",
+          "question": "Sebuah peraturan internal menyatakan: 'Setiap unit menyampaikan laporan kepada kepala biro setelah melakukan pemeriksaan dan persetujuan dokumen.' Dalam praktiknya, sebagian unit menganggap kepala biro bertugas memeriksa sekaligus menyetujui dokumen, sedangkan unit lain menganggap pemeriksaan dan persetujuan dilakukan oleh pejabat berbeda sebelum laporan disampaikan. Agar norma tidak menimbulkan dua tafsir, perbaikan paling tepat adalah …",
+          "options": [
+            "Mengganti kata 'setelah' dengan 'sebelum' agar urutan kegiatan dapat ditafsirkan lebih tegas.",
+            "Menghapus frasa 'pemeriksaan dan persetujuan dokumen' karena rincian proses tidak perlu dicantumkan dalam peraturan internal.",
+            "Menambahkan penjelasan bahwa setiap unit bertanggung jawab atas laporan tanpa mengubah rumusan prosedur yang telah berlaku.",
+            "Menggunakan istilah yang lebih baku dan mempertahankan struktur kalimat, karena sumber masalah hanya terletak pada pilihan kata.",
+            "Memisahkan tahapan pemeriksaan, persetujuan, dan penyampaian laporan serta menyebutkan pejabat yang bertanggung jawab pada setiap tahap."
+          ],
+          "correctIndex": 4,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Inti jawaban: Perbaikan harus menghilangkan ambiguitas pelaku dan urutan tindakan, bukan hanya mengganti kosakata. Dalam bahasa peraturan, subjek, kewenangan, tahapan, dan hubungan antarprosedur perlu dinyatakan secara eksplisit. Rumusan yang jelas mencegah dua unit menerapkan tafsir berbeda terhadap kewajiban yang sama."
         },
         {
             "uid": "TWK-HC2-021",
             "subtest": "TWK",
             "category": "Bela Negara",
-            "question": "Saat bencana, seorang pegawai menerima pesan berantai tentang bendungan jebol. Informasi belum terkonfirmasi dan dapat memicu kepanikan. Respons paling tepat adalah …",
+            "question": "Di tengah meningkatnya debit sungai, beredar pesan bahwa bendungan telah jebol. BPBD menyatakan belum ada kerusakan bendungan, tetapi meminta warga di zona rawan bersiap mengikuti arahan evakuasi. Seorang pegawai pemerintah diminta menyampaikan informasi kepada warga. Tindakan paling tepat adalah …",
             "options": [
-                "Memverifikasi melalui otoritas resmi, menyampaikan informasi terkonfirmasi, dan membantu kanal komunikasi darurat.",
-                "Menyampaikan kekhawatiran kepada warga sekitar dan menyarankan mereka bersiap tanpa menyebut informasi yang belum pasti sebagai fakta.",
-                "Meneruskan pesan dengan catatan bahwa informasi belum terkonfirmasi dan meminta warga memeriksa pengumuman resmi.",
-                "Tidak meneruskan pesan dan menunggu pengumuman resmi, sambil memantau kanal informasi pemerintah.",
-                "Membandingkan informasi dari beberapa grup warga sebelum menyampaikan ringkasan kepada lingkungan sekitar."
+              "Menyampaikan bahwa bendungan telah jebol sebagai langkah antisipasi agar warga tidak terlambat menyelamatkan diri.",
+              "Menyampaikan klarifikasi BPBD sekaligus mengingatkan warga agar mengikuti arahan kesiapsiagaan dan evakuasi resmi.",
+              "Menunggu kepastian kondisi bendungan sebelum menyampaikan informasi apa pun kepada warga.",
+              "Menyampaikan pesan berantai dengan tambahan keterangan bahwa informasi tersebut belum dikonfirmasi.",
+              "Meminta tokoh masyarakat menentukan apakah warga perlu mengungsi berdasarkan kondisi yang mereka amati."
             ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Memverifikasi melalui otoritas resmi, menyampaikan informasi terkonfirmasi, dan membantu kanal komunikasi darurat.\nDasar materi: UU 24/2007 tentang Penanggulangan Bencana. Penyelenggaraan penanggulangan bencana harus terencana, terpadu, terkoordinasi, dan menyeluruh; informasi keselamatan dan evakuasi harus diverifikasi melalui otoritas/petugas yang berwenang.\n• Memverifikasi melalui otoritas resmi, menyampaikan informasi terkonfirmasi, dan membantu kanal komunikasi darurat. — Paling tepat karena secara langsung memenuhi legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas dan menjawab persoalan inti dalam stimulus.\n• Menyampaikan kekhawatiran kepada warga sekitar dan menyarankan mereka bersiap tanpa menyebut informasi yang belum pasti sebagai fakta. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci.\n• Meneruskan pesan dengan catatan bahwa informasi belum terkonfirmasi dan meminta warga memeriksa pengumuman resmi. — Opsi ini memindahkan informasi kepada pihak lain, tetapi belum menjelaskan langkah pengamanan atau tindak lanjut yang memastikan legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas benar-benar terlindungi.\n• Tidak meneruskan pesan dan menunggu pengumuman resmi, sambil memantau kanal informasi pemerintah. — Opsi ini menunda intervensi. Dalam situasi tersebut, penundaan tidak menjamin legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas; risiko atau pelanggaran yang sedang berlangsung tetap dibiarkan.\n• Membandingkan informasi dari beberapa grup warga sebelum menyampaikan ringkasan kepada lingkungan sekitar. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Pegawai harus membedakan dua hal: klaim bendungan telah jebol belum terverifikasi, sedangkan arahan kesiapsiagaan dari BPBD merupakan informasi resmi yang tetap harus disampaikan. Menolak menyebarkan kabar palsu tidak berarti menunda penyampaian peringatan yang sah. Prinsip yang diuji adalah tanggung jawab warga dalam bela negara, akurasi informasi, dan kepatuhan terhadap koordinasi penanggulangan bencana. Dasar materi: UU 24/2007 tentang Penanggulangan Bencana."
+          },
+          {
             "uid": "TWK-HC2-022",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Sebuah kebijakan ekonomi meningkatkan pendapatan daerah, tetapi dampaknya menurunkan kualitas air bagi masyarakat hilir. Pemerintah menyatakan manfaat ekonomi lebih besar daripada kerugian. Penilaian yang paling utuh adalah …",
+            "question": "Sebuah daerah memberikan insentif besar kepada industri yang menyerap banyak tenaga kerja. Evaluasi kemudian menunjukkan bahwa sebagian besar manfaat ekonomi diterima pemilik modal, sedangkan pekerja tetap menghadapi ketidakpastian kerja dan akses pelatihan yang terbatas. Pemerintah berpendapat bahwa peningkatan investasi sudah cukup membuktikan keberhasilan kebijakan. Penilaian paling tepat adalah …",
             "options": [
-                "Menangguhkan kegiatan yang berdampak pada kualitas air sampai penilaian menyeluruh dilakukan, tanpa terlebih dahulu membandingkan pilihan mitigasi yang tersedia.",
-                "Manfaat dan beban harus dinilai adil lintas kelompok dan generasi, dengan pencegahan, pemulihan, serta partisipasi warga terdampak.",
-                "Memberikan kompensasi kepada warga yang menyampaikan bukti kerugian, sambil memantau perubahan kualitas air.",
-                "Mempertahankan kebijakan sambil mengalokasikan sebagian pendapatan daerah untuk program perbaikan lingkungan berikutnya.",
-                "Mengutamakan target pendapatan selama hasil pemantauan menunjukkan pencemaran belum melampaui batas yang ditetapkan."
+              "Mempertahankan kebijakan karena peningkatan investasi merupakan indikator utama keberhasilan pembangunan daerah.",
+              "Menghentikan seluruh insentif karena manfaat ekonomi yang tidak terbagi merata menunjukkan kebijakan tersebut bertentangan dengan keadilan sosial.",
+              "Menilai kebijakan dari kontribusi ekonomi sekaligus distribusi manfaat, kualitas pekerjaan, perlindungan pekerja, dan akses peningkatan kompetensi.",
+              "Mempertahankan insentif selama perusahaan memenuhi target penyerapan tenaga kerja yang ditetapkan pemerintah.",
+              "Mengalihkan seluruh insentif kepada pekerja agar manfaat pembangunan dapat diterima secara langsung oleh masyarakat."
             ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Manfaat dan beban harus dinilai adil lintas kelompok dan generasi, dengan pencegahan, pemulihan, serta partisipasi warga terdampak.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
-        },
-        {
+            "correctIndex": 2,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Pertumbuhan investasi merupakan salah satu indikator ekonomi, tetapi tidak cukup untuk menyimpulkan bahwa pembangunan telah adil. Penilaian harus mencakup distribusi manfaat, kualitas kesempatan kerja, perlindungan pekerja, serta kesempatan meningkatkan kompetensi. Sila kelima Pancasila menuntut agar pembangunan menghasilkan keadilan sosial, bukan hanya pertumbuhan agregat. Kebijakan tidak otomatis harus dihentikan, tetapi perlu dievaluasi dan diperbaiki berdasarkan dampak yang terukur."
+          },
+          {
             "uid": "TWK-HC2-023",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Pemerintah setempat menolak mencatat perkawinan warga karena petugas tidak menyetujui keyakinan pasangan tersebut, padahal persyaratan hukum telah dipenuhi. Tindakan itu terutama melanggar prinsip …",
+            "question": "Petugas pencatatan sipil menolak memproses permohonan warga karena menilai keyakinan pasangan tersebut tidak sesuai dengan pandangan pribadinya. Aturan pelayanan tidak memberikan kewenangan kepada petugas untuk menambahkan syarat berdasarkan penilaian pribadi. Tindakan institusional yang paling tepat adalah …",
             "options": [
-                "Memproses pencatatan setelah pasangan memperoleh penjelasan tambahan mengenai ketentuan yang berlaku dari petugas.",
-                "Mengarahkan pasangan ke unit pelayanan lain yang dapat memeriksa kelengkapan dokumen dan melanjutkan proses pencatatan.",
-                "Persamaan kedudukan warga dan kebebasan beragama/berkeyakinan dalam kerangka hukum.",
-                "Mempertimbangkan keberatan masyarakat setempat sebelum menentukan apakah pencatatan dapat dilanjutkan.",
-                "Menunda pencatatan sementara sampai ada konsultasi dengan atasan mengenai penafsiran persyaratan hukum."
+              "Meminta petugas memberikan penjelasan tertulis mengenai alasan penolakan sebelum menentukan tindak lanjut.",
+              "Memindahkan permohonan ke petugas lain tanpa mengevaluasi alasan penolakan agar pelayanan tetap berjalan.",
+              "Meminta pasangan mengajukan permohonan kembali setelah memperoleh rekomendasi tokoh masyarakat setempat.",
+              "Memeriksa kesesuaian penolakan dengan ketentuan hukum, memulihkan proses pelayanan, dan menindaklanjuti penyalahgunaan kewenangan melalui mekanisme yang berlaku.",
+              "Menunda seluruh permohonan sejenis sampai pimpinan menerbitkan petunjuk teknis baru."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Persamaan kedudukan warga dan kebebasan beragama/berkeyakinan dalam kerangka hukum.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Petugas tidak boleh menambahkan persyaratan berdasarkan keyakinan atau penilaian pribadi yang tidak memiliki dasar hukum. Institusi harus memastikan keputusan sesuai kewenangan dan aturan, memulihkan hak pemohon atas pelayanan, serta menindaklanjuti dugaan penyalahgunaan kewenangan. Memindahkan berkas saja belum menyelesaikan persoalan akuntabilitas. Prinsip yang diuji ialah persamaan kedudukan di hadapan hukum, kebebasan beragama dan berkeyakinan dalam kerangka hukum, serta pelayanan publik yang tidak diskriminatif. Dasar materi: Pasal 27 ayat (1), Pasal 28D ayat (1), dan Pasal 29 ayat (2) UUD 1945."
+          },
+          {
             "uid": "TWK-HC2-024",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Dua komunitas berselisih akibat informasi palsu tentang pembagian bantuan. Tokoh masyarakat meminta pemerintah memihak komunitas yang lebih banyak penduduknya. Langkah paling tepat adalah …",
+            "question": "Dua komunitas berselisih setelah beredar tuduhan bahwa bantuan pemerintah sengaja lebih banyak diberikan kepada salah satu kelompok. Data awal menunjukkan perbedaan jumlah penerima, tetapi belum memperlihatkan perbedaan tingkat kebutuhan. Pemerintah harus menentukan respons yang dapat dipertanggungjawabkan. Langkah paling tepat adalah …",
             "options": [
-                "Menunda sebagian penyaluran dan mengajak tokoh kedua komunitas menyepakati langkah sementara hingga situasi lebih kondusif.",
-                "Memeriksa data distribusi dan menjelaskan hasilnya kepada perwakilan komunitas, kemudian meminta mereka membantu meredakan ketegangan.",
-                "Mengutamakan kebutuhan kelompok yang lebih besar dalam pembagian bantuan, sambil menjelaskan alasan keputusan kepada komunitas lain.",
-                "Membuka data kriteria dan distribusi yang dapat diverifikasi, memfasilitasi dialog, serta mengoreksi informasi palsu.",
-                "Meminta masing-masing komunitas menyampaikan tuntutan melalui tokohnya, lalu memfasilitasi perundingan untuk mencari kesepakatan bersama."
+              "Menyamakan jumlah bantuan untuk kedua komunitas agar tidak muncul persepsi keberpihakan.",
+              "Mempertahankan distribusi awal karena data penerima telah disahkan sebelum konflik muncul.",
+              "Meminta kedua komunitas menyepakati pembagian yang sama besar sebelum pemerintah membuka data distribusi.",
+              "Mengumumkan seluruh identitas penerima bantuan agar masyarakat dapat memeriksa distribusi secara langsung.",
+              "Mengaudit kesesuaian penerima dan besaran bantuan dengan kriteria kebutuhan, lalu membuka data agregat serta menjelaskan dasar distribusinya kepada masyarakat."
             ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Jumlah penduduk suatu komunitas tidak dengan sendirinya menjadi dasar untuk memperoleh porsi bantuan lebih besar. Pemerintah harus menggunakan kriteria kelayakan dan tingkat kebutuhan yang objektif, membuka informasi mengenai kriteria serta distribusi dalam bentuk yang dapat diverifikasi, dan tetap melindungi data pribadi penerima. Dialog membantu meredakan ketegangan, sedangkan koreksi informasi palsu mencegah keputusan publik dibangun di atas kabar yang tidak benar. Prinsip yang diuji ialah keadilan sosial, kepastian hukum, kesamaan hak, keterbukaan, dan akuntabilitas; rujuk sila kelima Pancasila, Pasal 28D ayat (1) UUD 1945, serta asas pelayanan publik dalam Pasal 4 UU 25/2009. Keterbukaan data tidak berarti memublikasikan identitas atau rincian pribadi penerima bantuan."
-        },
-        {
+            "correctIndex": 4,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Kesetaraan tidak selalu berarti jumlah bantuan harus sama. Perbedaan alokasi dapat dibenarkan apabila didasarkan pada kriteria kebutuhan yang objektif dan diterapkan konsisten. Pemerintah perlu memeriksa data, menjelaskan dasar keputusan, serta membuka informasi agregat yang memungkinkan publik melakukan pengawasan tanpa mengungkap data pribadi penerima. Dialog penting untuk meredakan konflik, tetapi tidak menggantikan kewajiban membuktikan bahwa distribusi telah dilakukan secara adil. Dasar materi: sila kelima Pancasila, Pasal 28D ayat (1) UUD 1945, UU 25/2009, dan UU 27/2022."
+          },
+          {
             "uid": "TWK-HC2-025",
             "subtest": "TWK",
             "category": "Integritas dan Etika Publik",
-            "question": "Dalam seleksi beasiswa, seorang pejabat meminta panitia melonggarkan verifikasi dokumen bagi kandidat berprestasi yang berasal dari daerahnya. Kandidat itu memang memiliki nilai tinggi. Keputusan yang benar adalah …",
+            "question": "Dalam seleksi beasiswa, seorang kandidat memperoleh nilai akademik tertinggi, tetapi tidak melampirkan dokumen wajib yang menurut pedoman seleksi harus tersedia pada batas akhir pendaftaran. Pejabat daerah meminta panitia memberi kesempatan susulan karena kandidat tersebut dianggap membawa nama baik daerah. Pedoman seleksi hanya memperbolehkan perbaikan kesalahan administratif tertentu yang tidak mengubah kelengkapan substantif persyaratan. Keputusan paling tepat adalah …",
             "options": [
-                "Meminta anggota panitia yang tidak memiliki hubungan dengan pejabat terkait memeriksa dokumen, lalu menggunakan hasil pemeriksaan itu untuk menetapkan kelayakan.",
-                "Menunda keputusan atas kandidat sampai dokumen dinilai, tanpa memberi kesempatan untuk mengklarifikasi kekurangan yang ditemukan.",
-                "Meminta kandidat menyelesaikan dokumen yang kurang setelah hasil awal diumumkan, dengan mencatat kekurangan tersebut dalam berkas seleksi.",
-                "Memberikan kelonggaran verifikasi kepada kandidat yang direkomendasikan pejabat apabila nilai akademiknya memenuhi persyaratan seleksi.",
-                "Memproses seluruh kandidat dengan standar verifikasi yang sama dan menyediakan kesempatan melengkapi dokumen sesuai aturan."
+              "Meloloskan kandidat karena nilai akademiknya menunjukkan bahwa tujuan utama seleksi telah terpenuhi.",
+              "Memberi kesempatan susulan karena rekomendasi pejabat daerah dapat diperlakukan sebagai pertimbangan khusus.",
+              "Meminta seluruh kandidat menyerahkan ulang dokumen agar perlakuan terhadap kandidat tersebut tidak terlihat berbeda.",
+              "Menggugurkan kandidat tanpa pemeriksaan lebih lanjut karena setiap kekurangan dokumen harus diperlakukan sebagai pelanggaran.",
+              "Menerapkan pedoman secara konsisten, memeriksa apakah kekurangan termasuk kesalahan yang boleh diperbaiki, dan mendokumentasikan dasar keputusan."
             ],
             "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Standar verifikasi harus diterapkan konsisten kepada seluruh kandidat. Prestasi tinggi tidak menghapus kewajiban memenuhi persyaratan dokumen, dan hubungan asal daerah dengan pejabat tidak boleh menjadi alasan memperoleh pengecualian. Kesempatan melengkapi dokumen hanya dapat diberikan apabila mekanisme tersebut memang tersedia dalam aturan seleksi dan diterapkan setara kepada kandidat dalam keadaan yang sama. Dasar penilaiannya ialah objektivitas, transparansi, akuntabilitas, dan perlakuan setara dalam seleksi; jangan menjadikan UU ASN sebagai dasar langsung karena stimulus membahas seleksi beasiswa, bukan rekrutmen atau manajemen ASN."
-        },
-        {
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Nilai akademik dan rekomendasi pejabat tidak dapat menggantikan persyaratan seleksi. Namun, panitia juga tidak boleh langsung menggugurkan kandidat tanpa memeriksa apakah kekurangan dokumen termasuk jenis kesalahan yang menurut pedoman masih dapat diperbaiki. Keputusan harus mengikuti aturan yang sama, disertai alasan yang terdokumentasi, dan tidak dipengaruhi tekanan pihak berkepentingan. Prinsip yang diuji adalah objektivitas, integritas, konsistensi prosedur, dan akuntabilitas."
+          },
+          {
             "uid": "TWK-HC2-026",
             "subtest": "TWK",
             "category": "Bela Negara",
-            "question": "Akun anonim mengunggah dokumen yang diklaim sebagai bukti campur tangan asing dalam kebijakan nasional. Dokumen belum terverifikasi. Respons warga yang bertanggung jawab adalah …",
+            "question": "Warga sebuah wilayah membentuk kelompok pemantau mandiri setelah muncul dugaan bahwa pihak tertentu berusaha memengaruhi kebijakan strategis nasional. Sebagian anggota mengusulkan pengumpulan informasi pribadi orang-orang yang dianggap mencurigakan tanpa persetujuan mereka. Sebagai warga yang ingin berkontribusi menjaga negara, sikap paling tepat adalah …",
             "options": [
-                "Memeriksa autentisitas dan konteks melalui sumber tepercaya, tidak menyebarkan data sensitif, dan melaporkan indikasi pelanggaran.",
-                "Memeriksa keaslian, konteks, dan sumber dokumen melalui mekanisme yang dapat dipertanggungjawabkan sebelum menarik kesimpulan atau menyebarkannya.",
-                "Meneruskan dokumen kepada sejumlah pihak agar mereka dapat menilai dugaan campur tangan, sembari menunggu konfirmasi dari sumber lain.",
-                "Menghapus dokumen dari perangkat dan mengingatkan orang terdekat agar tidak menyebarkannya, tanpa meneruskan indikasi tersebut untuk ditelaah.",
-                "Menanggapi unggahan dengan mempertanyakan sumbernya dan meminta pengunggah memberikan bukti pendukung sebelum tuduhan itu dipercaya."
+              "Mendukung pengumpulan informasi pribadi selama tujuannya dinyatakan untuk melindungi kepentingan nasional.",
+              "Menyebarkan identitas pihak yang dicurigai agar masyarakat dapat ikut mengawasi aktivitasnya.",
+              "Menghentikan seluruh bentuk partisipasi warga karena urusan keamanan negara hanya menjadi tanggung jawab aparat.",
+              "Mengarahkan kelompok untuk mencatat indikasi yang dapat diamati secara sah dan menyampaikannya melalui kanal berwenang tanpa melakukan tuduhan atau pengawasan pribadi.",
+              "Meminta tokoh masyarakat menentukan siapa yang patut diawasi berdasarkan reputasi dan pengaruhnya di lingkungan sekitar."
             ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Memeriksa autentisitas dan konteks melalui sumber tepercaya, tidak menyebarkan data sensitif, dan melaporkan indikasi pelanggaran.\nDasar materi: Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945. Keikutsertaan dalam upaya pembelaan negara merupakan hak dan kewajiban warga; dalam konteks sipil, kontribusi harus dilakukan secara bertanggung jawab, taat hukum, menjaga persatuan, dan tidak menyebarkan disinformasi.\n• Memeriksa autentisitas dan konteks melalui sumber tepercaya, tidak menyebarkan data sensitif, dan melaporkan indikasi pelanggaran. — Paling tepat karena secara langsung memenuhi keandalan bukti, verifikasi sumber, dan pencegahan dampak keputusan yang keliru dan menjawab persoalan inti dalam stimulus.\n• Memeriksa keaslian, konteks, dan sumber dokumen melalui mekanisme yang dapat dipertanggungjawabkan sebelum menarik kesimpulan atau menyebarkannya. — Verifikasi merupakan langkah yang relevan, tetapi opsi ini berhenti pada pemeriksaan dan belum menguraikan keputusan atau tindakan yang diperlukan untuk menjamin keandalan bukti, verifikasi sumber, dan pencegahan dampak keputusan yang keliru.\n• Meneruskan dokumen kepada sejumlah pihak agar mereka dapat menilai dugaan campur tangan, sembari menunggu konfirmasi dari sumber lain. — Opsi ini menunda intervensi. Dalam situasi tersebut, penundaan tidak menjamin keandalan bukti, verifikasi sumber, dan pencegahan dampak keputusan yang keliru; risiko atau pelanggaran yang sedang berlangsung tetap dibiarkan.\n• Menghapus dokumen dari perangkat dan mengingatkan orang terdekat agar tidak menyebarkannya, tanpa meneruskan indikasi tersebut untuk ditelaah. — Opsi ini memindahkan informasi kepada pihak lain, tetapi belum menjelaskan langkah pengamanan atau tindak lanjut yang memastikan keandalan bukti, verifikasi sumber, dan pencegahan dampak keputusan yang keliru benar-benar terlindungi.\n• Menanggapi unggahan dengan mempertanyakan sumbernya dan meminta pengunggah memberikan bukti pendukung sebelum tuduhan itu dipercaya. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu keandalan bukti, verifikasi sumber, dan pencegahan dampak keputusan yang keliru. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Bela negara dalam kehidupan sipil tidak memberi kewenangan kepada warga untuk melakukan pengawasan pribadi, mengumpulkan data tanpa dasar, atau menghakimi orang yang dicurigai. Warga tetap dapat berpartisipasi dengan menyampaikan indikasi yang diperoleh secara sah melalui mekanisme berwenang. Sikap tersebut menyeimbangkan kepedulian terhadap keamanan nasional dengan penghormatan terhadap hukum, hak warga, dan batas kewenangan. Dasar materi: Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945."
+          },
+          {
             "uid": "TWK-HC2-027",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Program pelatihan memberi kuota bagi wilayah tertinggal setelah data menunjukkan kesenjangan kompetensi dan akses. Sebagian pihak menyebutnya diskriminasi terbalik. Dasar pembenar paling kuat adalah …",
+            "question": "Pemerintah memberikan tambahan bobot penilaian bagi peserta pelatihan dari wilayah tertinggal. Setelah dua tahun, data menunjukkan bahwa kesenjangan akses telah menurun di sebagian wilayah, tetapi masih tinggi di wilayah lainnya. Pemerintah ingin mempertahankan kebijakan afirmasi tanpa mengubah rancangan awal. Penilaian paling tepat adalah …",
             "options": [
-                "Mengurangi kuota afirmasi agar perlakuan terhadap seluruh peserta lebih seragam, meskipun kesenjangan akses masih ditemukan.",
-                "Afirmasi dapat dibenarkan bila proporsional, berbasis bukti ketimpangan, bertujuan memperluas kesempatan setara, dan dievaluasi.",
-                "Mempertahankan kuota dengan jumlah tetap untuk wilayah tertinggal dalam jangka panjang, meskipun kondisi kesenjangan berubah.",
-                "Mengalokasikan kuota berdasarkan wilayah asal sebagai langkah pemerataan, tanpa terlebih dahulu menilai variasi kebutuhan peserta.",
-                "Memberikan bobot lebih besar pada rekomendasi pemerintah daerah untuk menentukan penerima kuota, dengan tetap mempertimbangkan nilai akademik."
+              "Mempertahankan bobot yang sama untuk seluruh wilayah karena perubahan kebijakan dapat mengurangi kepastian bagi peserta.",
+              "Menghapus seluruh afirmasi karena perlakuan berbeda tidak sejalan dengan prinsip persamaan kesempatan.",
+              "Meninjau ulang sasaran dan besaran afirmasi berdasarkan data terbaru, menjaga proporsionalitas, serta menetapkan evaluasi berkala.",
+              "Mempertahankan afirmasi hanya bagi peserta yang memperoleh rekomendasi pemerintah daerah.",
+              "Mengganti bobot afirmasi dengan kuota tetap berdasarkan jumlah penduduk setiap wilayah."
             ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Afirmasi dapat dibenarkan bila proporsional, berbasis bukti ketimpangan, bertujuan memperluas kesempatan setara, dan dievaluasi.\nDasar materi: Sila kelima Pancasila tentang keadilan sosial, dibaca bersama Pasal 28D ayat (1) UUD 1945 tentang kepastian hukum dan perlakuan yang sama. Kebijakan afirmatif dapat dibenarkan bila berbasis data kesenjangan, proporsional, transparan, berorientasi pemerataan, dan dievaluasi."
-        },
-        {
+            "correctIndex": 2,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Kebijakan afirmasi dapat dibenarkan untuk mengatasi ketimpangan kesempatan yang nyata. Namun, legitimasi kebijakan tersebut bergantung pada dasar bukti, sasaran, proporsionalitas, dan evaluasi. Ketika kesenjangan berubah, desain kebijakan juga harus ditinjau agar tidak terus memberikan perlakuan berbeda tanpa alasan yang masih relevan. Keadilan sosial bukan berarti semua peserta selalu diperlakukan identik, melainkan memastikan perbedaan perlakuan memiliki dasar yang objektif dan dapat dipertanggungjawabkan. Dasar materi: sila kelima Pancasila dan Pasal 28D ayat (1) UUD 1945."
+          },
+          {
             "uid": "TWK-HC2-028",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Seorang pejabat menerbitkan keputusan pencabutan izin dengan alasan kepentingan umum. Keputusan itu tidak memuat alasan faktual, tidak memberi kesempatan pemegang izin menyampaikan klarifikasi, dan tidak menjelaskan jalur keberatan. Pejabat berpendapat bahwa tujuan publik membuat keputusan tersebut kebal dari gugatan. Penilaian paling tepat adalah …",
+            "question": "Pejabat berwenang mencabut izin operasional suatu fasilitas setelah pemeriksaan menemukan risiko keselamatan yang harus segera ditangani. Peraturan sektoral memungkinkan penghentian sementara tanpa pemeriksaan pendahuluan terhadap pemegang izin dalam keadaan mendesak, tetapi mewajibkan alasan tertulis, pemberitahuan, dan kesempatan mengajukan keberatan setelah tindakan dilakukan. Pejabat telah menghentikan operasi, tetapi tidak menyampaikan alasan tertulis maupun informasi mengenai keberatan. Penilaian paling tepat adalah …",
             "options": [
-                "Keputusan dapat dipertahankan apabila pejabat dapat menunjukkan tujuan kepentingan umum dan dukungan masyarakat yang memadai.",
-                "Kesempatan klarifikasi dapat diberikan setelah keputusan diterbitkan apabila dampaknya dapat dipulihkan melalui mekanisme keberatan.",
-                "Kepentingan umum dapat menjadi tujuan kebijakan, tetapi keputusan tetap harus berdasar kewenangan, prosedur yang adil, alasan yang dapat diuji, dan mekanisme koreksi.",
-                "Keputusan dapat dianggap sah apabila alasan faktual dan mekanisme keberatan dilengkapi setelah pemegang izin mengajukan gugatan.",
-                "Keputusan sah karena pejabat memiliki diskresi untuk mengutamakan kepentingan umum tanpa perlu menjelaskan alasan individual."
+              "Tindakan otomatis tidak sah karena setiap keputusan yang merugikan wajib didahului kesempatan klarifikasi.",
+              "Tindakan dapat dibenarkan hanya jika mendapat persetujuan masyarakat sekitar sebelum diberlakukan.",
+              "Tindakan dapat dibenarkan karena risiko keselamatan mengesampingkan seluruh kewajiban prosedural.",
+              "Tindakan awal dapat dibenarkan berdasarkan keadaan mendesak dan kewenangan yang tersedia, tetapi pejabat tetap wajib memenuhi prosedur lanjutan yang diwajibkan aturan.",
+              "Tindakan harus dibatalkan karena mekanisme keberatan hanya dapat digunakan sebelum keputusan diterbitkan."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Tujuan kepentingan umum tidak membuat keputusan administrasi kebal dari pengujian. Keputusan tetap harus dibuat oleh pejabat yang berwenang, memiliki dasar faktual dan alasan yang dapat diperiksa, mengikuti prosedur yang adil, serta menyediakan mekanisme keberatan atau upaya hukum sesuai ketentuan. Prinsip negara hukum dan asas-asas umum pemerintahan yang baik membatasi cara pemerintah menggunakan kewenangannya."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Keadaan mendesak dapat menjadi dasar tindakan segera apabila peraturan memang memberikan kewenangan tersebut. Namun, urgensi tidak menghapus kewajiban prosedural yang secara khusus tetap harus dipenuhi setelah tindakan dilakukan. Pejabat harus menyampaikan alasan tertulis, pemberitahuan, serta akses terhadap mekanisme keberatan sesuai aturan. Soal ini menguji kemampuan membedakan keabsahan tindakan awal dari kewajiban prosedural setelah tindakan. Prinsip negara hukum dan asas-asas umum pemerintahan yang baik tetap membatasi penggunaan kewenangan."
+          },
+          {
             "uid": "TWK-HC2-029",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Sekolah negeri menghapus seluruh materi sejarah lokal agar siswa memiliki identitas nasional yang seragam. Penilaian paling tepat adalah …",
+            "question": "Dalam penyusunan kurikulum sekolah negeri, tim kurikulum menemukan bahwa materi sejarah nasional yang digunakan selama ini kurang menggambarkan kontribusi sejumlah kelompok masyarakat di berbagai daerah. Sebagian anggota mengusulkan agar materi nasional diganti dengan sejarah lokal, sedangkan anggota lain menolak perubahan karena khawatir mengurangi persatuan. Pendekatan paling tepat adalah …",
             "options": [
-                "Menghapus materi sejarah lokal agar semua siswa mengikuti narasi nasional yang sama, sambil mengenalkannya melalui kegiatan sekolah.",
-                "Memberi ruang sejarah lokal apabila memperoleh dukungan mayoritas orang tua, dengan tetap mengajarkannya sebagai bagian dari identitas daerah.",
-                "Mempertahankan sejarah lokal sebagai bahan pengayaan atau kegiatan ekstrakurikuler agar kurikulum inti tetap memuat materi nasional yang seragam.",
-                "Tidak tepat karena identitas nasional dapat diperkuat melalui pemahaman sejarah lokal dalam bingkai persatuan.",
-                "Menyesuaikan porsi sejarah nasional dan lokal menurut kebutuhan sekolah, dengan perhatian pada kesinambungan materi antardaerah."
+              "Mempertahankan materi yang ada karena keseragaman narasi merupakan syarat utama pembentukan identitas nasional.",
+              "Mengganti sebagian besar materi nasional dengan sejarah lokal agar setiap daerah memperoleh representasi yang sama.",
+              "Menambahkan seluruh kisah lokal tanpa seleksi agar tidak ada kelompok masyarakat yang merasa diabaikan.",
+              "Menyusun materi secara kritis dengan sumber yang dapat dipertanggungjawabkan, memperluas representasi kontribusi daerah, dan menempatkannya dalam kerangka sejarah nasional.",
+              "Menyerahkan pemilihan materi sejarah lokal kepada masing-masing sekolah tanpa pedoman bersama."
             ],
             "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Tidak tepat karena identitas nasional dapat diperkuat melalui pemahaman sejarah lokal dalam bingkai persatuan.\nDasar materi: Pasal 32 ayat (1) UUD 1945 tentang pemajuan kebudayaan nasional dengan menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budayanya; Pasal 28I ayat (3) melindungi identitas budaya dan hak masyarakat tradisional. Persatuan tidak berarti penyeragaman budaya."
-        },
-        {
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Persatuan nasional tidak mensyaratkan penghapusan keragaman pengalaman sejarah. Materi pendidikan perlu disusun berdasarkan sumber yang dapat dipertanggungjawabkan, memberi ruang bagi kontribusi berbagai kelompok, dan tetap menjelaskan hubungan antardaerah dalam pembentukan kehidupan kebangsaan. Representasi yang lebih luas tidak berarti seluruh narasi harus dianggap sama valid tanpa pengujian sumber. Dasar materi: Pasal 32 ayat (1) UUD 1945 dan nilai persatuan dalam Pancasila."
+          },
+          {
             "uid": "TWK-HC2-030",
             "subtest": "TWK",
             "category": "Integritas dan Etika Publik",
-            "question": "Laporan realisasi anggaran menunjukkan serapan 99 persen, tetapi keluaran layanan tidak tercapai. Pimpinan menyebut kinerja sangat baik karena anggaran terserap. Evaluasi paling tepat adalah …",
+            "question": "Sebuah program layanan publik menyerap 99 persen anggaran. Audit menemukan bahwa sebagian besar belanja telah sesuai bukti administrasi, tetapi target keluaran tidak tercapai karena perencanaan kebutuhan awal tidak akurat. Pimpinan meminta laporan kinerja tetap menyatakan program berhasil dengan alasan anggaran telah dipertanggungjawabkan. Tindakan evaluatif paling tepat adalah …",
             "options": [
-                "Mencatat bahwa keluaran belum tercapai sebagai kendala pelaksanaan, tetapi tetap menilai serapan dan pertanggungjawaban anggaran secara terpisah.",
-                "Menilai program telah memenuhi salah satu aspek kinerja apabila seluruh penggunaan dana dapat dipertanggungjawabkan secara administratif.",
-                "Menempatkan tingkat serapan sebagai indikator utama, disertai pemeriksaan apakah penggunaan anggaran sesuai dengan rencana kegiatan.",
-                "Mendorong peningkatan serapan pada periode berikutnya sambil mempertahankan indikator keluaran yang telah digunakan.",
-                "Kinerja harus dinilai dari kepatuhan, keluaran, hasil, manfaat, dan efisiensi, bukan serapan semata."
+              "Menyatakan program berhasil secara administratif, tetapi memberi catatan bahwa target keluaran belum terpenuhi.",
+              "Memisahkan penilaian kepatuhan belanja dari penilaian kinerja, mengungkap kegagalan keluaran, dan menelusuri kelemahan perencanaan sebagai dasar perbaikan.",
+              "Menilai program gagal seluruhnya karena target keluaran tidak tercapai, tanpa mempertimbangkan kepatuhan penggunaan anggaran.",
+              "Menggunakan tingkat serapan sebagai indikator utama dan menambahkan penjelasan mengenai kendala pelaksanaan.",
+              "Menunda publikasi laporan sampai pimpinan menentukan apakah kegagalan keluaran perlu dimasukkan dalam evaluasi."
             ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Serapan anggaran hanya menunjukkan seberapa banyak anggaran telah digunakan, bukan apakah tujuan program tercapai. Evaluasi kinerja harus menilai kepatuhan, keluaran layanan, hasil, manfaat bagi masyarakat, serta efisiensi penggunaan sumber daya. Jika keluaran layanan tidak tercapai, serapan 99 persen tidak cukup untuk menyimpulkan bahwa kinerja program sangat baik."
-        },
-        {
-            "uid": "TWK-HC3-001",
-            "subtest": "TWK",
-            "category": "Konstitusi dan Tata Negara",
-            "question": "Dalam penyusunan standar layanan lintas daerah, sebuah kementerian diminta memilih antara standar nasional yang menjamin kesetaraan hak dan usulan daerah yang memberi keistimewaan layanan hanya kepada penduduk asli. Sikap paling sesuai dengan nasionalisme konstitusional adalah …",
-            "options": [
-                "Mempertahankan standar kesetaraan nasional sambil mengakomodasi kekhasan daerah sepanjang tidak diskriminatif.",
-                "Mengutamakan usulan daerah berdasarkan kewenangan otonomi, dengan penyesuaian jika kemudian terbukti menimbulkan ketimpangan.",
-                "Menerapkan standar khusus bagi penduduk asli apabila pemerintah daerah menilai kebijakan itu mendukung pelestarian identitas lokal.",
-                "Menunda penerapan standar nasional sambil mengupayakan kesepakatan bersama seluruh daerah terkait.",
-                "Memberi daerah ruang menetapkan standar layanan sendiri dengan mempertimbangkan aspirasi mayoritas setempat."
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Mempertahankan standar kesetaraan nasional sambil mengakomodasi kekhasan daerah sepanjang tidak diskriminatif.\nDasar materi: Pasal 1 ayat (3) UUD 1945 tentang negara hukum, ketentuan hak konstitusional yang relevan dalam Bab XA, serta peraturan sektoral sesuai pokok masalah. Uji kewenangan, dasar hukum, prosedur, perlindungan hak, dan proporsionalitas; rujukan sektoral harus dibaca sesuai ruang lingkup norma."
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Kepatuhan administrasi dan keberhasilan program merupakan dua dimensi penilaian yang berbeda. Belanja yang dapat dipertanggungjawabkan tidak otomatis membuktikan bahwa layanan atau keluaran telah tercapai. Laporan harus mengungkap hasil secara jujur, memisahkan temuan kepatuhan dari capaian kinerja, serta menelusuri kelemahan perencanaan untuk perbaikan. Serapan anggaran tidak boleh digunakan untuk menutupi kegagalan pencapaian tujuan program."
+          },
+          {
+        "uid": "TWK-HC3-001",
+        "subtest": "TWK",
+        "category": "Konstitusi dan Tata Negara",
+        "question": "Pemerintah pusat menerbitkan keputusan berdasarkan undang-undang yang telah berlaku. Kepala daerah menolak melaksanakannya dengan alasan kebijakan tersebut tidak sesuai dengan aspirasi mayoritas warga dan daerah memiliki otonomi. Penilaian konstitusional paling tepat adalah …",
+        "options": [
+          "Kepala daerah dapat menolak keputusan pusat selama memperoleh dukungan mayoritas masyarakat daerah.",
+          "Otonomi daerah memberikan kewenangan untuk mengabaikan kebijakan pusat apabila kebijakan tersebut menimbulkan penolakan politik.",
+          "Kepala daerah wajib melaksanakan seluruh instruksi pusat tanpa menilai apakah instruksi tersebut sesuai dengan pembagian kewenangan.",
+          "Otonomi daerah dijalankan dalam kerangka NKRI dan hukum yang berlaku; keberatan harus ditempuh melalui mekanisme hukum atau pemerintahan yang tersedia, bukan penolakan sepihak.",
+          "Keputusan pusat baru mengikat daerah setelah memperoleh persetujuan kepala daerah yang terdampak."
+        ],
+        "correctIndex": 3,
+        "optionScores": [0, 0, 0, 0, 0],
+        "explanation": "Otonomi daerah bukan kedaulatan terpisah yang memberi kewenangan untuk mengabaikan hukum nasional. Namun, hubungan pusat dan daerah juga bukan hubungan yang membenarkan setiap instruksi tanpa pengujian kewenangan. Keputusan harus dinilai berdasarkan dasar hukum dan pembagian urusan pemerintahan. Jika terdapat keberatan, penyelesaiannya ditempuh melalui mekanisme yang sah. Prinsip yang diuji adalah negara hukum, NKRI, dan otonomi daerah dalam kerangka konstitusi. Dasar materi: Pasal 1 ayat (3), Pasal 18, dan Pasal 18A UUD 1945."
         },
         {
             "uid": "TWK-HC3-002",
@@ -1368,177 +1090,129 @@ const QUESTION_BANK = {
             "uid": "TWK-HC3-003",
             "subtest": "TWK",
             "category": "Bela Negara",
-            "question": "Sebuah akun anonim menyebarkan dokumen yang diklaim sebagai bukti bahwa lembaga negara menjual data penduduk. Dokumen itu belum terverifikasi dan unggahannya mengajak warga menyerang kantor layanan. Respons warga yang paling mencerminkan bela negara adalah …",
+            "question": "Seorang warga menemukan indikasi kegiatan penangkapan ikan yang melanggar ketentuan di wilayah perairan Indonesia. Ia memiliki catatan waktu, lokasi umum, dan dokumentasi yang diperoleh tanpa memasuki area terlarang. Beberapa orang mengusulkan agar warga mendatangi dan menghentikan sendiri kapal yang dicurigai. Sikap paling tepat adalah …",
             "options": [
-                "Meneruskan unggahan disertai imbauan agar warga menunggu penjelasan resmi sebelum bertindak.",
-                "Membantah unggahan dengan membagikan informasi negatif tentang akun yang menyebarkannya.",
-                "Memverifikasi informasi melalui kanal resmi, melaporkan indikasi pelanggaran, dan menolak ajakan kekerasan.",
-                "Mengidentifikasi dan menyebarkan nama pegawai yang disebut dalam dokumen agar publik dapat menilai keterangannya.",
-                "Tidak menyebarkan unggahan tersebut dan menunggu klarifikasi lembaga sebelum menyampaikan pandangan apa pun."
+              "Mengumpulkan warga untuk menghentikan kegiatan tersebut agar sumber daya nasional tidak terus dirugikan.",
+              "Menyebarkan dokumentasi beserta dugaan identitas pelaku agar masyarakat dapat memberikan tekanan.",
+              "Menyimpan dokumentasi dan menunggu sampai terdapat kerugian yang lebih besar sebelum melapor.",
+              "Menyampaikan informasi dan bukti yang diperoleh secara sah kepada instansi berwenang, tanpa melakukan penindakan sendiri atau menyimpulkan pelanggaran sebelum pemeriksaan.",
+              "Meminta tokoh masyarakat melakukan mediasi dengan pihak yang dicurigai sebelum melibatkan instansi pemerintah."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Memverifikasi informasi melalui kanal resmi, melaporkan indikasi pelanggaran, dan menolak ajakan kekerasan.\nDasar materi: Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945. Keikutsertaan dalam upaya pembelaan negara merupakan hak dan kewajiban warga; dalam konteks sipil, kontribusi harus dilakukan secara bertanggung jawab, taat hukum, menjaga persatuan, dan tidak menyebarkan disinformasi."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Bela negara dapat diwujudkan melalui kepedulian terhadap kedaulatan dan sumber daya nasional, tetapi tidak memberikan kewenangan penegakan hukum kepada warga. Informasi yang diperoleh secara sah dapat disampaikan kepada instansi berwenang untuk diperiksa. Warga tidak boleh mengambil alih fungsi penindakan atau menyebarkan tuduhan sebagai fakta sebelum ada pemeriksaan. Prinsip yang diuji adalah partisipasi warga, kepatuhan hukum, tanggung jawab, dan batas kewenangan. Dasar materi: Pasal 27 ayat (3) dan Pasal 30 ayat (1) UUD 1945."
+          },
+          {
             "uid": "TWK-HC3-004",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Dalam aksi damai, peserta mengkritik kebijakan pemerintah dan menutup satu jalur selama beberapa menit. Tidak ada kekerasan, tetapi muncul laporan bahwa sebagian peserta menghalangi ambulans yang hendak melintas. Pemerintah ingin menjaga ketertiban tanpa membungkam kritik. Respons yang paling sesuai dengan demokrasi konstitusional adalah …",
+            "question": "Sebuah sekolah menjatuhkan sanksi kepada seluruh anggota organisasi siswa setelah beberapa anggotanya terbukti melakukan pelanggaran. Sebagian anggota lain tidak terlibat dan bahkan telah melaporkan kejadian tersebut kepada pembina. Sekolah beralasan bahwa sanksi kolektif diperlukan untuk menjaga disiplin. Penilaian paling tepat adalah …",
             "options": [
-                "Membiarkan seluruh tindakan selama aksi dinyatakan damai oleh penyelenggara, termasuk apabila akses layanan darurat terhambat.",
-                "Menindak seluruh peserta berdasarkan tanggung jawab kolektif karena mereka berada dalam satu aksi yang sama.",
-                "Meminta peserta mengalihkan sebagian penyampaian kritik ke kanal resmi agar akses jalan dan layanan darurat tetap terjaga.",
-                "Melindungi hak menyampaikan pendapat, mengatur pengamanan dan akses darurat secara proporsional, serta menindak tindakan konkret yang melanggar hukum tanpa menggeneralisasi seluruh peserta.",
-                "Melarang seluruh aksi berikutnya karena gangguan lalu lintas menunjukkan bahwa kritik terbuka berpotensi mengancam ketertiban."
+              "Sanksi kolektif dapat dibenarkan karena seluruh anggota organisasi memiliki tanggung jawab atas perilaku kelompok.",
+              "Sekolah perlu membedakan tanggung jawab berdasarkan keterlibatan dan bukti, serta tetap menerapkan pembinaan dan sanksi sesuai aturan.",
+              "Sanksi sebaiknya dihapus seluruhnya karena tindakan beberapa anggota tidak dapat menjadi dasar penegakan disiplin.",
+              "Anggota yang tidak terlibat cukup diberi peringatan agar tidak mengulangi kesalahan kelompoknya.",
+              "Sanksi dapat dipertahankan selama organisasi diberi kesempatan mengajukan keberatan secara kolektif."
             ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Melindungi hak menyampaikan pendapat, mengatur pengamanan dan akses darurat secara proporsional, serta menindak tindakan konkret yang melanggar hukum tanpa menggeneralisasi seluruh peserta.\nDasar materi: Pasal 28E ayat (3) dan Pasal 28J UUD 1945 serta UU 9/1998 tentang Kemerdekaan Menyampaikan Pendapat di Muka Umum. Kritik dan penyampaian pendapat dilindungi; pembatasan/penanganan harus berdasar hukum, diperlukan untuk tujuan yang sah, proporsional, dan tetap melindungi keselamatan serta hak pengguna jalan darurat.\n• Membiarkan seluruh tindakan selama aksi dinyatakan damai oleh penyelenggara, termasuk apabila akses layanan darurat terhambat. — Opsi ini menunda intervensi. Dalam situasi tersebut, penundaan tidak menjamin legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas; risiko atau pelanggaran yang sedang berlangsung tetap dibiarkan.\n• Menindak seluruh peserta berdasarkan tanggung jawab kolektif karena mereka berada dalam satu aksi yang sama. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci.\n• Meminta peserta mengalihkan sebagian penyampaian kritik ke kanal resmi agar akses jalan dan layanan darurat tetap terjaga. — Opsi ini mengambil tindakan menyeluruh tanpa memilah batas yang diperlukan. Pendekatan tersebut berisiko tidak proporsional dan belum memenuhi legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas.\n• Melindungi hak menyampaikan pendapat, mengatur pengamanan dan akses darurat secara proporsional, serta menindak tindakan konkret yang melanggar hukum tanpa menggeneralisasi seluruh peserta. — Paling tepat karena secara langsung memenuhi legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas dan menjawab persoalan inti dalam stimulus.\n• Melarang seluruh aksi berikutnya karena gangguan lalu lintas menunjukkan bahwa kritik terbuka berpotensi mengancam ketertiban. — Opsi ini mengambil tindakan menyeluruh tanpa memilah batas yang diperlukan. Pendekatan tersebut berisiko tidak proporsional dan belum memenuhi legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Penegakan disiplin harus mempertimbangkan perbuatan, bukti, dan tanggung jawab masing-masing pihak. Keanggotaan dalam kelompok tidak otomatis membuktikan keterlibatan dalam pelanggaran. Sanksi kolektif tanpa pemeriksaan individual berisiko mengabaikan keadilan dan kepastian prosedur. Namun, sekolah tetap dapat melakukan pembinaan terhadap organisasi sepanjang sesuai aturan dan tidak menggantikan pemeriksaan tanggung jawab individu. Prinsip yang diuji adalah kemanusiaan yang adil dan beradab, keadilan, serta perlakuan yang tidak sewenang-wenang."
+          },
+          {
             "uid": "TWK-HC3-005",
             "subtest": "TWK",
             "category": "Bahasa Indonesia",
-            "question": "Tim penyusun laporan harus menggabungkan tiga informasi: hasil evaluasi telah selesai, rekomendasi perlu ditindaklanjuti, dan unit pelaksana bertanggung jawab menyusun jadwal. Kalimat yang paling efektif, baku, dan tidak menimbulkan tafsir bahwa evaluasi dilakukan kembali adalah …",
+            "question": "Perhatikan kalimat berikut: \"Setelah tim menyelesaikan evaluasi terhadap pelaksanaan program, rekomendasi yang telah disusun perlu ditindaklanjuti oleh unit terkait dengan menyusun jadwal pelaksanaan.\" Editor menilai kalimat tersebut kurang efektif karena hubungan antara pelaksana tindak lanjut dan tindakan yang harus dilakukan belum dinyatakan secara langsung. Perbaikan paling efektif tanpa mengubah makna adalah …",
             "options": [
-                "Rekomendasi hasil evaluasi ditindaklanjuti oleh unit pelaksana, yang mana jadwalnya akan dibuat kemudian.",
-                "Berdasarkan daripada hasil evaluasi, maka rekomendasi tersebut akan ditindaklanjuti kembali oleh unit pelaksana.",
-                "Evaluasi yang telah diselesaikan oleh tim kemudian ditindaklanjuti kembali dengan jadwal yang akan disusun oleh unit.",
-                "Setelah hasil evaluasi diselesaikan, tindak lanjut akan dilakukan kembali dengan penyusunan jadwal oleh pelaksana.",
-                "Setelah evaluasi selesai, unit pelaksana akan menindaklanjuti rekomendasi dengan menyusun jadwal pelaksanaan."
+              "Setelah evaluasi program diselesaikan, rekomendasi perlu ditindaklanjuti oleh unit terkait melalui penyusunan jadwal pelaksanaan.",
+              "Setelah tim menyelesaikan evaluasi program, unit terkait perlu menindaklanjuti rekomendasi dengan menyusun jadwal pelaksanaan.",
+              "Evaluasi program yang telah diselesaikan oleh tim perlu ditindaklanjuti unit terkait dengan jadwal pelaksanaan yang disusun.",
+              "Tim menyelesaikan evaluasi program dan rekomendasi, sedangkan jadwal pelaksanaan ditindaklanjuti oleh unit terkait.",
+              "Rekomendasi yang telah disusun setelah evaluasi program perlu dilaksanakan dengan jadwal yang ditindaklanjuti unit terkait."
             ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Setelah evaluasi selesai, unit pelaksana akan menindaklanjuti rekomendasi dengan menyusun jadwal pelaksanaan.\nDasar materi: Pasal 36 UUD 1945 menetapkan Bahasa Indonesia sebagai bahasa negara. Untuk komunikasi resmi, gunakan kaidah bahasa baku dan ejaan yang berlaku, susunan kalimat efektif, rujukan pronomina yang jelas, serta pilihan bahasa yang tidak menguji kompetensi di luar tujuan seleksi."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Kalimat B menyatakan pelaku, tindakan, objek, dan cara pelaksanaan secara langsung: tim menyelesaikan evaluasi, sedangkan unit terkait menindaklanjuti rekomendasi dengan menyusun jadwal. Opsi lain masih menggunakan konstruksi pasif yang mengaburkan pelaku, mengubah hubungan tindakan, atau menghasilkan susunan yang kurang logis. Soal menguji keefektifan kalimat, ketepatan hubungan antargagasan, dan kejelasan pelaku tindakan. Dasar materi: Pasal 36 UUD 1945 dan kaidah bahasa Indonesia baku."
+          },
+          {
             "uid": "TWK-HC3-006",
             "subtest": "TWK",
             "category": "Pancasila",
-            "question": "Pemerintah kota membangun ruang publik dengan desain seragam. Komunitas difabel meminta aksesibilitas, komunitas budaya meminta ruang ekspresi, dan warga sekitar meminta keamanan. Kebijakan yang paling mencerminkan Pancasila adalah …",
+            "question": "Pemerintah daerah harus mengurangi anggaran tiga program: layanan kesehatan dasar, pelestarian kesenian tradisional, dan pembangunan fasilitas olahraga. Data menunjukkan bahwa layanan kesehatan dasar di wilayah terpencil masih jauh dari standar minimum, sedangkan dua program lainnya telah mencapai target tahunan. Pendekatan pengambilan keputusan yang paling sesuai dengan keadilan sosial adalah …",
             "options": [
-                "Menyusun desain partisipatif yang menjamin akses setara, menghormati keberagaman, dan mempertimbangkan keselamatan.",
-                "Membagi ruang publik menjadi area khusus bagi tiap kelompok agar kebutuhan dan keselamatan masing-masing dapat dikelola secara terpisah.",
-                "Mempertahankan desain awal demi kelancaran pelaksanaan, dengan menambahkan penyesuaian apabila evaluasi menunjukkan adanya hambatan akses atau keselamatan.",
-                "Menyediakan fasilitas khusus bagi warga difabel serta menetapkan ruang ekspresi budaya dengan pengaturan keamanan yang terpisah dari area umum.",
-                "Memprioritaskan kebutuhan pengguna terbanyak dalam desain, lalu mengakomodasi kebutuhan kelompok lain sesuai ketersediaan anggaran."
+              "Mengurangi anggaran setiap program dengan persentase yang sama agar seluruh sektor menanggung beban secara seimbang.",
+              "Mempertahankan alokasi berdasarkan besaran anggaran tahun sebelumnya agar tidak terjadi perubahan prioritas secara mendadak.",
+              "Mengutamakan program yang memiliki jumlah penerima manfaat terbanyak tanpa mempertimbangkan tingkat kekurangan layanan.",
+              "Menilai urgensi, standar pelayanan minimum, kesenjangan akses, dan dampak pengurangan anggaran sebelum menetapkan prioritas secara transparan.",
+              "Mempertahankan seluruh program yang telah mencapai target dan mengurangi anggaran layanan kesehatan sesuai kemampuan fiskal daerah."
             ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Ruang publik harus dapat digunakan secara nyata oleh seluruh warga, termasuk penyandang disabilitas, bukan sekadar tersedia secara formal. Perencanaan partisipatif memungkinkan kebutuhan aksesibilitas, ruang ekspresi budaya, dan keselamatan dibahas bersama. Pendekatan ini mencerminkan kemanusiaan, persatuan dalam keberagaman, dan keadilan sosial karena tidak mengorbankan hak satu kelompok demi kenyamanan kelompok lain."
-        },
-        {
+            "correctIndex": 3,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Keadilan sosial tidak selalu berarti pengurangan anggaran yang sama besar untuk setiap sektor. Pemerintah harus menilai kewajiban pelayanan minimum, tingkat kesenjangan, urgensi, serta dampak keputusan terhadap kelompok yang paling membutuhkan. Capaian program sebelumnya juga relevan, tetapi tidak dapat menggantikan penilaian terhadap kebutuhan dasar yang belum terpenuhi. Keputusan harus transparan dan dapat dipertanggungjawabkan. Prinsip yang diuji adalah keadilan distributif dan prioritas kepentingan publik berdasarkan sila kelima Pancasila."
+          },
+          {
             "uid": "TWK-HC3-007",
             "subtest": "TWK",
             "category": "Konstitusi dan Tata Negara",
-            "question": "Sebuah peraturan daerah membatasi hak warga untuk memperoleh informasi publik tanpa menyediakan alasan pengecualian yang sah. Prinsip konstitusional yang paling relevan untuk menguji aturan tersebut adalah …",
+            "question": "Dalam pembahasan rancangan undang-undang, masyarakat terdampak baru diberi kesempatan menyampaikan pendapat setelah seluruh substansi disepakati oleh pembentuk undang-undang. Masukan mereka kemudian hanya dicatat tanpa penjelasan apakah dipertimbangkan. Penilaian paling tepat terhadap proses tersebut adalah …",
             "options": [
-                "Peraturan daerah dapat mengesampingkan aturan nasional karena disusun sesuai kondisi setempat.",
-                "Hak memperoleh informasi merupakan hak yang dijamin, dengan pembatasan hanya berdasarkan ketentuan hukum yang sah.",
-                "Seluruh informasi yang dikuasai pemerintah wajib diumumkan tanpa mempertimbangkan pengecualian yang ditetapkan undang-undang.",
-                "Hak memperoleh informasi hanya berlaku bagi warga yang memiliki kewajiban pajak daerah.",
-                "Pemerintah daerah dapat menentukan akses informasi sepenuhnya berdasarkan ketersediaan anggaran."
+              "Proses telah memadai karena masyarakat sudah diberi kesempatan menyampaikan pendapat sebelum rancangan ditetapkan.",
+              "Partisipasi publik hanya wajib dilakukan apabila rancangan undang-undang mengatur hak kelompok minoritas.",
+              "Partisipasi bermakna memerlukan kesempatan yang cukup untuk memberi masukan pada tahap relevan, masukan yang dapat dipertimbangkan, dan penjelasan atas tindak lanjutnya.",
+              "Pembentuk undang-undang wajib menerima seluruh masukan masyarakat agar proses legislasi memenuhi prinsip demokrasi.",
+              "Partisipasi publik dapat digantikan dengan publikasi naskah rancangan undang-undang apabila dokumen tersebut dapat diakses secara daring."
             ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Hak memperoleh informasi merupakan hak yang dijamin, dengan pembatasan hanya berdasarkan ketentuan hukum yang sah.\nDasar materi: Pasal 28F UUD 1945 dan UU 14/2008 tentang Keterbukaan Informasi Publik, terutama prinsip informasi terbuka serta pengecualian yang bersifat ketat dan terbatas. Badan publik perlu melakukan uji konsekuensi untuk informasi yang dikecualikan dan membuka bagian dokumen yang dapat dipisahkan."
-        },
-        {
+            "correctIndex": 2,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Partisipasi publik tidak cukup dipenuhi dengan membuka kesempatan bicara secara formal setelah keputusan substantif praktis selesai. Masyarakat perlu memiliki kesempatan yang bermakna untuk memberikan masukan pada proses yang relevan, dan masukan tersebut harus dipertimbangkan secara sungguh-sungguh. Hal itu tidak berarti pembentuk undang-undang wajib menerima semua usulan, tetapi proses dan tindak lanjutnya harus dapat dipertanggungjawabkan. Prinsip yang diuji adalah demokrasi konstitusional dan partisipasi bermakna dalam pembentukan peraturan perundang-undangan."
+          },
+          {
             "uid": "TWK-HC3-008",
             "subtest": "TWK",
             "category": "Konstitusi dan Tata Negara",
-            "question": "Dua kabupaten bertetangga berselisih mengenai pengelolaan sumber air lintas batas. Keduanya mengklaim kewenangan penuh. Penyelesaian paling sesuai dengan prinsip NKRI dan otonomi daerah adalah …",
+            "question": "Seorang gubernur menerima instruksi dari pemerintah pusat dalam kapasitasnya sebagai wakil pemerintah pusat. Pada saat yang sama, ia menghadapi kebijakan daerah yang berada dalam ruang kewenangan otonom provinsi. Stafnya menganggap seluruh tindakan gubernur harus selalu diperlakukan sebagai tindakan pemerintah pusat. Penjelasan paling tepat adalah …",
             "options": [
-                "Mengelola sumber air di wilayah masing-masing dan menyepakati penanganan dampak lintas batas setelah dilakukan pemetaan bersama.",
-                "Mengusulkan peran pemerintah pusat untuk mengoordinasikan pengelolaan, sementara pembagian kewenangan antardaerah ditelaah lebih lanjut.",
-                "Mendorong kerja sama antardaerah dalam kerangka pembagian urusan dan koordinasi pemerintahan yang berlaku.",
-                "Meminta masukan warga di kedua kabupaten sebelum menentukan pola pengelolaan sumber air lintas batas.",
-                "Menyusun kesepakatan pembagian manfaat berdasarkan kebutuhan masing-masing daerah, lalu menyampaikan hasilnya kepada pemerintah terkait."
+              "Gubernur hanya menjalankan kewenangan pemerintah pusat karena kepala daerah tidak memiliki kewenangan pemerintahan sendiri.",
+              "Gubernur memiliki dua kedudukan pemerintahan yang harus dibedakan berdasarkan dasar kewenangan dan urusan yang sedang dijalankan.",
+              "Seluruh kebijakan gubernur merupakan kebijakan otonom sehingga instruksi pemerintah pusat hanya bersifat konsultatif.",
+              "Kedudukan gubernur sebagai wakil pemerintah pusat menghapus kewenangan otonomi provinsi dalam urusan pemerintahan.",
+              "Gubernur dapat memilih kedudukan yang paling sesuai dengan kepentingan kebijakan tanpa perlu membedakan dasar kewenangannya."
             ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Mendorong kerja sama antardaerah dalam kerangka pembagian urusan dan koordinasi pemerintahan yang berlaku.\nDasar materi: Pasal 33 ayat (3) UUD 1945 dan UU 17/2019 tentang Sumber Daya Air, dibaca bersama UU 23/2014 tentang Pemerintahan Daerah beserta perubahannya. Pengelolaan sumber daya air harus terpadu, berkelanjutan, memperhatikan wilayah sungai lintas daerah, dan mengikuti pembagian kewenangan.\n• Mengelola sumber air di wilayah masing-masing dan menyepakati penanganan dampak lintas batas setelah dilakukan pemetaan bersama. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci.\n• Mengusulkan peran pemerintah pusat untuk mengoordinasikan pengelolaan, sementara pembagian kewenangan antardaerah ditelaah lebih lanjut. — Opsi ini menekankan formalitas atau kewenangan. Itu relevan, tetapi belum cukup tanpa pengujian terhadap legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas; tindakan yang berwenang pun dapat melampaui batas.\n• Mendorong kerja sama antardaerah dalam kerangka pembagian urusan dan koordinasi pemerintahan yang berlaku. — Paling tepat karena secara langsung memenuhi legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas dan menjawab persoalan inti dalam stimulus.\n• Meminta masukan warga di kedua kabupaten sebelum menentukan pola pengelolaan sumber air lintas batas. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci.\n• Menyusun kesepakatan pembagian manfaat berdasarkan kebutuhan masing-masing daerah, lalu menyampaikan hasilnya kepada pemerintah terkait. — Opsi ini memiliki unsur yang relevan, tetapi belum mengatasi titik penentu dalam kasus, yaitu legalitas tindakan, batas kewenangan, kebutuhan, dan proporsionalitas. Karena itu, ketepatannya masih di bawah pilihan yang menjadi kunci."
-        },
-        {
+            "correctIndex": 1,
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Gubernur memiliki kedudukan sebagai kepala daerah provinsi sekaligus wakil pemerintah pusat. Kewenangan yang digunakan harus diidentifikasi berdasarkan kapasitas dan urusan pemerintahan yang sedang dijalankan. Tidak tepat menganggap seluruh tindakan gubernur sebagai tindakan pusat atau sebaliknya. Pembedaan ini penting untuk menentukan dasar kewenangan, pertanggungjawaban, dan hubungan koordinasi. Dasar materi: Pasal 18 UUD 1945 dan UU 23/2014 tentang Pemerintahan Daerah beserta perubahannya."
+          },
+          {
             "uid": "TWK-HC3-009",
             "subtest": "TWK",
             "category": "Bhinneka Tunggal Ika",
-            "question": "Sekolah negeri menghadapi konflik antarkelompok siswa akibat penggunaan simbol budaya yang dianggap tidak pantas oleh kelompok lain. Langkah pendidik yang paling tepat adalah …",
+            "question": "Dalam sebuah proyek pembangunan, pemerintah menemukan bahwa lokasi yang dipilih memiliki nilai penting bagi komunitas setempat, tetapi juga menjadi bagian dari rencana fasilitas umum yang dibutuhkan masyarakat luas. Sebagian warga meminta proyek dihentikan sepenuhnya, sedangkan pihak lain meminta pembangunan dilanjutkan tanpa perubahan. Pendekatan paling tepat adalah …",
             "options": [
-                "Mengajak perwakilan siswa membicarakan konflik setelah situasi mereda, sambil meminta para pihak menahan diri.",
-                "Memberi perhatian khusus kepada kelompok yang merasa terganggu, lalu meminta kelompok lain menyesuaikan penggunaan simbolnya.",
-                "Mengatur penggunaan simbol secara bergiliran agar setiap kelompok mendapat kesempatan yang sama.",
-                "Memfasilitasi dialog, menjelaskan batas penghormatan bersama, dan memastikan tidak ada intimidasi.",
-                "Menyepakati pembatasan sementara atas simbol yang dipersoalkan sambil meminta sekolah menilai dampaknya bagi semua kelompok."
+              "Melanjutkan proyek sesuai rencana karena kebutuhan masyarakat luas harus didahulukan daripada kepentingan komunitas tertentu.",
+              "Menghentikan proyek secara permanen karena nilai penting bagi komunitas setempat harus selalu mengesampingkan kepentingan pembangunan.",
+              "Meminta komunitas setempat menentukan sendiri keputusan akhir karena merekalah pihak yang paling memahami nilai lokasi tersebut.",
+              "Menilai alternatif lokasi dan desain, mengidentifikasi nilai yang terdampak, serta melibatkan komunitas dan pengguna fasilitas dalam proses pengambilan keputusan.",
+              "Memberikan kompensasi kepada komunitas setempat agar proyek dapat dilanjutkan tanpa mengubah rancangan awal."
             ],
             "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Memfasilitasi dialog, menjelaskan batas penghormatan bersama, dan memastikan tidak ada intimidasi.\nDasar materi: Pasal 32 ayat (1) UUD 1945 tentang pemajuan kebudayaan nasional dengan menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budayanya; Pasal 28I ayat (3) melindungi identitas budaya dan hak masyarakat tradisional. Persatuan tidak berarti penyeragaman budaya."
-        },
-        {
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Keberagaman kepentingan masyarakat tidak dapat diselesaikan dengan menganggap salah satu pihak otomatis harus mengalah. Pemerintah perlu mengidentifikasi nilai yang terdampak, menilai alternatif yang tersedia, serta melibatkan pihak yang berkepentingan dalam proses yang dapat dipertanggungjawabkan. Kompensasi dapat menjadi bagian dari penyelesaian jika sesuai ketentuan, tetapi tidak otomatis menggantikan kewajiban menilai dampak dan alternatif. Prinsip yang diuji adalah penghormatan terhadap keberagaman, musyawarah, dan kepentingan bersama."
+          },
+          {
             "uid": "TWK-HC3-010",
             "subtest": "TWK",
             "category": "Integritas dan Etika Publik",
-            "question": "Dalam pengadaan barang, panitia mendapat tekanan untuk memilih produk dari daerah asal pejabat meskipun mutu dan biayanya tidak memenuhi spesifikasi. Keputusan yang paling mencerminkan nasionalisme adalah …",
+            "question": "Setelah kontrak pengadaan ditandatangani, penyedia mengajukan perubahan spesifikasi karena barang yang tersedia tidak sepenuhnya sesuai dengan spesifikasi awal. Perubahan tersebut diklaim dapat mempercepat pengiriman, tetapi belum ada analisis apakah mutu, fungsi, dan biaya tetap setara. Panitia diminta menyetujui perubahan agar proyek tidak terlambat. Sikap paling tepat adalah …",
             "options": [
-                "Memecah paket pengadaan setelah meninjau kebutuhan tiap paket, dengan mempertimbangkan partisipasi penyedia lokal yang memenuhi syarat.",
-                "Memberi bobot tambahan pada asal daerah produk untuk mendukung ekonomi setempat, meskipun kesesuaiannya dengan spesifikasi belum dipastikan.",
-                "Mempertimbangkan kemudahan koordinasi dengan penyedia yang dikenal, sambil tetap meminta mereka memenuhi dokumen pengadaan.",
-                "Membagi kesempatan di antara penyedia lokal yang memenuhi persyaratan administrasi, sebelum membandingkan kesesuaian teknis dan biayanya.",
-                "Memilih penyedia berdasarkan kriteria objektif, transparan, dan kepentingan publik."
+              "Menyetujui perubahan sepanjang penyedia menjamin barang tetap dapat digunakan sesuai kebutuhan unit.",
+              "Menolak seluruh perubahan karena spesifikasi kontrak tidak boleh disesuaikan setelah penandatanganan.",
+              "Meminta penyedia menanggung seluruh biaya tambahan agar perubahan tidak membebani anggaran pemerintah.",
+              "Menyetujui perubahan sementara dan melakukan evaluasi mutu setelah barang diterima.",
+              "Memeriksa dasar perubahan, kesesuaiannya dengan ketentuan kontrak dan pengadaan, serta dampaknya terhadap mutu, fungsi, biaya, dan persaingan sebelum mengambil keputusan."
             ],
             "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Inti jawaban: Memilih penyedia berdasarkan kriteria objektif, transparan, dan kepentingan publik.\nDasar materi: Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana diubah, terakhir dengan Perpres 46/2025, beserta prinsip pengadaan yang efisien, efektif, transparan, terbuka, bersaing, adil, dan akuntabel. Penilaian harus mengikuti spesifikasi serta kriteria objektif dan menghindari konflik kepentingan."
+            "optionScores": [0, 0, 0, 0, 0],
+            "explanation": "Perubahan setelah kontrak tidak dapat disetujui hanya karena alasan percepatan. Panitia harus memeriksa apakah perubahan diperbolehkan oleh ketentuan kontrak dan aturan pengadaan, serta menilai dampaknya terhadap fungsi, mutu, biaya, dan prinsip persaingan yang telah diterapkan. Penolakan otomatis juga tidak selalu tepat apabila perubahan memang dimungkinkan oleh ketentuan yang berlaku. Keputusan harus didasarkan pada analisis dan dokumentasi yang dapat diaudit. Prinsip yang diuji adalah integritas, akuntabilitas, dan perlindungan kepentingan publik."
         },
         {
             "uid": "TWK-HC3-011",
