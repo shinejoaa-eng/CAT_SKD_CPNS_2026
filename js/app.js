@@ -335,8 +335,6 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       }
     }
 
-    // Semua sesi mengambil soal dari bank bersama. Soal yang belum pernah tampil
-    // diprioritaskan; jika tidak cukup, sistem melengkapi secara acak dari seluruh bank.
     function pickUniqueBatch(pool, usedSet, targetCount) {
       const uniquePool = [];
       const poolIds = new Set();
@@ -1174,10 +1172,8 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
     updateHomeModeCards();
     updatePoolStatusUI();
 
-    // Simpan snapshot terakhir saat halaman ditutup atau dipindahkan ke background.
     window.addEventListener("pagehide", saveActiveSession);
 
-    // Restore an unfinished CAT session after refresh or accidental tab closure.
     if (restoreActiveSession()) {
       const resume = window.confirm("Ditemukan sesi CAT yang belum selesai. Lanjutkan dari jawaban dan nomor terakhir yang tersimpan? Waktu simulasi tetap dihitung selama halaman tertutup.");
       if (resume) {
