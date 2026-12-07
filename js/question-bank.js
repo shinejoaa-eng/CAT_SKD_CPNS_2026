@@ -1,5 +1,7 @@
 const QUESTION_BANK = {
-    "uid": "TWK-HC-001",
+    "TWK": [
+        {
+            "uid": "TWK-HC-001",
     "subtest": "TWK",
     "category": "Konstitusi dan Tata Negara",
     "question": "Pemerintah kabupaten menetapkan dua pola pelayanan administrasi. Pada hari kerja reguler, seluruh petugas tersedia, tetapi sebagian warga dari kelompok agama minoritas menghadapi hambatan untuk hadir karena jadwal pelayanan bertepatan dengan kewajiban keagamaan mereka. Pemerintah kemudian menyediakan satu hari pelayanan khusus setiap bulan dengan kapasitas terbatas. Evaluasi menunjukkan antrean kelompok tersebut meningkat dan beberapa permohonan melewati tenggat administrasi. Pemerintah berpendapat bahwa tidak terjadi diskriminasi karena semua warga secara formal tetap memiliki hak yang sama. Penilaian yang paling tepat adalah ...",
@@ -77,7 +79,7 @@ const QUESTION_BANK = {
     "correctIndex": 0,
     "optionScores": [0, 0, 0, 0, 0],
     "explanation": "Integritas aparatur mengharuskan penolakan terhadap manipulasi kriteria dan data. Instruksi tertulis tidak otomatis melegalkan tindakan yang bertentangan dengan ketentuan. Dokumentasi yang sah, perlindungan jejak administrasi, serta pemilihan kanal pengawasan yang memiliki independensi relevan diperlukan agar pelaporan tidak berhenti pada unit yang berpotensi memiliki konflik kepentingan."
-  }
+  },
   {
     "uid": "TWK-HC-006",
     "subtest": "TWK",
@@ -157,7 +159,7 @@ const QUESTION_BANK = {
     "correctIndex": 0,
     "optionScores": [0, 0, 0, 0, 0],
     "explanation": "Hak mengawasi keuangan negara dan hak menggugat ketetapan pajak merupakan dua mekanisme yang berbeda. Wajib pajak dapat mengajukan keberatan atau pembetulan sesuai prosedur yang berlaku, tetapi ketidakpuasan terhadap transparansi pengeluaran tidak otomatis menghapus kewajiban perpajakan. Ketentuan pembayaran selama sengketa harus mengikuti aturan perpajakan yang relevan."
-    }
+    },
     {
     "uid": "TWK-HC-011",
     "subtest": "TWK",
@@ -527,7 +529,7 @@ const QUESTION_BANK = {
           "correctIndex": 3,
           "optionScores": [0, 0, 0, 0, 0],
           "explanation": "Inti jawaban: Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi setelah undang-undang terbentuk, bukan pengujian rancangan undang-undang sebelum berlaku sebagai undang-undang. Dasar materi: Pasal 24C ayat (1) UUD 1945 memberikan kewenangan kepada Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD. Pengujian konstitusional tersebut merupakan pengujian norma undang-undang yang telah menjadi hukum positif, bukan mekanisme pemeriksaan pendahuluan terhadap rancangan undang-undang."
-        }
+        },
         {
             "uid": "TWK-HC-030",
             "subtest": "TWK",
