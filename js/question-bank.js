@@ -1623,26 +1623,20 @@ const QUESTION_BANK = {
             "explanation": "Sebagian pegawai unit X termasuk analis tersertifikasi. Karena seluruh analis tersertifikasi memahami audit risiko, sebagian pegawai unit X tersebut juga memahami audit risiko. Premis kedua melarang setiap orang yang memahami audit risiko mengesahkan temuannya sendiri. Syarat kewenangan khusus tidak membatalkan larangan yang dinyatakan secara universal."
         },
         {
-            "uid": "TIU-REBUILD-004",
-            "subtest": "TIU",
-            "category": "Verbal — Analitis",
-            "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pemeriksaan. P berada tepat di bilangan bulat ketiga, Q berada di faktor kedua dari 52, T berada di akar dari 16, dan R menempati salah satu posisi ganjil dengan S yang tidak didahului berkas manapun. Urutan yang memenuhi seluruh ketentuan adalah …",
-            "options": [
-                "P–S–Q–R–T",
-                "T–P–S–Q–R",
-                "P–T–S–Q–R",
-                "S–Q–P–T–R",
-                "S–Q–T–P–R"
-            ],
-            "correctIndex": 3,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "S berada di posisi pertama, Q di posisi kedua karena faktor kedua dari 52 adalah 2, P di posisi ketiga, T di posisi keempat karena √16 = 4, dan R di posisi kelima sebagai posisi ganjil yang tersisa. Jadi, urutan yang benar adalah S – Q – P – T – R."
+          "uid": "TIU-REBUILD-004",
+          "subtest": "TIU",
+          "category": "Verbal — Penalaran Analitis",
+          "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pada posisi 1 sampai 5. Diketahui bahwa P berada pada posisi ketiga, R menempati posisi bernomor ganjil, Q tepat berada sebelum T, dan S berada sebelum Q. Urutan yang memenuhi seluruh ketentuan tersebut adalah …",
+          "options": [
+            "S–R–P–Q–T",
+            "R–S–Q–P–T",
+            "R–S–P–Q–T",
+            "R–P–S–Q–T",
+            "R–S–P–T–Q"
+          ],
+          "correctIndex": 2,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "P harus menempati posisi ketiga. Karena R harus berada pada posisi ganjil, R hanya mungkin menempati posisi pertama atau kelima. Q harus tepat sebelum T, sementara S harus berada sebelum Q. Jika R ditempatkan pada posisi kelima, tidak tersedia pasangan posisi berurutan yang memenuhi ketentuan Q dan T sekaligus dengan S berada sebelum Q. Karena itu, R harus berada pada posisi pertama. S kemudian menempati posisi kedua, sedangkan Q dan T menempati posisi keempat dan kelima. Urutan yang memenuhi seluruh batasan adalah R–S–P–Q–T."
         },
         {
             "uid": "TIU-REBUILD-005",
@@ -1667,26 +1661,20 @@ const QUESTION_BANK = {
             "explanation": "Kunci: Kenaikan skor belum dapat dipisahkan dari perubahan tingkat kesulitan tes yang digunakan.\n\nPenalaran: Nilai awal dan akhir tidak dibandingkan dengan alat ukur setara. Karena tes akhir lebih mudah, kenaikan skor dapat muncul akibat perbedaan kesulitan, bukan peningkatan kompetensi. Ketiadaan kelompok pembanding juga membatasi klaim sebab-akibat, tetapi perubahan kesulitan tes adalah ancaman paling langsung yang dinyatakan dalam stimulus."
         },
         {
-            "uid": "TIU-REBUILD-006",
-            "subtest": "TIU",
-            "category": "Verbal — Analitis",
-            "question": "Sebuah instansi mengklaim digitalisasi meningkatkan mutu layanan karena waktu pemrosesan turun 35%. Namun, audit menemukan tingkat kesalahan verifikasi tetap tinggi pada berkas kompleks, sementara pengguna yang gagal mengakses sistem tidak tercatat dalam indikator kepuasan. Simpulan paling kuat adalah …",
-            "options": [
-                "Penurunan waktu pemrosesan merupakan bukti peningkatan mutu, sedangkan kesalahan verifikasi perlu dinilai sebagai indikator terpisah.",
-                "Digitalisasi belum dapat dinilai meningkatkan mutu secara menyeluruh sebelum ketepatan hasil dan pengalaman pengguna yang gagal mengakses sistem ikut diukur.",
-                "Tingginya kesalahan verifikasi menunjukkan bahwa digitalisasi tidak memberi manfaat bagi seluruh jenis layanan.",
-                "Kepuasan pengguna yang tercatat tetap dapat mewakili mutu layanan karena pengguna yang gagal mengakses sistem bukan bagian dari proses layanan.",
-                "Perbaikan verifikasi sebaiknya dilakukan setelah seluruh pengguna beralih ke sistem digital agar hasil evaluasi tidak dipengaruhi proses manual."
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Waktu pemrosesan hanya satu dimensi kinerja. Mutu layanan juga bergantung pada ketepatan hasil dan akses seluruh kelompok pengguna. Karena pengguna yang gagal masuk sistem tidak tercakup dalam indikator kepuasan, data yang tersedia belum cukup untuk menyimpulkan peningkatan mutu secara menyeluruh."
+          "uid": "TIU-REBUILD-006",
+          "subtest": "TIU",
+          "category": "Verbal — Penalaran Induktif",
+          "question": "Sebuah instansi mengklaim digitalisasi meningkatkan mutu layanan karena waktu pemrosesan turun 35%. Namun, audit menemukan tingkat kesalahan verifikasi tetap tinggi pada berkas kompleks, sementara pengguna yang gagal mengakses sistem tidak tercatat dalam indikator kepuasan. Simpulan paling kuat adalah …",
+          "options": [
+            "Penurunan waktu pemrosesan merupakan bukti peningkatan mutu, sedangkan kesalahan verifikasi perlu dinilai sebagai indikator terpisah.",
+            "Digitalisasi belum dapat dinilai meningkatkan mutu secara menyeluruh sebelum ketepatan hasil dan pengalaman pengguna yang gagal mengakses sistem ikut diukur.",
+            "Tingginya kesalahan verifikasi menunjukkan bahwa digitalisasi tidak memberi manfaat bagi seluruh jenis layanan.",
+            "Kepuasan pengguna yang tercatat tetap dapat mewakili mutu layanan karena pengguna yang gagal mengakses sistem bukan bagian dari proses layanan.",
+            "Perbaikan verifikasi sebaiknya dilakukan setelah seluruh pengguna beralih ke sistem digital agar hasil evaluasi tidak dipengaruhi proses manual."
+          ],
+          "correctIndex": 1,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Penurunan waktu pemrosesan menunjukkan perbaikan efisiensi, tetapi efisiensi tidak identik dengan peningkatan mutu secara menyeluruh. Tingginya kesalahan verifikasi pada berkas kompleks menunjukkan bahwa ketepatan hasil masih menjadi persoalan. Selain itu, pengguna yang gagal mengakses sistem tidak tercakup dalam indikator kepuasan sehingga evaluasi berisiko hanya menggambarkan pengalaman pengguna yang berhasil masuk. Penilaian mutu harus mempertimbangkan efisiensi, akurasi, dan keterjangkauan layanan secara bersamaan."
         },
         {
             "uid": "TIU-REBUILD-007",
@@ -1711,26 +1699,20 @@ const QUESTION_BANK = {
             "explanation": "Premis (1) menyatakan bahwa penerbitan laporan final mensyaratkan audit telah selesai. Premis (2) menyatakan audit selesai hanya jika seluruh temuan material telah ditindaklanjuti. Namun, premis (3) memastikan masih ada temuan material yang belum ditindaklanjuti. Dengan demikian, syarat bahwa audit telah selesai tidak terpenuhi; akibatnya, laporan final belum dapat diterbitkan. Kesimpulan ini tidak menyatakan bahwa audit tidak akan pernah selesai, hanya bahwa keadaan yang digambarkan belum memenuhi syarat penerbitan."
         },
         {
-            "uid": "TIU-REBUILD-008",
-            "subtest": "TIU",
-            "category": "Verbal — Penalaran Induktif",
-            "question": "Setelah kebijakan kerja fleksibel diterapkan, keterlambatan menurun, tetapi koordinasi lintas tim melambat. Data menunjukkan penurunan keterlambatan paling besar terjadi pada unit yang memiliki protokol komunikasi tertulis. Penjelasan yang paling konsisten dengan seluruh informasi tersebut adalah …",
-            "options": [
-                "Kerja fleksibel pasti menjadi penyebab utama penurunan keterlambatan pada seluruh unit.",
-                "Perlambatan koordinasi tidak perlu diperhatikan karena keterlambatan individu menurun.",
-                "Keberadaan protokol tertulis berasosiasi dengan penurunan keterlambatan yang lebih besar; data belum membuktikan bahwa protokol menjadi penyebab tunggal.",
-                "Protokol tertulis terbukti menghilangkan seluruh dampak negatif kerja fleksibel terhadap koordinasi.",
-                "Unit dengan protokol tertulis pasti memiliki pegawai yang lebih disiplin daripada unit lain."
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kunci: Keberadaan protokol tertulis berasosiasi dengan penurunan keterlambatan yang lebih besar; data belum membuktikan bahwa protokol menjadi penyebab tunggal.\n\nPenalaran: Informasi yang tersedia hanya menyatakan bahwa penurunan keterlambatan paling besar ditemukan pada unit yang memiliki protokol komunikasi tertulis. Ini menunjukkan hubungan/asosiasi yang konsisten, tetapi tidak cukup untuk memastikan sebab-akibat atau menyingkirkan faktor lain. Opsi yang menyatakan kepastian, sebab tunggal, atau mengabaikan perlambatan koordinasi melampaui bukti."
+          "uid": "TIU-REBUILD-008",
+          "subtest": "TIU",
+          "category": "Verbal — Penalaran Induktif",
+          "question": "Setelah kebijakan kerja fleksibel diterapkan, keterlambatan menurun, tetapi koordinasi lintas tim melambat. Data menunjukkan penurunan keterlambatan paling besar terjadi pada unit yang memiliki protokol komunikasi tertulis. Penjelasan yang paling konsisten dengan seluruh informasi tersebut adalah …",
+          "options": [
+            "Kerja fleksibel pasti menjadi penyebab utama penurunan keterlambatan pada seluruh unit.",
+            "Perlambatan koordinasi tidak perlu diperhatikan karena keterlambatan individu menurun.",
+            "Keberadaan protokol tertulis berasosiasi dengan penurunan keterlambatan yang lebih besar; data belum membuktikan bahwa protokol menjadi penyebab tunggal.",
+            "Protokol tertulis terbukti menghilangkan seluruh dampak negatif kerja fleksibel terhadap koordinasi.",
+            "Unit dengan protokol tertulis pasti memiliki pegawai yang lebih disiplin daripada unit lain."
+          ],
+          "correctIndex": 2,
+          "optionScores": [0, 0, 0, 0, 0],
+          "explanation": "Informasi menunjukkan dua perubahan yang berlangsung bersamaan: keterlambatan menurun, sedangkan koordinasi lintas tim melambat. Penurunan keterlambatan paling besar ditemukan pada unit yang memiliki protokol komunikasi tertulis. Hal ini menunjukkan asosiasi antara keberadaan protokol dan besarnya penurunan keterlambatan, tetapi belum membuktikan bahwa protokol merupakan penyebab tunggal. Data juga tidak menunjukkan bahwa protokol menghilangkan masalah koordinasi. Karena itu, kedua dampak harus tetap dipertimbangkan dalam evaluasi kebijakan."
         },
         {
             "uid": "TIU-REBUILD-009",
