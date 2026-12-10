@@ -1562,21 +1562,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Dalam evaluasi empat kantor layanan, setiap kantor yang menerapkan pemberitahuan status melalui pesan singkat mencatat penurunan jumlah pertanyaan warga tentang progres berkas. Namun, evaluasi tersebut tidak menggunakan kelompok pembanding dan dilakukan pada periode ketika volume permohonan juga berubah. Simpulan yang paling kuat berdasarkan informasi itu adalah …",
             "options": [
-                "Pemberitahuan melalui pesan singkat terbukti menjadi satu-satunya penyebab turunnya pertanyaan warga.",
-                "Temuan tersebut menunjukkan hubungan yang konsisten dan mendukung dugaan manfaat pemberitahuan, tetapi belum membuktikan hubungan sebab-akibat secara tunggal.",
-                "Penurunan pertanyaan pasti akan terjadi pada seluruh kantor layanan, terlepas dari karakteristik penggunanya.",
-                "Perubahan volume permohonan tidak mungkin memengaruhi jumlah pertanyaan warga sehingga dapat diabaikan.",
-                "Tidak ada informasi yang dapat digunakan untuk menyusun dugaan karena evaluasi tidak memakai kelompok pembanding."
+            "Pemberitahuan melalui pesan singkat terbukti menjadi satu-satunya penyebab turunnya pertanyaan warga.",
+            "Temuan tersebut menunjukkan hubungan yang konsisten dan mendukung dugaan manfaat pemberitahuan, tetapi belum membuktikan hubungan sebab-akibat secara tunggal.",
+            "Penurunan pertanyaan pasti akan terjadi pada seluruh kantor layanan, terlepas dari karakteristik penggunanya.",
+            "Perubahan volume permohonan tidak mungkin memengaruhi jumlah pertanyaan warga sehingga dapat diabaikan.",
+            "Tidak ada informasi yang dapat digunakan untuk menyusun dugaan karena evaluasi tidak memakai kelompok pembanding."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Simpulan paling kuat adalah bahwa keempat kantor memperlihatkan pola yang searah setelah pemberitahuan status diterapkan. Pola ini mendukung dugaan bahwa pemberitahuan membantu warga memantau berkas, tetapi desain evaluasi belum memisahkan pengaruh pemberitahuan dari perubahan volume permohonan atau faktor lain."
+            "explanation": "Simpulan paling kuat adalah bahwa kantor-kantor yang menerapkan pemberitahuan status memperlihatkan pola penurunan pertanyaan warga setelah penerapan. Pola ini mendukung dugaan bahwa pemberitahuan membantu warga memantau berkas, tetapi desain evaluasi belum memisahkan pengaruh pemberitahuan dari perubahan volume permohonan atau faktor lain. Karena tidak ada kelompok pembanding, temuan tersebut menunjukkan hubungan yang konsisten pada kantor yang menerapkan kebijakan, bukan bukti sebab-akibat tunggal."
         },
         {
             "uid": "TIU-REBUILD-002",
@@ -1584,19 +1584,19 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Seorang auditor mengambil sampel acak sederhana sebanyak 80 berkas dari populasi 800 berkas. Sebanyak 68 berkas dalam sampel memiliki jejak sumber lengkap. Pimpinan ingin menulis bahwa tepat 680 berkas dalam populasi telah memenuhi ketentuan. Pernyataan evaluatif yang paling dapat dipertanggungjawabkan adalah …",
             "options": [
-                "Angka 680 dapat dinyatakan sebagai jumlah pasti karena fraksi sampel sama dengan sepersepuluh populasi.",
-                "Proporsi sampel sebesar 85% dapat menjadi estimasi awal proporsi populasi, tetapi jumlah sebenarnya masih memiliki ketidakpastian sampling.",
-                "Jumlah populasi yang memenuhi ketentuan setidaknya 680 karena sampel acak menjamin representasi proporsional setiap kelompok.",
-                "Estimasi 680 hanya sah jika seluruh berkas populasi memiliki peluang pemeriksaan yang sama dan tidak ada berkas yang hilang dari sampel.",
-                "Hasil sampel tidak layak digunakan untuk memperkirakan populasi karena 80 berkas terlalu kecil dibandingkan 800 berkas."
+            "Angka 680 dapat dinyatakan sebagai jumlah pasti karena fraksi sampel sama dengan sepersepuluh populasi.",
+            "Proporsi sampel sebesar 85% dapat menjadi estimasi awal proporsi populasi, tetapi jumlah sebenarnya masih memiliki ketidakpastian sampling.",
+            "Jumlah populasi yang memenuhi ketentuan setidaknya 680 karena sampel acak menjamin representasi proporsional setiap kelompok.",
+            "Estimasi 680 hanya sah jika seluruh berkas populasi memiliki peluang pemeriksaan yang sama dan tidak ada berkas yang hilang dari sampel.",
+            "Hasil sampel tidak layak digunakan untuk memperkirakan populasi karena 80 berkas terlalu kecil dibandingkan 800 berkas."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Proporsi sampel adalah 68/80 = 85%. Jika sampel acak sederhana dilaksanakan dengan benar, proporsi ini dapat digunakan sebagai estimasi kondisi populasi. Namun, estimasi bukan hitungan pasti: variasi antar-sampel dapat menghasilkan proporsi yang berbeda. Karena itu, angka 680 tidak boleh disajikan sebagai jumlah populasi yang telah dipastikan."
         },
@@ -1606,37 +1606,43 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Premis: Semua analis tersertifikasi memahami audit risiko. Tidak seorang pun yang memahami audit risiko boleh mengesahkan temuannya sendiri. Sebagian pegawai unit X adalah analis tersertifikasi. Selain itu, setiap pegawai unit X yang mengesahkan temuan sendiri harus memiliki kewenangan khusus. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Semua pegawai unit X tidak memiliki kewenangan untuk mengesahkan temuan sendiri.",
-                "Sebagian pegawai unit X memiliki kewenangan khusus karena mereka merupakan analis tersertifikasi.",
-                "Sebagian pegawai unit X yang merupakan analis tersertifikasi tidak boleh mengesahkan temuannya sendiri.",
-                "Semua pegawai yang memiliki kewenangan khusus memahami audit risiko dan tidak boleh mengesahkan temuannya sendiri.",
-                "Sebagian analis tersertifikasi di unit X dapat mengesahkan temuan sendiri apabila memperoleh kewenangan khusus."
+            "Semua pegawai unit X tidak memiliki kewenangan untuk mengesahkan temuan sendiri.",
+            "Sebagian pegawai unit X memiliki kewenangan khusus karena mereka merupakan analis tersertifikasi.",
+            "Sebagian pegawai unit X yang merupakan analis tersertifikasi tidak boleh mengesahkan temuannya sendiri.",
+            "Semua pegawai yang memiliki kewenangan khusus memahami audit risiko dan tidak boleh mengesahkan temuannya sendiri.",
+            "Sebagian analis tersertifikasi di unit X dapat mengesahkan temuan sendiri apabila memperoleh kewenangan khusus."
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Sebagian pegawai unit X termasuk analis tersertifikasi. Karena seluruh analis tersertifikasi memahami audit risiko, sebagian pegawai unit X tersebut juga memahami audit risiko. Premis kedua melarang setiap orang yang memahami audit risiko mengesahkan temuannya sendiri. Syarat kewenangan khusus tidak membatalkan larangan yang dinyatakan secara universal."
         },
         {
-          "uid": "TIU-REBUILD-004",
-          "subtest": "TIU",
-          "category": "Verbal — Penalaran Analitis",
-          "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pada posisi 1 sampai 5. Diketahui bahwa P berada pada posisi ketiga, R menempati posisi bernomor ganjil, Q tepat berada sebelum T, dan S berada sebelum Q. Urutan yang memenuhi seluruh ketentuan tersebut adalah …",
-          "options": [
+            "uid": "TIU-REBUILD-004",
+            "subtest": "TIU",
+            "category": "Verbal — Analitis",
+            "question": "Lima berkas P, Q, R, S, dan T disusun dalam satu antrean pada posisi 1 sampai 5. Diketahui bahwa P berada pada posisi ketiga, R menempati posisi bernomor ganjil, Q tepat berada sebelum T, dan S berada sebelum Q. Urutan yang memenuhi seluruh ketentuan tersebut adalah …",
+            "options": [
             "S–R–P–Q–T",
             "R–S–Q–P–T",
             "R–S–P–Q–T",
             "R–P–S–Q–T",
             "R–S–P–T–Q"
-          ],
-          "correctIndex": 2,
-          "optionScores": [0, 0, 0, 0, 0],
-          "explanation": "P harus menempati posisi ketiga. Karena R harus berada pada posisi ganjil, R hanya mungkin menempati posisi pertama atau kelima. Q harus tepat sebelum T, sementara S harus berada sebelum Q. Jika R ditempatkan pada posisi kelima, tidak tersedia pasangan posisi berurutan yang memenuhi ketentuan Q dan T sekaligus dengan S berada sebelum Q. Karena itu, R harus berada pada posisi pertama. S kemudian menempati posisi kedua, sedangkan Q dan T menempati posisi keempat dan kelima. Urutan yang memenuhi seluruh batasan adalah R–S–P–Q–T."
+            ],
+            "correctIndex": 2,
+            "optionScores": [
+            0,
+            0,
+            0,
+            0,
+            0
+            ],
+            "explanation": "P harus menempati posisi ketiga. Karena R harus berada pada posisi ganjil, R hanya mungkin menempati posisi pertama atau kelima. Q harus tepat sebelum T, sementara S harus berada sebelum Q. Jika R ditempatkan pada posisi kelima, tidak tersedia pasangan posisi berurutan yang memenuhi ketentuan Q dan T sekaligus dengan S berada sebelum Q. Karena itu, R harus berada pada posisi pertama. S kemudian menempati posisi kedua, sedangkan Q dan T menempati posisi keempat dan kelima. Urutan yang memenuhi seluruh batasan adalah R–S–P–Q–T."
         },
         {
             "uid": "TIU-REBUILD-005",
@@ -1644,37 +1650,43 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Sebuah instansi menyimpulkan bahwa pelatihan daring meningkatkan kompetensi karena nilai tes peserta naik setelah pelatihan. Namun, tidak ada kelompok pembanding dan tes akhir menggunakan soal yang lebih mudah. Kelemahan paling langsung dari kesimpulan tersebut adalah …",
             "options": [
-                "Tidak ada dasar untuk menyatakan bahwa seluruh peserta mengikuti pelatihan secara serius.",
-                "Peserta mungkin membutuhkan pengukuran ulang untuk mengetahui apakah hasil belajar bertahan.",
-                "Pelatihan daring belum tentu cocok untuk semua jenis kompetensi yang ingin diukur.",
-                "Nilai tes tidak selalu menggambarkan kemampuan peserta menerapkan materi dalam pekerjaan.",
-                "Kenaikan skor belum dapat dipisahkan dari perubahan tingkat kesulitan tes yang digunakan."
+            "Tidak ada dasar untuk menyatakan bahwa seluruh peserta mengikuti pelatihan secara serius.",
+            "Peserta mungkin membutuhkan pengukuran ulang untuk mengetahui apakah hasil belajar bertahan.",
+            "Pelatihan daring belum tentu cocok untuk semua jenis kompetensi yang ingin diukur.",
+            "Nilai tes tidak selalu menggambarkan kemampuan peserta menerapkan materi dalam pekerjaan.",
+            "Kenaikan skor belum dapat dipisahkan dari perubahan tingkat kesulitan tes yang digunakan."
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Kunci: Kenaikan skor belum dapat dipisahkan dari perubahan tingkat kesulitan tes yang digunakan.\n\nPenalaran: Nilai awal dan akhir tidak dibandingkan dengan alat ukur setara. Karena tes akhir lebih mudah, kenaikan skor dapat muncul akibat perbedaan kesulitan, bukan peningkatan kompetensi. Ketiadaan kelompok pembanding juga membatasi klaim sebab-akibat, tetapi perubahan kesulitan tes adalah ancaman paling langsung yang dinyatakan dalam stimulus."
         },
         {
-          "uid": "TIU-REBUILD-006",
-          "subtest": "TIU",
-          "category": "Verbal — Penalaran Induktif",
-          "question": "Sebuah instansi mengklaim digitalisasi meningkatkan mutu layanan karena waktu pemrosesan turun 35%. Namun, audit menemukan tingkat kesalahan verifikasi tetap tinggi pada berkas kompleks, sementara pengguna yang gagal mengakses sistem tidak tercatat dalam indikator kepuasan. Simpulan paling kuat adalah …",
-          "options": [
+            "uid": "TIU-REBUILD-006",
+            "subtest": "TIU",
+            "category": "Verbal — Penalaran Induktif",
+            "question": "Sebuah instansi mengklaim digitalisasi meningkatkan mutu layanan karena waktu pemrosesan turun 35%. Namun, audit menemukan tingkat kesalahan verifikasi tetap tinggi pada berkas kompleks, sementara pengguna yang gagal mengakses sistem tidak tercatat dalam indikator kepuasan. Simpulan paling kuat adalah …",
+            "options": [
             "Penurunan waktu pemrosesan merupakan bukti peningkatan mutu, sedangkan kesalahan verifikasi perlu dinilai sebagai indikator terpisah.",
             "Digitalisasi belum dapat dinilai meningkatkan mutu secara menyeluruh sebelum ketepatan hasil dan pengalaman pengguna yang gagal mengakses sistem ikut diukur.",
             "Tingginya kesalahan verifikasi menunjukkan bahwa digitalisasi tidak memberi manfaat bagi seluruh jenis layanan.",
             "Kepuasan pengguna yang tercatat tetap dapat mewakili mutu layanan karena pengguna yang gagal mengakses sistem bukan bagian dari proses layanan.",
             "Perbaikan verifikasi sebaiknya dilakukan setelah seluruh pengguna beralih ke sistem digital agar hasil evaluasi tidak dipengaruhi proses manual."
-          ],
-          "correctIndex": 1,
-          "optionScores": [0, 0, 0, 0, 0],
-          "explanation": "Penurunan waktu pemrosesan menunjukkan perbaikan efisiensi, tetapi efisiensi tidak identik dengan peningkatan mutu secara menyeluruh. Tingginya kesalahan verifikasi pada berkas kompleks menunjukkan bahwa ketepatan hasil masih menjadi persoalan. Selain itu, pengguna yang gagal mengakses sistem tidak tercakup dalam indikator kepuasan sehingga evaluasi berisiko hanya menggambarkan pengalaman pengguna yang berhasil masuk. Penilaian mutu harus mempertimbangkan efisiensi, akurasi, dan keterjangkauan layanan secara bersamaan."
+            ],
+            "correctIndex": 1,
+            "optionScores": [
+            0,
+            0,
+            0,
+            0,
+            0
+            ],
+            "explanation": "Penurunan waktu pemrosesan menunjukkan perbaikan efisiensi, tetapi efisiensi tidak identik dengan peningkatan mutu secara menyeluruh. Tingginya kesalahan verifikasi pada berkas kompleks menunjukkan bahwa ketepatan hasil masih menjadi persoalan. Selain itu, pengguna yang gagal mengakses sistem tidak tercakup dalam indikator kepuasan sehingga evaluasi berisiko hanya menggambarkan pengalaman pengguna yang berhasil masuk. Penilaian mutu harus mempertimbangkan efisiensi, akurasi, dan keterjangkauan layanan secara bersamaan."
         },
         {
             "uid": "TIU-REBUILD-007",
@@ -1682,37 +1694,43 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Diketahui: (1) Jika laporan final diterbitkan, audit telah selesai. (2) Jika audit selesai, seluruh temuan material telah ditindaklanjuti. (3) Sebagian temuan material belum ditindaklanjuti. Kesimpulan logisnya adalah …",
             "options": [
-                "Audit sudah selesai, meskipun sebagian temuan material masih belum ditindaklanjuti.",
-                "Penerbitan laporan final belum dapat terjadi berdasarkan rangkaian syarat yang diberikan.",
-                "Sebagian temuan material telah ditindaklanjuti sehingga laporan final dapat diterbitkan.",
-                "Audit mungkin selesai tanpa tindak lanjut penuh karena premis kedua hanya menyatakan implikasi.",
-                "Laporan final dapat diterbitkan selama audit telah selesai meskipun masih ada temuan material."
+            "Audit sudah selesai, meskipun sebagian temuan material masih belum ditindaklanjuti.",
+            "Penerbitan laporan final belum dapat terjadi berdasarkan rangkaian syarat yang diberikan.",
+            "Sebagian temuan material telah ditindaklanjuti sehingga laporan final dapat diterbitkan.",
+            "Audit mungkin selesai tanpa tindak lanjut penuh karena premis kedua hanya menyatakan implikasi.",
+            "Laporan final dapat diterbitkan selama audit telah selesai meskipun masih ada temuan material."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Premis (1) menyatakan bahwa penerbitan laporan final mensyaratkan audit telah selesai. Premis (2) menyatakan audit selesai hanya jika seluruh temuan material telah ditindaklanjuti. Namun, premis (3) memastikan masih ada temuan material yang belum ditindaklanjuti. Dengan demikian, syarat bahwa audit telah selesai tidak terpenuhi; akibatnya, laporan final belum dapat diterbitkan. Kesimpulan ini tidak menyatakan bahwa audit tidak akan pernah selesai, hanya bahwa keadaan yang digambarkan belum memenuhi syarat penerbitan."
         },
         {
-          "uid": "TIU-REBUILD-008",
-          "subtest": "TIU",
-          "category": "Verbal — Penalaran Induktif",
-          "question": "Setelah kebijakan kerja fleksibel diterapkan, keterlambatan menurun, tetapi koordinasi lintas tim melambat. Data menunjukkan penurunan keterlambatan paling besar terjadi pada unit yang memiliki protokol komunikasi tertulis. Penjelasan yang paling konsisten dengan seluruh informasi tersebut adalah …",
-          "options": [
+            "uid": "TIU-REBUILD-008",
+            "subtest": "TIU",
+            "category": "Verbal — Penalaran Induktif",
+            "question": "Setelah kebijakan kerja fleksibel diterapkan, keterlambatan menurun, tetapi koordinasi lintas tim melambat. Data menunjukkan penurunan keterlambatan paling besar terjadi pada unit yang memiliki protokol komunikasi tertulis. Penjelasan yang paling konsisten dengan seluruh informasi tersebut adalah …",
+            "options": [
             "Kerja fleksibel pasti menjadi penyebab utama penurunan keterlambatan pada seluruh unit.",
             "Perlambatan koordinasi tidak perlu diperhatikan karena keterlambatan individu menurun.",
             "Keberadaan protokol tertulis berasosiasi dengan penurunan keterlambatan yang lebih besar; data belum membuktikan bahwa protokol menjadi penyebab tunggal.",
             "Protokol tertulis terbukti menghilangkan seluruh dampak negatif kerja fleksibel terhadap koordinasi.",
             "Unit dengan protokol tertulis pasti memiliki pegawai yang lebih disiplin daripada unit lain."
-          ],
-          "correctIndex": 2,
-          "optionScores": [0, 0, 0, 0, 0],
-          "explanation": "Informasi menunjukkan dua perubahan yang berlangsung bersamaan: keterlambatan menurun, sedangkan koordinasi lintas tim melambat. Penurunan keterlambatan paling besar ditemukan pada unit yang memiliki protokol komunikasi tertulis. Hal ini menunjukkan asosiasi antara keberadaan protokol dan besarnya penurunan keterlambatan, tetapi belum membuktikan bahwa protokol merupakan penyebab tunggal. Data juga tidak menunjukkan bahwa protokol menghilangkan masalah koordinasi. Karena itu, kedua dampak harus tetap dipertimbangkan dalam evaluasi kebijakan."
+            ],
+            "correctIndex": 2,
+            "optionScores": [
+            0,
+            0,
+            0,
+            0,
+            0
+            ],
+            "explanation": "Informasi menunjukkan dua perubahan yang berlangsung bersamaan: keterlambatan menurun, sedangkan koordinasi lintas tim melambat. Penurunan keterlambatan paling besar ditemukan pada unit yang memiliki protokol komunikasi tertulis. Hal ini menunjukkan asosiasi antara keberadaan protokol dan besarnya penurunan keterlambatan, tetapi belum membuktikan bahwa protokol merupakan penyebab tunggal. Data juga tidak menunjukkan bahwa protokol menghilangkan masalah koordinasi. Karena itu, kedua dampak harus tetap dipertimbangkan dalam evaluasi kebijakan."
         },
         {
             "uid": "TIU-REBUILD-009",
@@ -1720,19 +1738,19 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Tim evaluasi mengkaji 20 keluhan dari kanal email; 16 di antaranya menyebut waktu tunggu. Instansi juga menerima keluhan melalui loket, telepon, dan aplikasi, tetapi karakteristik pengguna setiap kanal berbeda dan belum digabungkan dalam analisis. Simpulan yang paling dapat dipertanggungjawabkan adalah …",
             "options": [
-                "Waktu tunggu merupakan masalah utama bagi seluruh pengguna karena muncul pada sebagian besar keluhan yang tercatat.",
-                "Waktu tunggu dominan pada sampel keluhan email, tetapi belum dapat dipastikan sebagai masalah dominan pada seluruh pengguna layanan.",
-                "Kanal email cenderung digunakan warga yang paling terdampak sehingga proporsi keluhannya dapat mewakili seluruh populasi.",
-                "Perbedaan karakteristik kanal membuat seluruh data email tidak relevan untuk evaluasi mutu layanan.",
-                "Instansi perlu mengutamakan perbaikan waktu tunggu karena 80% keluhan email menunjukkan bahwa masalah lain tidak signifikan."
+            "Waktu tunggu merupakan masalah utama bagi seluruh pengguna karena muncul pada sebagian besar keluhan yang tercatat.",
+            "Waktu tunggu dominan pada sampel keluhan email, tetapi belum dapat dipastikan sebagai masalah dominan pada seluruh pengguna layanan.",
+            "Kanal email cenderung digunakan warga yang paling terdampak sehingga proporsi keluhannya dapat mewakili seluruh populasi.",
+            "Perbedaan karakteristik kanal membuat seluruh data email tidak relevan untuk evaluasi mutu layanan.",
+            "Instansi perlu mengutamakan perbaikan waktu tunggu karena 80% keluhan email menunjukkan bahwa masalah lain tidak signifikan."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Sebanyak 16 dari 20 keluhan email membahas waktu tunggu, sehingga isu itu dominan dalam sampel kanal tersebut. Namun, kanal email bukan satu-satunya sumber pengaduan dan karakteristik penggunanya berbeda. Generalisasi ke seluruh pengguna memerlukan penggabungan atau pembobotan data lintas kanal yang representatif."
         },
@@ -1742,19 +1760,19 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Pernyataan: Tidak semua proposal yang lolos administrasi lolos substansi. Setiap proposal yang lolos substansi memperoleh rekomendasi. Tidak ada proposal yang memperoleh rekomendasi tanpa melalui pemeriksaan administrasi. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Semua proposal yang gagal administrasi juga gagal memperoleh rekomendasi.",
-                "Sebagian proposal yang memperoleh rekomendasi pasti tidak lolos administrasi.",
-                "Ada setidaknya satu proposal yang lolos administrasi tetapi tidak lolos substansi.",
-                "Semua proposal yang lolos administrasi memperoleh rekomendasi setelah pemeriksaan substansi.",
-                "Jumlah proposal yang tidak memperoleh rekomendasi lebih besar daripada jumlah proposal yang memperoleh rekomendasi."
+            "Semua proposal yang gagal administrasi juga gagal memperoleh rekomendasi.",
+            "Sebagian proposal yang memperoleh rekomendasi pasti tidak lolos administrasi.",
+            "Ada setidaknya satu proposal yang lolos administrasi tetapi tidak lolos substansi.",
+            "Semua proposal yang lolos administrasi memperoleh rekomendasi setelah pemeriksaan substansi.",
+            "Jumlah proposal yang tidak memperoleh rekomendasi lebih besar daripada jumlah proposal yang memperoleh rekomendasi."
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Pernyataan 'tidak semua proposal yang lolos administrasi lolos substansi' secara logis menyatakan adanya sekurang-kurangnya satu proposal yang lolos administrasi tetapi gagal pada tahap substansi. Premis lain mengatur hubungan antara kelulusan substansi dan rekomendasi, tetapi tidak mengubah keberadaan kasus tersebut."
         },
@@ -1764,19 +1782,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah perangkat berharga daftar Rp2.400.000. Toko memberi diskon berturut-turut 15% dan 10%. Setelah kedua diskon, pajak 11% dihitung dari harga setelah diskon, sedangkan biaya administrasi 2% dihitung dari harga setelah diskon tetapi sebelum pajak. Total pembayaran adalah …",
             "options": [
-                "Rp2.074.680",
-                "Rp2.112.000",
-                "Rp2.094.480",
-                "Rp2.056.320",
-                "Rp2.037.960"
+            "Rp2.074.680",
+            "Rp2.112.000",
+            "Rp2.094.480",
+            "Rp2.056.320",
+            "Rp2.037.960"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Diskon berturut-turut diterapkan secara berurutan: Rp2.400.000 × 0,85 × 0,90 = Rp1.836.000. Pajak sebesar 11% adalah Rp201.960, sedangkan biaya administrasi 2% dari harga setelah diskon adalah Rp36.720. Total pembayaran menjadi Rp1.836.000 + Rp201.960 + Rp36.720 = Rp2.074.680."
         },
@@ -1786,19 +1804,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Deret 2, 7, 18, 41, 88, … dibentuk dengan selisih berturut-turut yang memenuhi rekurensi dₙ₊₁ = 2dₙ + 1. Jika aturan tersebut diterapkan terus tanpa perubahan, nilai suku kedelapan adalah …",
             "options": [
-                "749",
-                "757",
-                "765",
-                "771",
-                "763"
+            "749",
+            "757",
+            "765",
+            "771",
+            "763"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Selisih awal adalah 5. Dengan aturan d berikutnya = 2d + 1, diperoleh selisih 5, 11, 23, 47, 95, 191, dan 383. Menambahkan selisih tersebut secara berurutan menghasilkan suku keenam 183, suku ketujuh 374, dan suku kedelapan 757."
         },
@@ -1806,23 +1824,23 @@ const QUESTION_BANK = {
             "uid": "TIU-REBUILD-013",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Sebuah wadah berisi 30 liter larutan garam dengan konsentrasi 38%. Larutan tersebut dibuat dengan mencampurkan larutan berkonsentrasi 20% dan 50%. Sebagian air kemudian diuapkan tanpa mengurangi garam, hingga konsentrasi larutan menjadi 50%. Berapa liter air yang harus diuapkan?",
+            "question": "Sebuah wadah berisi 30 kg larutan garam dengan konsentrasi 38% berdasarkan massa. Larutan tersebut dibuat dengan mencampurkan larutan berkonsentrasi 20% dan 50%. Sebagian air kemudian diuapkan tanpa mengurangi garam, hingga konsentrasi larutan menjadi 50%. Berapa kilogram air yang harus diuapkan?",
             "options": [
-                "6,8 liter",
-                "6,0 liter",
-                "7,2 liter",
-                "8,4 liter",
-                "7,8 liter"
+            "6,8 kg",
+            "6,0 kg",
+            "7,2 kg",
+            "8,4 kg",
+            "7,8 kg"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 7,2 liter\n\nPenyelesaian: Jumlah garam tetap = 30 × 38% = 11,4 liter. Agar konsentrasinya 50%, volume akhir harus 11,4 ÷ 0,50 = 22,8 liter. Air yang diuapkan = 30 − 22,8 = 7,2 liter."
+            "explanation": "Jumlah garam mula-mula = 30 × 38% = 11,4 kg. Karena penguapan hanya mengurangi air, massa garam tetap 11,4 kg. Agar konsentrasinya menjadi 50%, massa larutan akhir harus 11,4 ÷ 0,50 = 22,8 kg. Air yang diuapkan = 30 − 22,8 = 7,2 kg. Jadi, massa air yang harus diuapkan adalah 7,2 kg."
         },
         {
             "uid": "TIU-REBUILD-014",
@@ -1830,21 +1848,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Dua dadu fair dilempar bersamaan. Diketahui jumlah kedua mata dadu adalah bilangan genap. Berapakah peluang hasil kali kedua mata dadu habis dibagi 3?",
             "options": [
-                "2/3",
-                "1/2",
-                "4/9",
-                "5/9",
-                "1/3"
+            "2/3",
+            "1/2",
+            "4/9",
+            "5/9",
+            "1/3"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 5/9\n\nPenyelesaian: Dengan syarat jumlah dua dadu genap, ruang sampel terdiri dari pasangan genap-genap atau ganjil-ganjil, sebanyak 18 hasil berurutan. Dari 18 hasil itu, 10 memiliki setidaknya satu mata dadu 3 atau 6 sehingga hasil kalinya habis dibagi 3. Peluang bersyarat = 10/18 = 5/9."
+            "explanation": "Kunci: 5/9.\n\nPenyelesaian: Dengan syarat jumlah dua dadu genap, ruang sampel terdiri dari pasangan genap-genap atau ganjil-ganjil, sebanyak 18 hasil berurutan. Dari 18 hasil itu, 10 memiliki setidaknya satu mata dadu 3 atau 6 sehingga hasil kalinya habis dibagi 3. Peluang bersyarat = 10/18 = 5/9."
         },
         {
             "uid": "TIU-REBUILD-015",
@@ -1852,21 +1870,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Tiga unit membagi anggaran dengan rasio awal A:B=3:4 dan B:C=2:5. Setelah itu, anggaran unit C dipotong 20%, sedangkan A dan B tetap. Total anggaran setelah pemotongan menjadi Rp600 juta. Berapa anggaran awal unit C?",
             "options": [
-                "Rp480 juta",
-                "Rp360 juta",
-                "Rp420 juta",
-                "Rp440 juta",
-                "Rp400 juta"
+            "Rp480 juta",
+            "Rp360 juta",
+            "Rp420 juta",
+            "Rp440 juta",
+            "Rp400 juta"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: Rp400 juta\n\nPenyelesaian: Samakan bagian B: A:B = 3:4 dan B:C = 4:10, sehingga A:B:C = 3:4:10. Setelah C dipotong 20%, total menjadi 3 + 4 + 8 = 15 bagian. Satu bagian = Rp600 juta ÷ 15 = Rp40 juta. Anggaran awal C = 10 × Rp40 juta = Rp400 juta."
+            "explanation": "Kunci: Rp400 juta.\n\nPenyelesaian: Samakan bagian B: A:B = 3:4 dan B:C = 4:10, sehingga A:B:C = 3:4:10. Setelah C dipotong 20%, total menjadi 3 + 4 + 8 = 15 bagian. Satu bagian = Rp600 juta ÷ 15 = Rp40 juta. Anggaran awal C = 10 × Rp40 juta = Rp400 juta."
         },
         {
             "uid": "TIU-REBUILD-016",
@@ -1874,21 +1892,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah panitia beranggotakan 3 orang dipilih secara acak dari 5 pria dan 4 wanita. Diketahui bahwa panitia terpilih memuat sekurang-kurangnya seorang wanita. Berapakah peluang bahwa panitia tersebut memuat tepat 2 wanita?",
             "options": [
-                "15/37",
-                "30/84",
-                "15/28",
-                "5/12",
-                "3/7"
+            "15/37",
+            "30/84",
+            "15/28",
+            "5/12",
+            "3/7"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 15/37\n\nPenyelesaian: Jumlah panitia yang memenuhi syarat minimal satu wanita = C(9,3) − C(5,3) = 84 − 10 = 74. Panitia dengan tepat dua wanita = C(4,2) × C(5,1) = 6 × 5 = 30. Peluang = 30/74 = 15/37."
+            "explanation": "Kunci: 15/37.\n\nPenyelesaian: Jumlah panitia yang memenuhi syarat minimal satu wanita = C(9,3) − C(5,3) = 84 − 10 = 74. Panitia dengan tepat dua wanita = C(4,2) × C(5,1) = 6 × 5 = 30. Peluang = 30/74 = 15/37."
         },
         {
             "uid": "TIU-REBUILD-017",
@@ -1896,19 +1914,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Kendaraan A berangkat pukul 08.00 dengan kecepatan 60 km/jam selama dua jam, lalu meningkat menjadi 72 km/jam. Kendaraan B berangkat dari titik yang sama pukul 09.00 dengan kecepatan 84 km/jam sampai pukul 11.00, kemudian meningkat menjadi 90 km/jam. Jika keduanya menempuh rute yang sama dan tidak berhenti, pukul berapa B menyusul A?",
             "options": [
-                "12.00",
-                "12.20",
-                "12.40",
-                "11.20",
-                "11.40"
+            "12.00",
+            "12.20",
+            "12.40",
+            "11.20",
+            "11.40"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Kunci: 12.20.\n\nPukul 11.00 A=192 km dan B=168 km, selisih 24 km. Kecepatan relatif setelah itu 90−72=18 km/jam; waktu susul 24/18=1 jam 20 menit, yaitu pukul 12.20."
         },
@@ -1918,21 +1936,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebanyak 40 kg larutan dibuat dari larutan berkadar zat terlarut 30% dan 50%, dengan kadar akhir 42,5%. Setelah tercampur merata, 8 kg larutan diambil dan diganti dengan 8 kg air murni. Berapakah kadar zat terlarut dalam campuran akhir?",
             "options": [
-                "37,5%",
-                "38%",
-                "34%",
-                "36%",
-                "35%"
+            "37,5%",
+            "38%",
+            "34%",
+            "36%",
+            "35%"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 34%\n\nPenyelesaian: Zat terlarut mula-mula = 40 × 42,5% = 17 kg. Delapan kilogram larutan yang diambil membawa zat terlarut 8 × 42,5% = 3,4 kg, sehingga tersisa 13,6 kg. Setelah diganti 8 kg air, massa larutan kembali 40 kg. Konsentrasi akhir = 13,6/40 × 100% = 34%."
+            "explanation": "Kunci: 34%.\n\nPenyelesaian: Zat terlarut mula-mula = 40 × 42,5% = 17 kg. Delapan kilogram larutan yang diambil membawa zat terlarut 8 × 42,5% = 3,4 kg, sehingga tersisa 13,6 kg. Setelah diganti 8 kg air, massa larutan kembali 40 kg. Konsentrasi akhir = 13,6/40 × 100% = 34%."
         },
         {
             "uid": "TIU-REBUILD-019",
@@ -1940,19 +1958,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Tiga mesin A, B, dan C bekerja dengan laju tetap. Mesin A dan B bersama-sama menyelesaikan suatu pekerjaan dalam 12 hari, B dan C dalam 15 hari, sedangkan A dan C dalam 20 hari. Berapa hari yang diperlukan mesin A untuk menyelesaikan pekerjaan itu sendiri?",
             "options": [
-                "36 hari",
-                "24 hari",
-                "40 hari",
-                "30 hari",
-                "60 hari"
+            "36 hari",
+            "24 hari",
+            "40 hari",
+            "30 hari",
+            "60 hari"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Kunci: 30 hari.\n\n2a=(1/12+1/20−1/15)=1/15, sehingga laju A=1/30 pekerjaan per hari dan waktu A sendiri 30 hari."
         },
@@ -1962,19 +1980,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah barisan dimulai dengan 2, 5, 13, 30, 62, .... Pola barisan ditentukan sebagai berikut: selisih antara dua suku berurutan membentuk barisan yang selisih keduanya bertambah berturut-turut 4, 6, 8, dan seterusnya. Berapakah suku berikutnya?",
             "options": [
-                "120",
-                "115",
-                "105",
-                "110",
-                "117"
+            "120",
+            "115",
+            "105",
+            "110",
+            "117"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Kunci: 117.\n\nSelisih suku: 3, 8, 17, 32. Selisih kedua: 5, 9, 15; kenaikannya 4, 6, sehingga berikutnya 8. Selisih kedua berikutnya 23, selisih pertama berikutnya 55, dan suku berikutnya 62+55=117."
         },
@@ -1984,19 +2002,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Pada bidang koordinat, tiga titik sudut sebuah segitiga adalah A(1, 2), B(7, 2), dan C(4, 6). Tentukan jari-jari lingkaran yang melalui ketiga titik tersebut.",
             "options": [
-                "25/8 satuan",
-                "25/6 satuan",
-                "15/4 satuan",
-                "3 satuan",
-                "5/2 satuan"
+            "25/8 satuan",
+            "25/6 satuan",
+            "15/4 satuan",
+            "3 satuan",
+            "5/2 satuan"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Tentukan panjang ketiga sisi terlebih dahulu. Dari koordinat A(1,2) dan B(7,2), panjang AB = 6. Dengan rumus jarak, AC = √[(4−1)²+(6−2)²] = √25 = 5 dan BC = √[(4−7)²+(6−2)²] = √25 = 5. Segitiga tersebut memiliki sisi 5, 5, dan 6.\n\nKarena AB sejajar sumbu horizontal, tinggi dari titik C ke AB adalah 6−2 = 4. Luas segitiga = ½ × 6 × 4 = 12. Jari-jari lingkaran luar segitiga dapat dihitung dengan R = abc/(4L), sehingga R = (5 × 5 × 6)/(4 × 12) = 150/48 = 25/8 satuan."
         },
@@ -2006,19 +2024,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah kode akses terdiri atas enam digit berbeda, digit pertama tidak boleh nol, dan tepat tiga digit harus genap. Kode dinyatakan valid hanya jika posisi digit genap dan ganjil berselang-seling. Jika semua kode enam digit tanpa pengulangan yang memenuhi syarat dasar (digit pertama bukan nol) dianggap sama mungkin, peluang sebuah kode valid adalah …",
             "options": [
-                "1/24",
-                "1/21",
-                "1/27",
-                "1/36",
-                "1/30"
+            "1/24",
+            "1/21",
+            "1/27",
+            "1/36",
+            "1/30"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Karena terdapat tepat tiga digit genap dan tiga digit ganjil yang harus berselang-seling, hanya ada dua pola paritas: genap–ganjil–genap–ganjil–genap–ganjil atau ganjil–genap–ganjil–genap–ganjil–genap.\n\nUntuk pola yang diawali digit genap, digit pertama memiliki 4 pilihan (2, 4, 6, atau 8). Dua posisi genap berikutnya diisi dengan 2 dari 3 digit genap yang tersisa secara berurutan, yaitu 3P2 = 6 cara. Tiga posisi ganjil diisi dengan 3 dari 5 digit ganjil, yaitu 5P3 = 60 cara. Jumlahnya 4 × 6 × 60 = 1.440 kode.\n\nUntuk pola yang diawali digit ganjil, digit pertama memiliki 5 pilihan. Dua posisi ganjil berikutnya dapat diisi dengan 4P2 = 12 cara, sedangkan tiga posisi genap dapat diisi dengan 5P3 = 60 cara. Digit nol boleh menempati posisi genap karena posisi pertama sudah ditempati digit ganjil. Jumlahnya 5 × 12 × 60 = 3.600 kode.\n\nTotal kode valid = 1.440 + 3.600 = 5.040. Seluruh kode dasar berjumlah 9 × 9P5 = 136.080, karena digit pertama memiliki 9 pilihan dan lima posisi berikutnya diisi tanpa pengulangan dari 9 digit tersisa. Peluangnya adalah 5.040/136.080 = 1/27."
         },
@@ -2028,19 +2046,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah pesanan dapat diselesaikan oleh mesin A dalam 10 jam dan oleh mesin B dalam 15 jam. Kedua mesin bekerja bersama selama tiga jam. Setelah itu, produktivitas mesin B meningkat 50% dari produktivitas semula, sementara mesin A tetap bekerja dengan produktivitas semula. Berapa lama waktu total yang diperlukan untuk menyelesaikan pesanan?",
             "options": [
-                "5 jam",
-                "5,25 jam",
-                "5,5 jam",
-                "5,75 jam",
-                "6 jam"
+            "5 jam",
+            "5,25 jam",
+            "5,5 jam",
+            "5,75 jam",
+            "6 jam"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Anggap seluruh pesanan sebagai 1 pekerjaan. Laju mesin A adalah 1/10 pekerjaan per jam, sedangkan laju awal mesin B adalah 1/15 pekerjaan per jam. Selama tiga jam pertama, keduanya menyelesaikan 3 × (1/10 + 1/15) = 3 × 1/6 = 1/2 pekerjaan.\n\nSetelah perubahan produktivitas, laju mesin B menjadi 150% × 1/15 = 1/10 pekerjaan per jam. Laju gabungan berikutnya adalah 1/10 + 1/10 = 1/5 pekerjaan per jam. Sisa pekerjaan sebesar 1/2 membutuhkan waktu (1/2) ÷ (1/5) = 5/2 = 2,5 jam.\n\nWaktu total = 3 + 2,5 = 5,5 jam. Perubahan produktivitas hanya berlaku setelah tiga jam pertama, sehingga laju baru tidak boleh diterapkan pada seluruh durasi."
         },
@@ -2050,19 +2068,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah indikator risiko dihitung berurutan dengan aturan: setiap suku baru sama dengan dua kali suku sebelumnya dikurangi suku sebelum sebelumnya, lalu ditambah 3, 5, 7, 9, dan seterusnya. Jika dua suku pertama adalah 4 dan 9, nilai suku keenam adalah …",
             "options": [
-                "77",
-                "83",
-                "81",
-                "79",
-                "75"
+            "77",
+            "83",
+            "81",
+            "79",
+            "75"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Setiap suku baru dibentuk dari dua suku sebelumnya dengan aturan aₙ = 2aₙ₋₁ − aₙ₋₂ + (2n−3), untuk n mulai dari 3. Tambahan bilangan ganjilnya berurutan 3, 5, 7, 9.\n\nDengan a₁ = 4 dan a₂ = 9:\na₃ = 2(9) − 4 + 3 = 17.\na₄ = 2(17) − 9 + 5 = 30.\na₅ = 2(30) − 17 + 7 = 50.\na₆ = 2(50) − 30 + 9 = 79.\n\nJadi, suku keenam bernilai 79. Kunci pola ini adalah penggunaan dua suku sebelumnya sekaligus dan penambahan bilangan ganjil yang terus meningkat; pola tidak cukup ditentukan hanya dari selisih antar-suku."
         },
@@ -2072,351 +2090,351 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah bengkel memproduksi dua jenis komponen, A dan B. Setiap A memerlukan 2 jam mesin dan 1 unit bahan; setiap B memerlukan 1 jam mesin dan 2 unit bahan. Persediaan maksimum adalah 100 jam mesin dan 80 unit bahan. Laba per unit A Rp40 ribu dan B Rp50 ribu. Dengan asumsi jumlah produksi dapat berupa bilangan real nonnegatif, laba maksimum adalah …",
             "options": [
-                "Rp2.400 ribu",
-                "Rp2.500 ribu",
-                "Rp2.800 ribu",
-                "Rp2.700 ribu",
-                "Rp2.600 ribu"
+            "Rp2.400 ribu",
+            "Rp2.500 ribu",
+            "Rp2.800 ribu",
+            "Rp2.700 ribu",
+            "Rp2.600 ribu"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Misalkan A dan B menyatakan jumlah komponen yang diproduksi. Fungsi laba yang akan dimaksimumkan adalah L = 40A + 50B (dalam ribuan rupiah), dengan kendala 2A + B ≤ 100, A + 2B ≤ 80, A ≥ 0, dan B ≥ 0.\n\nTitik potong kedua batas sumber daya diperoleh dari sistem 2A + B = 100 dan A + 2B = 80. Dari persamaan pertama, B = 100 − 2A. Substitusi ke persamaan kedua menghasilkan A + 2(100 − 2A) = 80, sehingga A = 40 dan B = 20.\n\nPeriksa nilai laba pada seluruh titik pojok daerah layak: (0,0) menghasilkan 0; (50,0) menghasilkan 2.000; (0,40) menghasilkan 2.000; dan (40,20) menghasilkan 40(40) + 50(20) = 2.600. Nilai terbesar adalah 2.600 ribu rupiah atau Rp2.600.000. Karena fungsi tujuan linear dan daerah layak dibatasi oleh garis-garis tersebut, nilai maksimum terjadi pada salah satu titik pojok."
         },
         {
             "uid": "TIU-REBUILD-026",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"41.0,8.0 62.7,45.5 19.3,45.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"47.5,8.9 65.1,39.5 34.5,57.1 16.9,26.5\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"33\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"53.5,11.3 65.5,38.2 43.6,57.9 18.2,43.2 24.3,14.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"60\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"58.7,15.3 65.1,39.5 47.5,57.1 23.3,50.7 16.9,26.5 34.5,8.9\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"16\" cy=\"33\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 62.7,45.5 41.0,58.0 19.3,45.5 19.3,20.5 41.0,8.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"58.7,15.3 65.8,35.8 54.3,54.2 32.7,56.6 17.4,41.3 19.8,19.7 38.2,8.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"33\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 62.7,45.5 41.0,58.0 19.3,45.5 19.3,20.5 41.0,8.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"58.7,15.3 65.8,35.8 54.3,54.2 32.7,56.6 17.4,41.3 19.8,19.7 38.2,8.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"41\" cy=\"8\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"62.7,20.5 64.3,42.1 48.4,56.9 26.9,53.7 16.1,34.9 24.0,14.7 44.7,8.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"33\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Ada empat atribut yang perlu dilacak. Pertama, jumlah sisi bangun luar bertambah satu pada setiap tahap: segitiga, segi empat, segi lima, lalu segi enam. Tahap berikutnya harus berupa segi tujuh. Kedua, orientasi bangun berputar 15° searah jarum jam pada setiap perpindahan. Ketiga, isian berganti kosong dan biru, sehingga setelah tahap keempat yang berwarna, tahap berikutnya kembali kosong. Keempat, titik penanda bergerak atas, kanan, bawah, kiri, lalu kembali ke atas.\n\nKonfigurasi yang memenuhi keempat aturan sekaligus adalah segi tujuh tanpa isian dengan titik penanda di bagian atas. Memeriksa jumlah sisi saja belum cukup; orientasi, isian, dan posisi penanda juga harus konsisten."
         },
         {
             "uid": "TIU-REBUILD-027",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"17\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"10\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"39\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"28\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"17\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"39\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"61\" y=\"46\" width=\"17\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Perhatikan sel berwarna pada kisi 3 × 3. Posisi penanda bergerak satu sel setiap tahap mengikuti tepi kisi searah jarum jam: kiri atas, tengah atas, kanan atas, kemudian tengah kanan. Perpindahan berikutnya adalah ke kanan bawah.\n\nJumlah penanda tetap satu dan ukuran kisi tidak berubah. Karena itu, konfigurasi lanjutan harus mempertahankan satu sel berwarna pada posisi kanan bawah, bukan memindahkan penanda ke bagian tengah atau melompati satu sel pada lintasan."
         },
         {
             "uid": "TIU-REBUILD-028",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati perubahan arah panah dan isian lingkaran pada setiap tahap. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(0 41 35)\"><path d=\"M18 35 H64 M52 23 L64 35 L52 47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(45 41 35)\"><path d=\"M18 35 H64 M52 23 L64 35 L52 47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"#2563eb\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(90 41 35)\"><path d=\"M18 35 H64 M52 23 L64 35 L52 47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(135 41 35)\"><path d=\"M18 35 H64 M52 23 L64 35 L52 47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"#2563eb\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(180 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(225 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(180 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#2563eb\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(135 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(90 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(180 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(225 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(180 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#2563eb\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(135 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"rotate(90 56 41)\"><path d=\"M32 41 H80 M67 28 L80 41 L67 54\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><circle cx=\"56\" cy=\"41\" r=\"6\" fill=\"#fff\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Arah panah berputar 45° searah jarum jam pada setiap tahap: 0°, 45°, 90°, dan 135°. Karena itu, arah berikutnya adalah 180° (mengarah ke kiri).\n\nIsian lingkaran pusat mengikuti pola bergantian: kosong, biru, kosong, biru. Tahap berikutnya harus kembali kosong. Kedua perubahan tidak saling menggantikan: jawaban harus menampilkan panah yang mengarah ke kiri sekaligus lingkaran pusat tanpa isian."
         },
         {
             "uid": "TIU-REBUILD-029",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 106 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 106 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 106 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 106 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"23\" width=\"11\" height=\"40\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"20\" width=\"12\" height=\"40\" fill=\"#2563eb\"/><rect x=\"38\" y=\"30\" width=\"12\" height=\"30\" fill=\"#e2e8f0\"/><rect x=\"56\" y=\"40\" width=\"12\" height=\"20\" fill=\"#e2e8f0\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"23\" width=\"11\" height=\"40\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"29\" width=\"11\" height=\"34\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"83\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"47\" width=\"11\" height=\"16\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"32\" y=\"41\" width=\"11\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"49\" y=\"35\" width=\"11\" height=\"28\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"66\" y=\"29\" width=\"11\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"83\" y=\"23\" width=\"11\" height=\"40\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"20\" width=\"12\" height=\"40\" fill=\"#2563eb\"/><rect x=\"38\" y=\"30\" width=\"12\" height=\"30\" fill=\"#e2e8f0\"/><rect x=\"56\" y=\"40\" width=\"12\" height=\"20\" fill=\"#e2e8f0\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Pada setiap tahap, satu batang tambahan berubah menjadi biru. Tahap pertama memiliki satu batang biru, tahap kedua dua, tahap ketiga tiga, dan tahap keempat empat. Dengan demikian, tahap kelima harus menampilkan kelima batang dalam warna biru.\n\nSusunan tinggi batang merupakan atribut tetap: tinggi batang meningkat dari kiri ke kanan. Pola warna tidak mengubah urutan ketinggian tersebut. Konfigurasi yang benar karena itu mempertahankan susunan tinggi semula dan mewarnai seluruh lima batang."
         },
         {
             "uid": "TIU-REBUILD-030",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"17\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"41\" cy=\"35\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"20\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"15\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"41\" cy=\"35\" r=\"5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"53\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Jumlah lingkaran konsentris bertambah satu pada setiap tahap: satu, dua, tiga, lalu empat. Tahap berikutnya harus memuat lima lingkaran konsentris.\n\nSecara terpisah, titik penanda berpindah searah jarum jam melalui empat posisi sudut: kiri atas, kanan atas, kanan bawah, dan kiri bawah. Setelah menempati kiri bawah, titik kembali ke kiri atas. Maka konfigurasi lanjutan harus memiliki lima lingkaran konsentris dengan titik di kiri atas. Kedua pola—jumlah lingkaran dan posisi titik—harus dipenuhi secara bersamaan."
         },
         {
             "uid": "TIU-REBUILD-031",
             "subtest": "TIU",
-            "category": "Figural — Analogi",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:8px\"><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">A</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"76.9,61.9 35.1,61.9 35.1,20.1 76.9,20.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"56\" cy=\"41\" r=\"11\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b\">→</span><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">B</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"65.2,50.2 46.8,50.2 46.8,31.8 65.2,31.8\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 5px\">::</span><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">C</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,9.8 83.1,56.6 28.9,56.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.2 59.6,36.1 69.1,36.8 61.8,42.9 64.1,52.1 56.0,47.0 47.9,52.1 50.2,42.9 42.9,36.8 52.4,36.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><b>Perhatikan hubungan transformasi pada gambar berikut.</b><div style='display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0'><div><svg viewBox='0 0 110 110' width='105' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='80' height='80' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><circle cx='55' cy='55' r='23' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 55 H75' stroke='#111827' stroke-width='3'/><circle cx='55' cy='15' r='5' fill='#111827'/></svg><div style='text-align:center'>Gambar I</div></div><div style='font-size:24px'>→</div><div><svg viewBox='0 0 110 110' width='105' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='40' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><rect x='32' y='32' width='46' height='46' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M55 35 V75' stroke='#111827' stroke-width='3'/><circle cx='95' cy='55' r='5' fill='#111827'/></svg><div style='text-align:center'>Gambar II</div></div><div style='font-size:24px'>::</div><div><svg viewBox='0 0 110 110' width='105' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,40 82,91 28,91 12,40' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 78,55 55,79 32,55' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 75 L75 35' stroke='#111827' stroke-width='3'/><circle cx='15' cy='55' r='5' fill='#111827'/></svg><div style='text-align:center'>Gambar III</div></div><div style='font-size:24px'>→ ?</div></div><div>Pilih gambar yang menunjukkan hasil transformasi yang sama terhadap Gambar III.</div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,9.8 64.1,29.9 85.7,31.3 69.1,45.2 74.4,66.3 56.0,54.8 37.6,66.3 42.9,45.2 26.3,31.3 47.9,29.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.2 67.9,47.9 44.1,47.9\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,9.8 83.1,56.6 28.9,56.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.2 59.6,36.1 69.1,36.8 61.8,42.9 64.1,52.1 56.0,47.0 47.9,52.1 50.2,42.9 42.9,36.8 52.4,36.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,9.8 64.1,29.9 85.7,31.3 69.1,45.2 74.4,66.3 56.0,54.8 37.6,66.3 42.9,45.2 26.3,31.3 47.9,29.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"56\" cy=\"41\" r=\"11\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"76.9,61.9 35.1,61.9 35.1,20.1 76.9,20.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.2 67.9,47.9 44.1,47.9\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,9.8 83.1,56.6 28.9,56.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"65.2,50.2 46.8,50.2 46.8,31.8 65.2,31.8\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>"
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 110 110' width='110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,40 82,91 28,91 12,40' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 78,55 55,79 32,55' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 35 L75 75' stroke='#111827' stroke-width='3'/><circle cx='15' cy='55' r='5' fill='#111827'/></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 110 110' width='110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,55 55,100 12,55' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 78,55 55,79 32,55' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 75 L75 35' stroke='#111827' stroke-width='3'/><circle cx='55' cy='10' r='5' fill='#111827'/></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 110 110' width='110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,55 55,100 12,55' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 76,46 68,72 42,72 34,46' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 35 L75 75' stroke='#111827' stroke-width='3'/><circle cx='55' cy='10' r='5' fill='#111827'/></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 110 110' width='110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,55 55,100 12,55' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 78,55 55,79 32,55' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 75 L75 35' stroke='#111827' stroke-width='3'/><circle cx='95' cy='55' r='5' fill='#111827'/></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 110 110' width='110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,10 98,55 55,100 12,55' fill='#60a5fa' stroke='#1e293b' stroke-width='2'/><polygon points='55,31 78,55 55,79 32,55' fill='#fb923c' stroke='#1e293b' stroke-width='2'/><path d='M35 35 L75 75' stroke='#111827' stroke-width='3'/><circle cx='95' cy='55' r='5' fill='#111827'/></svg></div>"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Hubungan A ke B adalah pertukaran posisi bentuk: bentuk yang semula menjadi bingkai luar berpindah menjadi bentuk di bagian dalam, sedangkan bentuk dalam menjadi bingkai luar. Pada pasangan C, bintang yang semula berada di dalam harus menjadi bentuk luar, sementara segitiga berpindah ke bagian dalam."
+            "explanation": "Transformasi dari Gambar I ke Gambar II memuat tiga aturan. Bentuk luar dan bentuk dalam saling bertukar, sedangkan warna tetap mengikuti perannya: biru untuk bentuk luar dan jingga untuk bentuk dalam. Garis internal berputar 90° searah jarum jam, dan penanda hitam berpindah satu posisi searah jarum jam pada keliling bangun. Pada Gambar III, bentuk luar pentagon dan bentuk dalam belah ketupat bertukar posisi, sehingga hasilnya adalah belah ketupat biru di luar dan pentagon jingga di dalam. Garis diagonal yang semula miring dari kiri bawah ke kanan atas berubah menjadi diagonal dari kiri atas ke kanan bawah. Penanda yang semula berada di kiri berpindah ke atas. Semua perubahan tersebut harus terjadi secara bersamaan."
         },
         {
             "uid": "TIU-REBUILD-032",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><b>Perhatikan matriks figural berikut.</b><div style='display:flex;justify-content:center;margin:12px 0'><svg viewBox='0 0 330 330' width='min(100%,330px)' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='320' height='320' fill='white' stroke='#334155' stroke-width='2'/><path d='M111 5 V325 M218 5 V325 M5 111 H325 M5 218 H325' stroke='#64748b' stroke-width='2'/><g font-size='31' text-anchor='middle' dominant-baseline='middle' fill='#0f172a'><text x='58' y='40'>○</text><text x='58' y='65' font-size='17'>○</text><text x='164' y='40'>△</text><text x='164' y='65' font-size='17'>○</text><text x='270' y='40'>□</text><text x='270' y='65' font-size='17'>○</text><text x='58' y='147'>○</text><text x='58' y='173' font-size='17'>△</text><text x='164' y='147'>△</text><text x='164' y='173' font-size='17'>△</text><text x='270' y='147'>□</text><text x='270' y='173' font-size='17'>△</text><text x='58' y='254'>○</text><text x='58' y='280' font-size='17'>◇</text><text x='164' y='254'>△</text><text x='164' y='280' font-size='17'>◇</text><text x='270' y='254'>?</text></g><g fill='#111827'><circle cx='35' cy='91' r='3'/><circle cx='45' cy='91' r='3'/><circle cx='141' cy='91' r='3'/><circle cx='151' cy='91' r='3'/><circle cx='161' cy='91' r='3'/><circle cx='247' cy='91' r='3'/><circle cx='257' cy='91' r='3'/><circle cx='267' cy='91' r='3'/><circle cx='277' cy='91' r='3'/><circle cx='35' cy='198' r='3'/><circle cx='45' cy='198' r='3'/><circle cx='55' cy='198' r='3'/><circle cx='141' cy='198' r='3'/><circle cx='151' cy='198' r='3'/><circle cx='161' cy='198' r='3'/><circle cx='171' cy='198' r='3'/><circle cx='247' cy='198' r='3'/><circle cx='257' cy='198' r='3'/><circle cx='267' cy='198' r='3'/><circle cx='277' cy='198' r='3'/><circle cx='287' cy='198' r='3'/><circle cx='35' cy='305' r='3'/><circle cx='45' cy='305' r='3'/><circle cx='55' cy='305' r='3'/><circle cx='65' cy='305' r='3'/><circle cx='141' cy='305' r='3'/><circle cx='151' cy='305' r='3'/><circle cx='161' cy='305' r='3'/><circle cx='171' cy='305' r='3'/><circle cx='181' cy='305' r='3'/></g></svg></div><div>Setiap sel dibentuk oleh tiga komponen: bentuk luar, bentuk dalam, dan jumlah titik. Tentukan gambar yang tepat untuk mengisi sel kosong.</div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 41.0 60.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 60.0 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 41.0 10.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L41.0 10.0 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg>"
+            "<svg viewBox='0 0 100 100' width='100%' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='none' stroke='#334155' stroke-width='2'/><text x='50' y='43' text-anchor='middle' font-size='34'>□</text><text x='50' y='65' text-anchor='middle' font-size='19'>◇</text><g fill='#111827'><circle cx='35' cy='80' r='3'/><circle cx='50' cy='80' r='3'/><circle cx='65' cy='80' r='3'/><circle cx='80' cy='80' r='3'/></g></svg>",
+            "<svg viewBox='0 0 100 100' width='100%' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='none' stroke='#334155' stroke-width='2'/><text x='50' y='43' text-anchor='middle' font-size='34'>△</text><text x='50' y='65' text-anchor='middle' font-size='19'>◇</text><g fill='#111827'><circle cx='30' cy='80' r='3'/><circle cx='40' cy='80' r='3'/><circle cx='50' cy='80' r='3'/><circle cx='60' cy='80' r='3'/><circle cx='70' cy='80' r='3'/></g></svg>",
+            "<svg viewBox='0 0 100 100' width='100%' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='none' stroke='#334155' stroke-width='2'/><text x='50' y='43' text-anchor='middle' font-size='34'>□</text><text x='50' y='65' text-anchor='middle' font-size='19'>◇</text><g fill='#111827'><circle cx='30' cy='80' r='3'/><circle cx='40' cy='80' r='3'/><circle cx='50' cy='80' r='3'/><circle cx='60' cy='80' r='3'/><circle cx='70' cy='80' r='3'/></g></svg>",
+            "<svg viewBox='0 0 100 100' width='100%' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='none' stroke='#334155' stroke-width='2'/><text x='50' y='43' text-anchor='middle' font-size='34'>□</text><text x='50' y='65' text-anchor='middle' font-size='19'>△</text><g fill='#111827'><circle cx='30' cy='80' r='3'/><circle cx='40' cy='80' r='3'/><circle cx='50' cy='80' r='3'/><circle cx='60' cy='80' r='3'/><circle cx='70' cy='80' r='3'/></g></svg>",
+            "<svg viewBox='0 0 100 100' width='100%' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='none' stroke='#334155' stroke-width='2'/><text x='50' y='43' text-anchor='middle' font-size='34'>□</text><text x='50' y='65' text-anchor='middle' font-size='19'>◇</text><g fill='#111827'><circle cx='25' cy='80' r='3'/><circle cx='35' cy='80' r='3'/><circle cx='45' cy='80' r='3'/><circle cx='55' cy='80' r='3'/><circle cx='65' cy='80' r='3'/><circle cx='75' cy='80' r='3'/></g></svg>"
             ],
-            "correctIndex": 0,
+            "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah sektor biru bertambah satu pada setiap tahap: 1, 2, 3, lalu 4. Setelah keempat sektor terisi, jumlahnya tetap 4; tidak ada sektor yang kembali kosong. Pola berhenti bertambah karena seluruh posisi yang tersedia sudah terisi.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Matriks memiliki tiga aturan yang bekerja menurut arah berbeda. Bentuk luar berubah mengikuti kolom: lingkaran pada kolom pertama, segitiga pada kolom kedua, dan persegi pada kolom ketiga. Bentuk dalam berubah mengikuti baris: lingkaran pada baris pertama, segitiga pada baris kedua, dan belah ketupat pada baris ketiga. Jumlah titik bertambah satu setiap bergerak ke kanan maupun ke bawah. Dengan pola jumlah titik 2–3–4 pada baris pertama, 3–4–5 pada baris kedua, dan 4–5–6 pada baris ketiga, sel kosong harus memuat enam titik. Jadi, konfigurasi yang tepat adalah persegi sebagai bentuk luar, belah ketupat sebagai bentuk dalam, dan enam titik."
         },
         {
             "uid": "TIU-REBUILD-033",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"27,20 77,40 27,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"92\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"85,20 35,40 85,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"27,20 77,40 27,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"92\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"85,20 35,40 85,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><b>Perhatikan bangun berikut.</b><div style='display:flex;justify-content:center;margin:14px'><svg viewBox='0 0 170 145' width='170' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='30' y='20' width='38' height='38'/><rect x='68' y='20' width='38' height='38'/><rect x='68' y='58' width='38' height='38'/><rect x='68' y='96' width='38' height='38'/></g><circle cx='49' cy='39' r='7' fill='#dc2626'/></svg></div><div>Bangun tersebut diputar 90° searah jarum jam pada bidang datar tanpa dicerminkan. Manakah hasil rotasi yang tepat? Perhatikan juga perpindahan penanda merah.</div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"27,20 77,40 27,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"92\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"85,20 35,40 85,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"27,20 77,40 27,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(15 56 40)\"/><circle cx=\"92\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"85,20 35,40 85,60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(15 56 40)\"/><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"27,20 77,40 27,60\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"3\" transform=\"rotate(0 56 40)\"/><circle cx=\"92\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>"
+            "<svg viewBox='0 0 150 145' width='100%' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='20' y='20' width='38' height='38'/><rect x='58' y='20' width='38' height='38'/><rect x='58' y='58' width='38' height='38'/><rect x='58' y='96' width='38' height='38'/></g><circle cx='39' cy='39' r='7' fill='#dc2626'/></svg>",
+            "<svg viewBox='0 0 150 145' width='100%' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='20' y='20' width='38' height='38'/><rect x='58' y='20' width='38' height='38'/><rect x='58' y='58' width='38' height='38'/><rect x='58' y='96' width='38' height='38'/></g><circle cx='77' cy='39' r='7' fill='#dc2626'/></svg>",
+            "<svg viewBox='0 0 150 145' width='100%' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='20' y='20' width='38' height='38'/><rect x='20' y='58' width='38' height='38'/><rect x='58' y='58' width='38' height='38'/><rect x='96' y='58' width='38' height='38'/></g><circle cx='39' cy='39' r='7' fill='#dc2626'/></svg>",
+            "<svg viewBox='0 0 150 145' width='100%' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='20' y='20' width='38' height='38'/><rect x='20' y='58' width='38' height='38'/><rect x='58' y='58' width='38' height='38'/><rect x='96' y='58' width='38' height='38'/></g><circle cx='39' cy='77' r='7' fill='#dc2626'/></svg>",
+            "<svg viewBox='0 0 150 145' width='100%' xmlns='http://www.w3.org/2000/svg'><g fill='#94a3b8' stroke='#1e293b' stroke-width='2'><rect x='96' y='20' width='38' height='38'/><rect x='96' y='58' width='38' height='38'/><rect x='58' y='58' width='38' height='38'/><rect x='20' y='58' width='38' height='38'/></g><circle cx='115' cy='39' r='7' fill='#dc2626'/></svg>"
             ],
-            "correctIndex": 0,
+            "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Urutan berganti asli–cermin–asli–cermin, sehingga tahap kelima kembali ke bentuk asli. Titik harus berada di sisi yang berlawanan dari ujung runcing. Pengecoh membalik pencerminan, memutar bentuk, atau mengubah isian.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Rotasi 90° searah jarum jam harus diterapkan terhadap seluruh bangun, termasuk penanda merah. Empat kotak yang semula menempati sel kiri atas, kanan atas, kanan tengah, dan kanan bawah berubah menjadi satu kotak di kanan atas serta tiga kotak berjajar pada baris tengah. Penanda yang semula berada di sel kiri atas ikut berpindah ke sel kanan atas. Keterhubungan antarkotak tetap sama dan bangun tidak dicerminkan. Karena itu, konfigurasi yang benar harus menunjukkan susunan tersebut sekaligus posisi penanda di kanan atas."
         },
         {
             "uid": "TIU-REBUILD-034",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/></svg></div><span style=\"font-size:20px;color:#64748b\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><b>Perhatikan jaring-jaring kubus berikut.</b><div style='display:flex;justify-content:center;margin:12px 0'><svg viewBox='0 0 240 300' width='220' xmlns='http://www.w3.org/2000/svg'><g fill='#f8fafc' stroke='#334155' stroke-width='2'><rect x='88' y='16' width='64' height='64'/><rect x='88' y='80' width='64' height='64'/><rect x='24' y='80' width='64' height='64'/><rect x='152' y='80' width='64' height='64'/><rect x='88' y='144' width='64' height='64'/><rect x='88' y='208' width='64' height='64'/></g><g font-size='34' text-anchor='middle' dominant-baseline='middle' fill='#0f172a'><text x='120' y='48'>△</text><text x='120' y='112'>○</text><text x='56' y='112'>★</text><text x='184' y='112'>◇</text><text x='120' y='176'>□</text><text x='120' y='240'>⬟</text></g></svg></div><div>Jaring-jaring tersebut dilipat menjadi kubus. Setiap gambar opsi memperlihatkan tiga sisi yang bertemu pada satu sudut kubus. <b>Manakah konfigurasi yang tidak mungkin terbentuk?</b></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"2\" y1=\"41\" x2=\"80\" y2=\"41\" stroke=\"#334155\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"24\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"14\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"34\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"41\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"47\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"67\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/><circle cx=\"52\" cy=\"57\" r=\"2.7\" fill=\"#0f172a\"/></svg>"
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 180 165' width='100%' xmlns='http://www.w3.org/2000/svg'><g stroke='#334155' stroke-width='2' stroke-linejoin='round'><polygon points='90,12 150,43 90,74 30,43' fill='#e2e8f0'/><polygon points='30,43 90,74 90,145 30,114' fill='#f8fafc'/><polygon points='90,74 150,43 150,114 90,145' fill='#cbd5e1'/></g><g fill='#0f172a' font-size='27' text-anchor='middle' dominant-baseline='middle'><text x='90' y='44'>○</text><text x='60' y='106'>△</text><text x='120' y='106'>★</text></g></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 180 165' width='100%' xmlns='http://www.w3.org/2000/svg'><g stroke='#334155' stroke-width='2' stroke-linejoin='round'><polygon points='90,12 150,43 90,74 30,43' fill='#e2e8f0'/><polygon points='30,43 90,74 90,145 30,114' fill='#f8fafc'/><polygon points='90,74 150,43 150,114 90,145' fill='#cbd5e1'/></g><g fill='#0f172a' font-size='27' text-anchor='middle' dominant-baseline='middle'><text x='90' y='44'>⬟</text><text x='60' y='106'>△</text><text x='120' y='106'>◇</text></g></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 180 165' width='100%' xmlns='http://www.w3.org/2000/svg'><g stroke='#334155' stroke-width='2' stroke-linejoin='round'><polygon points='90,12 150,43 90,74 30,43' fill='#e2e8f0'/><polygon points='30,43 90,74 90,145 30,114' fill='#f8fafc'/><polygon points='90,74 150,43 150,114 90,145' fill='#cbd5e1'/></g><g fill='#0f172a' font-size='27' text-anchor='middle' dominant-baseline='middle'><text x='90' y='44'>○</text><text x='60' y='106'>□</text><text x='120' y='106'>◇</text></g></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 180 165' width='100%' xmlns='http://www.w3.org/2000/svg'><g stroke='#334155' stroke-width='2' stroke-linejoin='round'><polygon points='90,12 150,43 90,74 30,43' fill='#e2e8f0'/><polygon points='30,43 90,74 90,145 30,114' fill='#f8fafc'/><polygon points='90,74 150,43 150,114 90,145' fill='#cbd5e1'/></g><g fill='#0f172a' font-size='27' text-anchor='middle' dominant-baseline='middle'><text x='90' y='44'>★</text><text x='60' y='106'>□</text><text x='120' y='106'>⬟</text></g></svg></div>",
+            "<div style='display:flex;justify-content:center'><svg viewBox='0 0 180 165' width='100%' xmlns='http://www.w3.org/2000/svg'><g stroke='#334155' stroke-width='2' stroke-linejoin='round'><polygon points='90,12 150,43 90,74 30,43' fill='#e2e8f0'/><polygon points='30,43 90,74 90,145 30,114' fill='#f8fafc'/><polygon points='90,74 150,43 150,114 90,145' fill='#cbd5e1'/></g><g fill='#0f172a' font-size='27' text-anchor='middle' dominant-baseline='middle'><text x='90' y='44'>○</text><text x='60' y='106'>⬟</text><text x='120' y='106'>◇</text></g></svg></div>"
             ],
-            "correctIndex": 0,
+            "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pada setiap panel, jumlah titik di bagian atas bertambah satu: 1, 2, 3, 4, sehingga tahap berikutnya memuat 5 titik. Jumlah titik di bagian bawah bertambah dua: 1, 3, 5, 7, sehingga tahap berikutnya memuat 9 titik. Kedua pola harus dipenuhi bersamaan; konfigurasi berikutnya adalah pasangan 5 titik di atas dan 9 titik di bawah."
+            "explanation": "Tentukan dahulu sisi-sisi yang saling berhadapan ketika jaring-jaring dilipat. Lingkaran berhadapan dengan segilima, segitiga berhadapan dengan persegi, sedangkan bintang berhadapan dengan belah ketupat. Tiga sisi yang terlihat pada satu sudut kubus harus berasal dari tiga pasangan sisi yang berbeda. Konfigurasi yang mempertemukan lingkaran dan segilima sebagai dua sisi yang bertetangga tidak mungkin terbentuk karena keduanya justru saling berhadapan. Pemeriksaan ini harus dilakukan terhadap hubungan antarsisi, bukan hanya kemiripan bentuk gambar kubus."
         },
         {
             "uid": "TIU-REBUILD-035",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:8px\">Perhatikan perubahan pada setiap rangkaian gambar. Tentukan konfigurasi yang melanjutkan seluruh pola secara bersamaan.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px\"><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"78\" height=\"78\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"41\" y1=\"55\" x2=\"69\" y2=\"55\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"12\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg></div><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"78\" height=\"78\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"45.1\" y1=\"45.1\" x2=\"64.9\" y2=\"64.9\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" transform=\"rotate(90 55 55)\"/><circle cx=\"85.4\" cy=\"24.6\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg></div><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"78\" height=\"78\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"55\" y1=\"41\" x2=\"55\" y2=\"69\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" transform=\"rotate(180 55 55)\"/><circle cx=\"98\" cy=\"55\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg></div><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"78\" height=\"78\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"64.9\" y1=\"45.1\" x2=\"45.1\" y2=\"64.9\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" transform=\"rotate(270 55 55)\"/><circle cx=\"85.4\" cy=\"85.4\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg></div><div style=\"font-size:21px;color:#64748b;margin:0 4px\">→ ?</div></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"white\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"white\" stroke=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41 35 L66.0 35.0 A25 25 0 0 1 53.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 56.7 A25 25 0 0 1 28.5 56.7 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 56.7 A25 25 0 0 1 16.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L16.0 35.0 A25 25 0 0 1 28.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L28.5 13.3 A25 25 0 0 1 53.5 13.3 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><path d=\"M41 35 L53.5 13.3 A25 25 0 0 1 66.0 35.0 Z\" fill=\"#93c5fd\" stroke=\"#2563eb\"/><circle cx=\"66\" cy=\"52\" r=\"4\" fill=\"#ef4444\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56 13 V67 M29 40 H83\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>"
+            "<svg width=\"100\" height=\"100\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"41\" y1=\"55\" x2=\"69\" y2=\"55\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"12\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"100\" height=\"100\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"55\" y1=\"41\" x2=\"55\" y2=\"69\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"98\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"100\" height=\"100\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"41\" y1=\"55\" x2=\"69\" y2=\"55\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"98\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"100\" height=\"100\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"41\" y1=\"55\" x2=\"69\" y2=\"55\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" transform=\"rotate(90 55 55)\"/><circle cx=\"55\" cy=\"98\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>",
+            "<svg width=\"100\" height=\"100\" viewBox=\"0 0 110 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"106\" height=\"106\" rx=\"8\" fill=\"white\" stroke=\"#cbd5e1\"/><line x1=\"41\" y1=\"55\" x2=\"69\" y2=\"55\" stroke=\"#ea580c\" stroke-width=\"3\"/><polygon points=\"55,29 72,49 62,49 62,73 48,73 48,49 38,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"98\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"55\" cy=\"55\" r=\"5\" fill=\"#93c5fd\" stroke=\"#2563eb\" stroke-width=\"2\"/></svg>"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah sektor berarsir mengikuti 0, 2, 4, 6, lalu tetap 6 karena seluruh sektor telah terisi. Tahap lanjutan mempertahankan enam sektor berarsir; pola tidak kembali mengosongkan sektor yang telah terisi.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Terdapat empat perubahan yang berlangsung secara bersamaan. Pertama, panah besar berputar 90 derajat searah jarum jam pada setiap tahap: atas, kanan, bawah, lalu kiri. Setelah itu, orientasinya kembali mengarah ke atas. Kedua, garis di pusat berputar 45 derajat searah jarum jam: horizontal, diagonal, vertikal, diagonal berlawanan, lalu kembali horizontal. Ketiga, titik penanda bergerak 45 derajat searah jarum jam pada lintasan melingkar. Setelah berada di atas, kanan atas, kanan, dan kanan bawah, titik berikutnya berada di bawah. Keempat, lingkaran pusat bergantian antara kosong dan berwarna biru. Karena tahap keempat berwarna biru, tahap kelima harus kembali kosong. Konfigurasi yang tepat harus memenuhi keempat transformasi tersebut secara serentak, bukan hanya salah satunya."
         },
         {
             "uid": "TIU-HC2-001",
             "subtest": "TIU",
             "category": "Verbal — Silogisme",
-            "question": "Premis: Semua auditor yang independen wajib mengungkap konflik kepentingan. Sebagian pemeriksa adalah auditor independen. Tidak ada pegawai kontrak yang berwenang mengesahkan laporan final. Kesimpulan yang pasti benar adalah …",
+            "question": "Ketentuan suatu pemeriksaan menyatakan: (1) Setiap anggota tim audit khusus telah menandatangani deklarasi independensi. (2) Setiap anggota tim audit khusus memiliki sertifikasi keamanan aktif. (3) Seseorang hanya dapat mengakses bukti terbatas apabila telah menandatangani deklarasi independensi dan memiliki sertifikasi keamanan aktif. (4) Tidak ada pegawai kontrak yang memiliki sertifikasi keamanan aktif. Diketahui sebagian pemeriksa pengadaan merupakan anggota tim audit khusus. Kesimpulan yang pasti benar adalah ...",
             "options": [
-                "Sebagian pemeriksa wajib mengungkap konflik kepentingan.",
-                "Semua pemeriksa yang merupakan auditor independen wajib mengesahkan laporan final.",
-                "Semua pegawai kontrak tidak termasuk kelompok pemeriksa.",
-                "Tidak ada auditor independen yang berstatus pegawai kontrak.",
-                "Sebagian pemeriksa berstatus pegawai kontrak."
+            "Seluruh pemeriksa pengadaan memiliki sertifikasi keamanan aktif dan dapat mengakses bukti terbatas.",
+            "Sebagian pemeriksa pengadaan bukan pegawai kontrak dan dapat mengakses bukti terbatas.",
+            "Tidak ada pemeriksa pengadaan yang berstatus pegawai kontrak.",
+            "Sebagian pegawai kontrak merupakan anggota tim audit khusus.",
+            "Setiap orang yang dapat mengakses bukti terbatas pasti merupakan anggota tim audit khusus."
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Sebagian pemeriksa termasuk auditor independen. Semua auditor independen wajib mengungkap konflik kepentingan. Karena anggota kelompok yang disebut sebagian itu pasti termasuk auditor independen, mereka juga wajib mengungkap konflik kepentingan. Kesimpulan hanya berlaku bagi sebagian pemeriksa tersebut, bukan seluruh pemeriksa."
+            "explanation": "Sebagian pemeriksa pengadaan diketahui merupakan anggota tim audit khusus. Setiap anggota tim tersebut telah menandatangani deklarasi independensi dan memiliki sertifikasi keamanan aktif. Berdasarkan ketentuan akses, mereka dapat mengakses bukti terbatas. Karena tidak ada pegawai kontrak yang memiliki sertifikasi keamanan aktif, anggota tim audit khusus tersebut juga tidak mungkin berstatus pegawai kontrak. Dengan demikian, sebagian pemeriksa pengadaan dapat mengakses bukti terbatas dan bukan pegawai kontrak. Kesimpulan tidak dapat diperluas menjadi seluruh pemeriksa pengadaan."
         },
         {
             "uid": "TIU-HC2-002",
             "subtest": "TIU",
             "category": "Verbal — Penalaran Induktif",
-            "question": "Instansi A menyatakan kebijakan kerja hibrida meningkatkan produktivitas karena jumlah berkas selesai naik 18 persen setelah kebijakan diterapkan. Selama periode yang sama, jumlah pegawai juga bertambah 20 persen dan jenis berkas menjadi lebih sederhana. Informasi yang paling melemahkan klaim kausal tersebut adalah …",
+            "question": "Sebuah instansi menyimpulkan bahwa kebijakan kerja hibrida mempercepat pelayanan karena median waktu penyelesaian berkas pada empat kantor percontohan turun 22%. Namun, selama periode yang sama, seluruh kantor juga menerapkan sistem antrean digital baru. Kantor nonpercontohan yang menggunakan sistem antrean digital tetapi tidak menerapkan kerja hibrida turut mengalami penurunan median waktu penyelesaian. Informasi tambahan yang paling kuat untuk menguji apakah kerja hibrida memberikan pengaruh tersendiri adalah ...",
             "options": [
-                "Sebagian pegawai memakai perangkat pribadi untuk menyelesaikan pekerjaan dari luar kantor.",
-                "Kenaikan keluaran tidak dinormalisasi terhadap jumlah pegawai dan kompleksitas berkas.",
-                "Pegawai menilai fleksibilitas kerja membantu mereka mengatur waktu penyelesaian tugas.",
-                "Pimpinan melakukan evaluasi berkala terhadap pelaksanaan kebijakan kerja hibrida.",
-                "Kebijakan kerja hibrida diberlakukan pada seluruh unit dalam periode yang sama."
+            "Persentase pegawai kantor percontohan yang menyatakan lebih nyaman bekerja dari rumah dibandingkan bekerja di kantor.",
+            "Perbandingan perubahan waktu penyelesaian pada kantor percontohan dan nonpercontohan yang memiliki karakteristik beban, jenis berkas, serta kondisi awal pelayanan sebanding.",
+            "Jumlah pegawai yang mengikuti sosialisasi sistem antrean digital sebelum kebijakan kerja hibrida diterapkan.",
+            "Perbedaan jumlah berkas yang diselesaikan setiap kantor selama bulan pertama penerapan sistem antrean digital.",
+            "Penilaian pimpinan terhadap kemudahan koordinasi pegawai setelah kebijakan kerja hibrida diberlakukan."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Keluaran naik 18%, tetapi jumlah pegawai juga naik 20% dan komposisi kompleksitas berkas berubah. Kenaikan jumlah berkas selesai tidak dengan sendirinya menunjukkan produktivitas per pegawai meningkat. Perbandingan perlu dinormalisasi terhadap jumlah tenaga kerja dan tingkat kesulitan pekerjaan; tanpa itu, perubahan keluaran total belum dapat dipakai sebagai bukti peningkatan produktivitas."
+            "explanation": "Penurunan waktu pelayanan terjadi bersamaan dengan penerapan sistem antrean digital, sehingga perubahan tersebut tidak dapat langsung dikaitkan dengan kerja hibrida. Fakta bahwa kantor nonpercontohan juga mengalami penurunan menunjukkan adanya kemungkinan pengaruh faktor bersama. Perbandingan antarkantor yang memiliki karakteristik awal, jenis berkas, dan beban kerja sebanding dapat membantu mengisolasi pengaruh tambahan kebijakan kerja hibrida. Data kenyamanan pegawai atau penilaian pimpinan tidak cukup untuk membuktikan pengaruh kausal terhadap waktu pelayanan."
         },
         {
             "uid": "TIU-HC2-003",
             "subtest": "TIU",
             "category": "Verbal — Silogisme",
-            "question": "Diketahui: (1) Jika sistem tervalidasi, laporan diterbitkan. (2) Jika laporan diterbitkan, pimpinan menerima notifikasi. (3) Pimpinan tidak menerima notifikasi. Dengan menganggap seluruh premis berlaku tanpa pengecualian, kesimpulan yang pasti benar adalah …",
+            "question": "Sebuah sistem pemeriksaan dokumen memiliki ketentuan berikut: (1) Jika pemeriksaan integritas dinyatakan lolos, sistem akan menggunakan jalur otomatis atau jalur manual. (2) Jika jalur otomatis digunakan, catatan audit permanen akan terbentuk. (3) Jika jalur manual digunakan, dua tanda tangan pejabat berwenang harus tercatat. (4) Dalam suatu pemeriksaan, catatan audit permanen tidak terbentuk dan jumlah tanda tangan pejabat berwenang yang tercatat kurang dari dua. Kesimpulan yang pasti benar adalah ...",
             "options": [
-                "Laporan tidak diterbitkan dan sistem tidak tervalidasi.",
-                "Laporan tidak diterbitkan, tetapi sistem mungkin tetap tervalidasi karena penerbitan bergantung pada keputusan lain.",
-                "Sistem tervalidasi, tetapi laporan tidak diterbitkan karena notifikasi tidak diterima.",
-                "Laporan diterbitkan, tetapi notifikasi gagal diterima oleh pimpinan.",
-                "Sistem tidak tervalidasi, tetapi laporan tetap diterbitkan melalui prosedur alternatif."
+            "Pemeriksaan integritas tidak dinyatakan lolos.",
+            "Jalur otomatis digunakan, tetapi pencatatan audit mengalami gangguan.",
+            "Jalur manual digunakan dengan persetujuan lisan pejabat berwenang.",
+            "Pemeriksaan integritas dinyatakan lolos, tetapi kedua jalur tidak dijalankan.",
+            "Sistem pasti mengalami kegagalan perangkat keras sebelum pemeriksaan selesai."
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Dari premis kedua, penerbitan laporan selalu diikuti notifikasi kepada pimpinan. Karena notifikasi tidak diterima, laporan tidak diterbitkan (modus tollens). Premis pertama menyatakan bahwa sistem tervalidasi selalu berujung pada penerbitan laporan. Karena laporan tidak diterbitkan, sistem juga tidak tervalidasi. Kesimpulan ini mengikuti dua rantai implikasi secara berurutan; kata “dapat” atau kemungkinan prosedur alternatif tidak boleh ditambahkan karena tidak tercantum dalam premis."
+            "explanation": "Apabila pemeriksaan integritas lolos, sistem harus menggunakan salah satu dari dua jalur. Jalur otomatis selalu menghasilkan catatan audit permanen, sedangkan jalur manual selalu menghasilkan dua tanda tangan pejabat berwenang. Fakta menunjukkan tidak ada catatan audit permanen dan jumlah tanda tangan kurang dari dua. Dengan demikian, tidak satu pun jalur memenuhi kondisi yang diwajibkan. Karena kedua jalur merupakan konsekuensi dari pemeriksaan integritas yang lolos, pemeriksaan tersebut tidak mungkin dinyatakan lolos. Tidak ada dasar untuk menyimpulkan penyebab teknis kegagalan."
         },
         {
             "uid": "TIU-HC2-004",
             "subtest": "TIU",
             "category": "Verbal — Analitis",
-            "question": "“Penerapan tanda tangan digital mempercepat pengesahan dokumen. Namun, manfaat tersebut hanya tercapai jika identitas penanda tangan diverifikasi dan arsip dapat ditelusuri. Tanpa tata kelola, digitalisasi justru mempercepat penyebaran dokumen yang keliru.” Inferensi paling kuat adalah …",
+            "question": "Sebuah pedoman digitalisasi menyatakan bahwa tanda tangan digital dapat mempercepat pengesahan dokumen. Manfaat percepatan tersebut baru dapat dinilai apabila identitas penanda tangan diverifikasi dan arsip dapat ditelusuri. Namun, terpenuhinya kedua pengendalian tersebut belum menjamin keabsahan dokumen apabila kewenangan penanda tangan telah berakhir. Berdasarkan informasi tersebut, kesimpulan yang paling tepat adalah ...",
             "options": [
-                "Kecepatan pengesahan merupakan manfaat yang cukup untuk menyatakan digitalisasi berhasil.",
-                "Kesalahan dokumen setelah digitalisasi lebih mungkin terjadi ketika pengguna belum memahami mekanisme verifikasi yang berlaku.",
-                "Tanda tangan digital lebih tepat digunakan pada dokumen yang proses verifikasinya telah distandarkan.",
-                "Kecepatan pengesahan saja belum cukup; manfaatnya mensyaratkan verifikasi identitas dan keterlacakan arsip.",
-                "Pengurangan arsip fisik dapat menjadi dampak lanjutan apabila verifikasi dan penyimpanan digital telah berjalan stabil."
+            "Keberhasilan digitalisasi dapat dinilai dari kecepatan pengesahan selama seluruh dokumen tersimpan dalam arsip elektronik.",
+            "Verifikasi identitas dan keterlacakan arsip menjamin keabsahan dokumen meskipun kewenangan penanda tangan telah berakhir.",
+            "Keabsahan dokumen digital dapat disimpulkan dari terpenuhinya pengendalian identitas tanpa perlu mempertimbangkan aspek kewenangan.",
+            "Penilaian keberhasilan digitalisasi perlu memisahkan manfaat percepatan yang didukung verifikasi identitas dan keterlacakan arsip dari keabsahan dokumen yang juga bergantung pada kewenangan penanda tangan.",
+            "Berakhirnya kewenangan penanda tangan hanya memengaruhi manfaat operasional digitalisasi dan tidak berkaitan dengan keabsahan dokumen."
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pernyataan bahwa manfaat hanya tercapai jika identitas diverifikasi dan arsip dapat ditelusuri menetapkan dua prasyarat. Kecepatan pengesahan saja tidak cukup untuk menyebut digitalisasi berhasil. Rumusan yang tepat harus mempertahankan arah syarat tersebut: percepatan baru layak dinilai sebagai manfaat apabila verifikasi identitas dan keterlacakan arsip terjaga; kedua prasyarat itu tidak boleh dihilangkan atau dianggap otomatis terpenuhi."
+            "explanation": "Stimulus membedakan dua dimensi penilaian. Manfaat percepatan pengesahan berkaitan dengan verifikasi identitas dan keterlacakan arsip. Sementara itu, keabsahan dokumen juga mensyaratkan bahwa penanda tangan masih memiliki kewenangan. Terpenuhinya pengendalian identitas dan arsip tidak dapat menggantikan persyaratan kewenangan. Karena itu, keberhasilan operasional digitalisasi tidak boleh langsung disamakan dengan keabsahan dokumen. Kesimpulan yang tepat harus mempertahankan pembedaan kedua dimensi tersebut."
         },
         {
             "uid": "TIU-HC2-005",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Komponen berasal dari tiga pemasok: A memasok 50% dengan tingkat cacat 1%, B memasok 30% dengan tingkat cacat 2%, dan C memasok 20% dengan tingkat cacat 5%. Sebuah komponen dipilih secara acak dan diketahui cacat. Peluang komponen tersebut berasal dari pemasok C adalah …",
+            "question": "Komponen berasal dari tiga pemasok: A memasok 50% dengan tingkat cacat 1%, B memasok 30% dengan tingkat cacat 2%, dan C memasok 20% dengan tingkat cacat 5%. Sebuah komponen dipilih secara acak dan diketahui cacat. Peluang komponen tersebut berasal dari pemasok C adalah ...",
             "options": [
-                "20/47",
-                "2/5",
-                "5/17",
-                "5/21",
-                "10/21"
+            "20/47",
+            "2/5",
+            "5/17",
+            "5/21",
+            "10/21"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 10/21\n\nPenyelesaian: Peluang komponen cacat dari A = 0,50×0,01 = 0,005; dari B = 0,30×0,02 = 0,006; dari C = 0,20×0,05 = 0,010. Total peluang cacat = 0,021. Dengan Bayes, peluang berasal dari C jika diketahui cacat = 0,010/0,021 = 10/21."
+            "explanation": "Peluang komponen cacat dari A = 0,50 × 0,01 = 0,005. Dari B = 0,30 × 0,02 = 0,006. Dari C = 0,20 × 0,05 = 0,010. Total peluang komponen cacat adalah 0,021. Dengan teorema Bayes, peluang komponen berasal dari C jika diketahui cacat adalah 0,010/0,021 = 10/21."
         },
         {
             "uid": "TIU-HC2-006",
@@ -2424,131 +2442,131 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Bilangan real x memenuhi persamaan (x+3)/(x−1) + (x−1)/(x+3) = 10/3, dengan x ≠ 1 dan x ≠ −3. Berapakah jumlah kuadrat seluruh nilai x yang memenuhi persamaan tersebut?",
             "options": [
-                "34",
-                "30",
-                "36",
-                "38",
-                "32"
+            "34",
+            "30",
+            "36",
+            "38",
+            "32"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 34\n\nPenyelesaian: Kalikan persamaan dengan (x−1)(x+3): 3[(x+3)²+(x−1)²] = 10(x−1)(x+3). Setelah disederhanakan diperoleh x²+2x−15=0, sehingga x=3 atau x=−5 (keduanya memenuhi syarat domain). Jumlah kuadrat akar = 3²+(−5)² = 34."
+            "explanation": "Kalikan kedua ruas dengan (x−1)(x+3): 3[(x+3)²+(x−1)²] = 10(x−1)(x+3). Setelah dikembangkan dan disederhanakan diperoleh x² + 2x − 15 = 0. Persamaan dapat difaktorkan menjadi (x+5)(x−3) = 0, sehingga x = −5 atau x = 3. Kedua nilai memenuhi syarat domain. Jumlah kuadrat seluruh akar adalah (−5)² + 3² = 25 + 9 = 34."
         },
         {
             "uid": "TIU-HC2-007",
             "subtest": "TIU",
             "category": "Verbal — Penalaran Induktif",
-            "question": "Sebuah laporan menyimpulkan bahwa pelatihan baru meningkatkan produktivitas karena rata-rata keluaran pegawai naik 12% setelah pelatihan. Namun, pada periode yang sama jumlah pegawai berpengalaman yang mengerjakan tugas kompleks meningkat dan volume tugas rutin menurun. Informasi tambahan yang paling kuat untuk menguji klaim sebab-akibat tersebut adalah …",
+            "question": "Sebuah survei terhadap 240 warga menyimpulkan bahwa mayoritas penduduk kota mendukung pembatasan kendaraan pribadi. Sebanyak 78% responden menyatakan setuju. Namun, seluruh responden direkrut dari peserta forum transportasi perkotaan yang diselenggarakan oleh komunitas pendukung pembatasan kendaraan. Evaluasi paling tepat terhadap kesimpulan survei tersebut adalah ...",
             "options": [
-                "Jumlah jam pelatihan yang diberikan kepada setiap pegawai selama periode pengukuran.",
-                "Perbandingan perubahan produktivitas pada kelompok yang mengikuti pelatihan dan kelompok sebanding yang tidak mengikuti pelatihan, dengan jenis tugas dan pengalaman dikendalikan.",
-                "Perbandingan rata-rata keluaran seluruh pegawai pada bulan sebelum dan sesudah pelatihan tanpa pemisahan jenis tugas.",
-                "Jumlah peserta yang menyatakan puas terhadap materi pelatihan dan menganggap metode pengajarannya mudah dipahami.",
-                "Pendapat pimpinan unit mengenai peningkatan semangat kerja setelah pelatihan dilaksanakan."
+            "Kesimpulan dapat diterima karena jumlah responden telah melampaui dua ratus orang.",
+            "Kesimpulan kuat karena persentase responden yang setuju jauh lebih besar daripada yang tidak setuju.",
+            "Kesimpulan belum cukup mewakili penduduk kota karena mekanisme perekrutan responden berpotensi menghasilkan bias seleksi.",
+            "Kesimpulan pasti salah karena peserta forum tidak mungkin mewakili pandangan masyarakat umum.",
+            "Kesimpulan dapat diterima selama seluruh responden memberikan jawaban secara sukarela."
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kenaikan rata-rata keluaran setelah pelatihan belum membuktikan pelatihan sebagai penyebab, karena komposisi pengalaman dan kompleksitas tugas dapat berbeda. Pengujian yang lebih kuat membandingkan perubahan pada kelompok peserta dengan kelompok pembanding yang sebanding, sambil mengendalikan jenis tugas dan pengalaman. Dengan demikian, perbedaan hasil lebih mungkin mencerminkan pengaruh pelatihan daripada perubahan komposisi pekerjaan."
+            "explanation": "Jumlah responden dan tingginya persentase persetujuan tidak otomatis menjamin keterwakilan populasi. Seluruh responden direkrut dari forum yang diselenggarakan komunitas pendukung kebijakan tersebut. Karakteristik peserta forum berpotensi berbeda dari penduduk kota secara keseluruhan, sehingga sampel dapat mengalami bias seleksi. Evaluasi yang tepat bukan menyatakan hasil survei pasti salah, melainkan bahwa generalisasi kepada seluruh penduduk belum cukup didukung tanpa mekanisme pengambilan sampel yang lebih representatif."
         },
         {
             "uid": "TIU-HC2-008",
             "subtest": "TIU",
-            "category": "Verbal — Silogisme",
-            "question": "Jika server utama gagal, sistem berpindah ke server cadangan. Jika server cadangan aktif, transaksi tetap tercatat. Faktanya transaksi tidak tercatat. Kesimpulan logis yang tepat adalah …",
+            "category": "Verbal — Analitis",
+            "question": "Empat dokumen, yaitu P, Q, R, dan S, harus diproses satu kali dalam urutan yang berbeda. Ketentuannya: (1) Dokumen Q harus diproses tepat setelah P. (2) Dokumen R harus diproses sebelum S. (3) Dokumen P tidak boleh menjadi dokumen pertama. (4) Dokumen S tidak boleh menjadi dokumen terakhir. Urutan yang memenuhi seluruh ketentuan adalah ...",
             "options": [
-                "Transaksi pasti gagal diproses karena sistem tidak memiliki mekanisme pencatatan.",
-                "Kita tidak dapat menyimpulkan apa pun mengenai status server cadangan dari fakta tersebut.",
-                "Server cadangan tidak aktif pada kondisi yang menghasilkan fakta tersebut.",
-                "Kegagalan server utama pasti menjadi penyebab transaksi tidak tercatat pada sistem.",
-                "Kapasitas server utama pasti tidak mencukupi ketika transaksi tersebut diproses."
+            "P – Q – R – S",
+            "R – P – Q – S",
+            "R – S – P – Q",
+            "S – R – P – Q",
+            "R – P – S – Q"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Premis kedua menyatakan bahwa aktifnya server cadangan menjamin transaksi tetap tercatat. Fakta bahwa transaksi tidak tercatat meniadakan kondisi server cadangan aktif melalui kontraposisi. Kesimpulan yang dapat ditarik hanya bahwa server cadangan tidak aktif pada keadaan tersebut. Tidak ada dasar untuk menyimpulkan server utama pasti gagal, karena premis pertama hanya menjelaskan akibat jika server utama gagal."
+            "explanation": "Dokumen Q harus tepat setelah P, sehingga keduanya membentuk pasangan berurutan. Karena P tidak boleh menjadi urutan pertama, pasangan tersebut tidak dapat menempati posisi pertama dan kedua. Jika pasangan menempati posisi kedua dan ketiga, posisi pertama dan keempat harus diisi R dan S agar R mendahului S. Namun, S akan menjadi dokumen terakhir, bertentangan dengan ketentuan. Oleh karena itu, pasangan P–Q harus menempati posisi ketiga dan keempat. Dua posisi awal harus diisi R kemudian S, menghasilkan urutan R–S–P–Q. Urutan ini memenuhi seluruh ketentuan."
         },
         {
             "uid": "TIU-HC2-009",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Sebuah kendaraan menempuh perjalanan dengan kecepatan 72 km/jam dan melewati sebuah terowongan dalam 40 detik. Panjang kendaraan 240 meter. Kendaraan tersebut kemudian berpapasan dengan kendaraan lain sepanjang 160 meter yang bergerak berlawanan arah. Jika seluruh proses berpapasan berlangsung 10 detik, berapakah kecepatan kendaraan kedua?",
+            "question": "Sebuah kendaraan sepanjang 240 meter bergerak dengan kecepatan tetap 72 km/jam. Kendaraan melewati sebuah terowongan selama 40 detik, dihitung sejak bagian depannya memasuki mulut terowongan hingga bagian belakangnya sepenuhnya keluar dari ujung terowongan. Selanjutnya, kendaraan tersebut berpapasan dengan kendaraan lain sepanjang 160 meter yang bergerak berlawanan arah. Waktu berpapasan adalah 10 detik, dihitung sejak bagian depan kedua kendaraan bertemu hingga bagian belakang keduanya saling melewati. Berapakah panjang terowongan dan kecepatan kendaraan kedua?",
             "options": [
-                "81 km/jam",
-                "54 km/jam",
-                "63 km/jam",
-                "72 km/jam",
-                "90 km/jam"
+            "560 meter dan 54 km/jam",
+            "560 meter dan 72 km/jam",
+            "800 meter dan 72 km/jam",
+            "560 meter dan 90 km/jam",
+            "800 meter dan 54 km/jam"
             ],
-            "correctIndex": 3,
+            "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 72 km/jam\n\nPenyelesaian: Kecepatan kendaraan pertama 72 km/jam = 20 m/detik. Dalam 40 detik menempuh 800 m; karena panjang kendaraan 240 m, panjang terowongan 560 m. Saat berpapasan, jarak relatif yang ditempuh = 240+160 = 400 m dalam 10 detik, sehingga kecepatan relatif = 40 m/detik. Karena berlawanan arah, kecepatan kendaraan kedua = 40−20 = 20 m/detik = 72 km/jam."
+            "explanation": "Kecepatan kendaraan pertama adalah 72 km/jam atau 20 meter per detik. Selama melewati terowongan, bagian depan kendaraan menempuh jarak sepanjang terowongan ditambah panjang kendaraan. Dengan demikian, panjang terowongan = (20 × 40) − 240 = 560 meter. Ketika berpapasan, kedua kendaraan harus menempuh jarak relatif sebesar jumlah panjang keduanya, yaitu 240 + 160 = 400 meter. Kecepatan relatifnya adalah 400/10 = 40 meter per detik. Karena kedua kendaraan bergerak berlawanan arah, kecepatan kendaraan kedua adalah 40 − 20 = 20 meter per detik atau 72 km/jam. Jadi, panjang terowongan adalah 560 meter dan kecepatan kendaraan kedua adalah 72 km/jam."
         },
         {
             "uid": "TIU-HC2-010",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Sebuah kereta sepanjang 180 m melewati sebuah tiang dalam 12 detik dan melewati sebuah peron dalam 30 detik. Kereta itu kemudian berpapasan dengan kereta lain sepanjang 270 m yang bergerak berlawanan arah; waktu sejak kedua kereta mulai berpapasan hingga seluruhnya terpisah adalah 9 detik. Berapakah kecepatan kereta lain dalam km/jam?",
+            "question": "Tiga mesin A, B, dan C dapat menyelesaikan satu pekerjaan penuh secara mandiri masing-masing dalam 12 jam, 18 jam, dan 24 jam. Ketiganya memiliki laju kerja tetap. Mesin A dan B mulai bekerja secara bersamaan selama 2 jam. Setelah itu, mesin A dihentikan dan mesin C mulai bekerja bersama mesin B selama 3 jam. Selanjutnya, mesin B dihentikan dan mesin C bekerja sendiri hingga pekerjaan selesai. Berapa total waktu yang diperlukan sejak pekerjaan dimulai?",
             "options": [
-                "135 km/jam",
-                "144 km/jam",
-                "108 km/jam",
-                "117 km/jam",
-                "126 km/jam"
+            "14 jam 20 menit",
+            "15 jam",
+            "15 jam 20 menit",
+            "16 jam 20 menit",
+            "17 jam"
             ],
-            "correctIndex": 4,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 126 km/jam\n\nPenyelesaian: Kecepatan kereta pertama = 180/12 = 15 m/detik. Panjang peron = 15×30−180 = 270 m. Saat berpapasan, total panjang yang dilalui relatif = 180+270 = 450 m dalam 9 detik, jadi kecepatan relatif = 50 m/detik. Kereta bergerak berlawanan arah, maka kecepatan kereta kedua = 50−15 = 35 m/detik = 126 km/jam."
+            "explanation": "Laju kerja mesin A adalah 1/12 pekerjaan per jam, mesin B adalah 1/18, dan mesin C adalah 1/24. Selama dua jam pertama, mesin A dan B menyelesaikan 2 × (1/12 + 1/18) = 5/18 pekerjaan. Selama tiga jam berikutnya, mesin B dan C menyelesaikan 3 × (1/18 + 1/24) = 7/24 pekerjaan. Total pekerjaan yang telah selesai adalah 5/18 + 7/24 = 20/72 + 21/72 = 41/72. Sisa pekerjaan adalah 31/72. Mesin C kemudian bekerja sendiri dengan laju 1/24 pekerjaan per jam, sehingga waktu yang diperlukan untuk menyelesaikan sisa pekerjaan adalah (31/72) ÷ (1/24) = 31/3 jam atau 10 jam 20 menit. Total waktu sejak pekerjaan dimulai adalah 2 jam + 3 jam + 10 jam 20 menit = 15 jam 20 menit."
         },
         {
             "uid": "TIU-HC2-011",
             "subtest": "TIU",
             "category": "Verbal — Silogisme",
-            "question": "Pernyataan “Tidak semua usulan yang disetujui telah melalui uji dampak” ekuivalen dengan …",
+            "question": "Standar evaluasi mensyaratkan bahwa setiap laporan yang memperoleh persetujuan akhir harus memenuhi dua ketentuan sekaligus, yaitu validasi data dan pemeriksaan substansi. Dalam audit kepatuhan terhadap standar tersebut, ditemukan bahwa tidak semua laporan yang memperoleh persetujuan akhir telah memenuhi kedua ketentuan. Pernyataan yang ekuivalen dengan temuan audit adalah ...",
             "options": [
-                "Ada usulan yang disetujui tetapi belum melalui uji dampak.",
-                "Sebagian besar usulan yang disetujui belum melalui uji dampak.",
-                "Ada usulan yang telah melalui uji dampak tetapi tidak disetujui.",
-                "Tidak ada usulan yang disetujui melalui uji dampak.",
-                "Usulan yang belum diuji dampak cenderung tidak memperoleh persetujuan."
+            "Setidaknya terdapat satu laporan yang memperoleh persetujuan akhir tetapi tidak memenuhi minimal satu dari kedua ketentuan tersebut.",
+            "Terdapat laporan yang memenuhi kedua ketentuan tetapi tidak memperoleh persetujuan akhir.",
+            "Sebagian besar laporan yang memperoleh persetujuan akhir hanya memenuhi satu ketentuan.",
+            "Tidak ada laporan yang memperoleh persetujuan akhir dengan memenuhi kedua ketentuan.",
+            "Setiap laporan yang tidak memenuhi salah satu ketentuan pasti tidak memperoleh persetujuan akhir."
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Ungkapan 'tidak semua usulan yang disetujui telah melalui uji dampak' menyangkal pernyataan universal. Secara logis, artinya terdapat sekurang-kurangnya satu usulan yang disetujui tetapi tidak melalui uji dampak. Pernyataan itu tidak berarti semua usulan gagal diuji, dan tidak memberi informasi tentang jumlah atau identitas usulan tersebut."
+            "explanation": "Pernyataan bahwa tidak semua laporan yang memperoleh persetujuan akhir memenuhi kedua ketentuan merupakan negasi dari pernyataan universal. Secara logis, negasi tersebut menyatakan adanya sekurang-kurangnya satu laporan yang memperoleh persetujuan akhir tetapi tidak memenuhi gabungan kedua syarat. Kegagalan memenuhi gabungan dua syarat tidak berarti kedua syarat sekaligus gagal dipenuhi; cukup salah satu syarat tidak terpenuhi. Temuan ini juga tidak memberikan informasi mengenai proporsi laporan yang tidak patuh."
         },
         {
             "uid": "TIU-HC2-012",
@@ -2556,43 +2574,43 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Tentukan bilangan bulat positif terkecil yang jika dibagi 5, 7, dan 9 berturut-turut bersisa 2, 4, dan 6, serta habis dibagi 11.",
             "options": [
-                "1.572",
-                "627",
-                "1.257",
-                "312",
-                "942"
+            "1.572",
+            "627",
+            "1.257",
+            "312",
+            "942"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 627\n\nPenyelesaian: Syarat sisa dapat ditulis n+3 habis dibagi 5, 7, dan 9. KPK ketiganya 315, sehingga n=315k−3. Agar habis dibagi 11, nilai k terkecil yang memenuhi adalah k=2; maka n=630−3=627."
+            "explanation": "Kunci: 627.\n\nPenyelesaian: Syarat sisa dapat ditulis n+3 habis dibagi 5, 7, dan 9. KPK ketiganya 315, sehingga n=315k−3. Agar habis dibagi 11, nilai k terkecil yang memenuhi adalah k=2; maka n=630−3=627."
         },
         {
             "uid": "TIU-HC2-013",
             "subtest": "TIU",
             "category": "Verbal — Penalaran Induktif",
-            "question": "Setelah loket tambahan dibuka, waktu tunggu turun. Pada saat yang sama, jumlah pemohon harian juga turun tajam. Klaim bahwa loket tambahan menyebabkan penurunan waktu tunggu paling tepat diuji dengan …",
+            "question": "Sebuah kantor membuka loket tambahan setelah menerima keluhan mengenai waktu tunggu. Pada periode berikutnya, waktu tunggu rata-rata turun 25%. Namun, jumlah pemohon turun 30% dan sebagian permohonan beralih ke layanan daring. Evaluator menemukan dua kantor lain dengan karakteristik pelayanan serupa yang tidak membuka loket tambahan. Ketiganya memiliki data waktu tunggu dan volume pemohon selama enam bulan sebelum dan tiga bulan sesudah kebijakan. Rancangan analisis yang paling kuat untuk mengestimasi kontribusi loket tambahan adalah ...",
             "options": [
-                "Membandingkan waktu tunggu sebelum dan sesudah kebijakan berdasarkan keterangan petugas loket tambahan.",
-                "Membandingkan waktu tunggu setelah kebijakan dengan rata-rata waktu tunggu sebelum kebijakan.",
-                "Membandingkan periode yang sebanding sambil mengendalikan volume pemohon dan faktor lain.",
-                "Membandingkan jumlah loket sebelum dan sesudah kebijakan serta mencatat perubahan waktu tunggu.",
-                "Mengamati waktu tunggu pada beberapa hari setelah kebijakan dan membandingkannya dengan kondisi sebelumnya."
+            "Membandingkan waktu tunggu kantor kebijakan sebelum dan sesudah pembukaan loket, kemudian mengoreksi hasilnya berdasarkan persentase penurunan pemohon.",
+            "Membandingkan rata-rata waktu tunggu ketiga kantor setelah kebijakan, lalu menganggap selisih antarkantor sebagai dampak loket tambahan.",
+            "Mengukur selisih perubahan waktu tunggu kantor kebijakan dan kantor pembanding sebelum serta sesudah kebijakan, dengan menguji kesetaraan tren awal dan memperhitungkan perubahan volume serta peralihan kanal.",
+            "Membandingkan waktu tunggu pada jam sibuk di kantor kebijakan dengan waktu tunggu rata-rata seluruh jam kerja kantor pembanding setelah kebijakan.",
+            "Menghitung perubahan jumlah pemohon per loket pada kantor kebijakan, kemudian menggunakannya sebagai ukuran langsung pengaruh pembukaan loket terhadap waktu tunggu."
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Penurunan waktu tunggu terjadi bersamaan dengan penurunan jumlah pemohon, sehingga kedua perubahan itu belum dapat dipisahkan. Pengujian perlu membandingkan periode atau unit yang sebanding, menyesuaikan volume pemohon, kapasitas petugas, dan perubahan prosedur lain. Jika memungkinkan, gunakan kelompok pembanding agar pengaruh pembukaan loket tambahan dapat diisolasi lebih baik."
+            "explanation": "Rancangan yang paling kuat adalah pendekatan selisih-dalam-selisih. Perubahan waktu tunggu pada kantor yang membuka loket tambahan dibandingkan dengan perubahan pada kantor pembanding, bukan sekadar membandingkan kondisi akhir atau kondisi sebelum dan sesudah. Kesetaraan tren sebelum kebijakan perlu diperiksa untuk menilai kelayakan kelompok pembanding. Perubahan volume pemohon dan peralihan kanal juga perlu diperhitungkan karena keduanya dapat memengaruhi waktu tunggu secara independen. Meskipun demikian, estimasi kausal tetap bergantung pada asumsi bahwa tidak terdapat perubahan lain yang secara berbeda memengaruhi kelompok kebijakan dan pembanding."
         },
         {
             "uid": "TIU-HC2-014",
@@ -2600,43 +2618,43 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Jumlahkan seluruh nilai real x yang memenuhi persamaan (x² − 4x)² − 5(x² − 4x) + 4 = 0.",
             "options": [
-                "7",
-                "9",
-                "6",
-                "8",
-                "10"
+            "7",
+            "9",
+            "6",
+            "8",
+            "10"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 8\n\nPenyelesaian: Misalkan y=x²−4x. Persamaan menjadi y²−5y+4=0, yaitu (y−1)(y−4)=0. Untuk y=1 diperoleh x²−4x−1=0 dengan jumlah akar 4; untuk y=4 diperoleh x²−4x−4=0, juga dengan jumlah akar 4. Jumlah seluruh nilai x dari kedua persamaan =4+4=8."
+            "explanation": "Kunci: 8.\n\nPenyelesaian: Misalkan y=x²−4x. Persamaan menjadi y²−5y+4=0, yaitu (y−1)(y−4)=0. Untuk y=1 diperoleh x²−4x−1=0 dengan jumlah akar 4; untuk y=4 diperoleh x²−4x−4=0, juga dengan jumlah akar 4. Jumlah seluruh nilai x dari kedua persamaan =4+4=8."
         },
         {
             "uid": "TIU-HC2-015",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Sebuah segitiga memiliki panjang sisi 13 cm, 14 cm, dan 15 cm. Sebuah lingkaran dalam menyinggung ketiga sisinya. Tanpa menggunakan rumus khusus yang menghafalkan hasil, jari-jari lingkaran dalam segitiga tersebut adalah …",
+            "question": "Sebuah segitiga memiliki panjang sisi 13 cm, 14 cm, dan 15 cm. Lingkaran dalam segitiga tersebut menyinggung ketiga sisinya. Jika luas segitiga dihitung menggunakan panjang ketiga sisi, jari-jari lingkaran dalamnya adalah ...",
             "options": [
-                "6 cm",
-                "5 cm",
-                "7 cm",
-                "3 cm",
-                "4 cm"
+            "6 cm",
+            "5 cm",
+            "7 cm",
+            "3 cm",
+            "4 cm"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 4 cm.\n\nSemiperimeter 21 cm; Heron memberi luas √(21×8×7×6)=84 cm². Karena luas=r×s, r=84/21=4 cm."
+            "explanation": "Setengah keliling segitiga adalah (13 + 14 + 15)/2 = 21 cm. Dengan rumus Heron, luas segitiga adalah √[21 × (21−13) × (21−14) × (21−15)] = √(21 × 8 × 7 × 6) = 84 cm². Luas segitiga juga sama dengan hasil kali jari-jari lingkaran dalam dan setengah kelilingnya. Jadi, r = 84/21 = 4 cm."
         },
         {
             "uid": "TIU-HC2-016",
@@ -2644,21 +2662,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Dari 120 pegawai, 68 mengikuti pelatihan A, 54 mengikuti pelatihan B, dan 22 mengikuti keduanya. Dari pegawai yang tidak mengikuti A maupun B, 30% merupakan pegawai baru. Berapa pegawai lama yang tidak mengikuti kedua pelatihan?",
             "options": [
-                "14 orang",
-                "16 orang",
-                "20 orang",
-                "18 orang",
-                "12 orang"
+            "14 orang",
+            "16 orang",
+            "20 orang",
+            "18 orang",
+            "12 orang"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Dengan prinsip inklusi–eksklusi, pegawai yang mengikuti sedikitnya satu pelatihan berjumlah 68 + 54 − 22 = 100. Jadi, 120 − 100 = 20 pegawai tidak mengikuti kedua pelatihan. Sebanyak 30% dari kelompok 20 orang itu merupakan pegawai baru, yaitu 6 orang. Pegawai lama yang tidak mengikuti kedua pelatihan berjumlah 20 − 6 = 14 orang. Angka 20 menghitung seluruh nonpeserta tanpa memisahkan status kepegawaian; angka 16, 18, dan 12 muncul bila persentase pegawai baru keliru dianggap masing-masing 20%, 10%, atau 40%."
+            "explanation": "Dengan prinsip inklusi-eksklusi, jumlah pegawai yang mengikuti setidaknya satu pelatihan adalah 68 + 54 − 22 = 100 orang. Dengan demikian, jumlah pegawai yang tidak mengikuti keduanya adalah 120 − 100 = 20 orang. Sebanyak 30% dari 20 orang tersebut merupakan pegawai baru, yaitu 6 orang. Sisanya merupakan pegawai lama, sehingga jumlahnya 20 − 6 = 14 orang."
         },
         {
             "uid": "TIU-HC2-017",
@@ -2666,21 +2684,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah unit mengklasifikasikan hasil layanan menjadi tepat waktu (60%), terlambat (30%), dan batal (10%). Biaya kompensasi per kasus masing-masing Rp0, Rp20.000, dan Rp50.000. Jika diketahui suatu layanan tidak tepat waktu, nilai harapan kompensasi per kasus adalah …",
             "options": [
-                "Rp25.000",
-                "Rp27.500",
-                "Rp32.500",
-                "Rp35.000",
-                "Rp30.000"
+            "Rp25.000",
+            "Rp27.500",
+            "Rp32.500",
+            "Rp35.000",
+            "Rp30.000"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: Rp27.500\n\nPenyelesaian: Kondisi tidak tepat waktu mencakup terlambat dan batal, dengan peluang total 30%+10%=40%. Nilai harapan bersyarat = [(0,30×Rp20.000)+(0,10×Rp50.000)]/0,40 = Rp11.000/0,40 = Rp27.500."
+            "explanation": "Kunci: Rp27.500.\n\nPenyelesaian: Kondisi tidak tepat waktu mencakup terlambat dan batal, dengan peluang total 30%+10%=40%. Nilai harapan bersyarat = [(0,30×Rp20.000)+(0,10×Rp50.000)]/0,40 = Rp11.000/0,40 = Rp27.500."
         },
         {
             "uid": "TIU-HC2-018",
@@ -2688,19 +2706,19 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Premis: Semua temuan audit yang berdampak material harus ditindaklanjuti dengan rencana koreksi. Sebagian temuan pada unit P tidak berdampak material. Tidak ada temuan yang memiliki rencana koreksi boleh ditutup sebelum bukti pelaksanaan diverifikasi. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Tidak ada temuan audit pada unit P yang dapat ditutup.",
-                "Semua temuan audit pada unit P boleh ditutup jika telah dibuat rencana koreksi.",
-                "Setiap temuan berdampak material yang telah memiliki rencana koreksi tetap harus menunggu verifikasi bukti sebelum ditutup.",
-                "Sebagian temuan pada unit P pasti berdampak material dan belum dapat ditutup.",
-                "Sebagian temuan audit pada unit P tidak wajib memiliki rencana koreksi berdasarkan premis yang diberikan."
+            "Tidak ada temuan audit pada unit P yang dapat ditutup.",
+            "Semua temuan audit pada unit P boleh ditutup jika telah dibuat rencana koreksi.",
+            "Setiap temuan berdampak material yang telah memiliki rencana koreksi tetap harus menunggu verifikasi bukti sebelum ditutup.",
+            "Sebagian temuan pada unit P pasti berdampak material dan belum dapat ditutup.",
+            "Sebagian temuan audit pada unit P tidak wajib memiliki rencana koreksi berdasarkan premis yang diberikan."
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Semua temuan yang berdampak material termasuk kelompok yang wajib memiliki rencana koreksi. Premis berikutnya melarang penutupan temuan yang telah memiliki rencana koreksi sebelum bukti pelaksanaan diverifikasi. Karena itu, setiap temuan material tidak boleh ditutup sebelum verifikasi bukti tersebut. Kesimpulan ini tidak menyatakan bahwa verifikasi pasti berhasil, hanya bahwa verifikasi harus mendahului penutupan."
         },
@@ -2708,23 +2726,23 @@ const QUESTION_BANK = {
             "uid": "TIU-HC2-019",
             "subtest": "TIU",
             "category": "Verbal — Silogisme",
-            "question": "Pernyataan “Sebagian pegawai yang mengikuti pelatihan adalah auditor. Semua auditor wajib menandatangani pakta integritas.” Kesimpulan yang pasti benar adalah …",
+            "question": "Dalam suatu program evaluasi, sebagian peserta merupakan petugas verifikasi. Seluruh petugas verifikasi termasuk pegawai tetap. Setiap pegawai tetap yang menangani dokumen rahasia wajib menandatangani pakta integritas. Diketahui bahwa seluruh petugas verifikasi dalam program tersebut menangani dokumen rahasia. Kesimpulan yang pasti benar adalah ...",
             "options": [
-                "Sebagian auditor tidak termasuk pegawai yang mengikuti pelatihan.",
-                "Pegawai yang mengikuti pelatihan hanya berasal dari kalangan auditor.",
-                "Setiap pegawai yang mengikuti pelatihan merupakan auditor.",
-                "Sebagian pegawai yang mengikuti pelatihan wajib menandatangani pakta integritas.",
-                "Semua pegawai yang menandatangani pakta integritas merupakan auditor."
+            "Semua peserta program evaluasi merupakan pegawai tetap yang menandatangani pakta integritas.",
+            "Sebagian peserta program evaluasi merupakan pegawai tetap yang wajib menandatangani pakta integritas.",
+            "Semua pegawai tetap yang menandatangani pakta integritas merupakan petugas verifikasi.",
+            "Sebagian peserta program evaluasi bukan petugas verifikasi karena tidak menangani dokumen rahasia.",
+            "Setiap peserta program evaluasi yang menandatangani pakta integritas pasti menangani dokumen rahasia."
             ],
-            "correctIndex": 3,
+            "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Ada sebagian pegawai yang mengikuti pelatihan dan termasuk auditor. Semua auditor wajib menandatangani pakta integritas. Maka anggota yang berada pada irisan kedua kelompok tersebut juga wajib menandatangani pakta integritas. Kata 'sebagian' harus dipertahankan: premis tidak membuktikan bahwa seluruh peserta pelatihan atau seluruh pegawai adalah auditor."
+            "explanation": "Sebagian peserta merupakan petugas verifikasi. Seluruh petugas verifikasi adalah pegawai tetap, dan seluruh petugas verifikasi menangani dokumen rahasia. Karena pegawai tetap yang menangani dokumen rahasia wajib menandatangani pakta integritas, kelompok petugas verifikasi tersebut juga memiliki kewajiban yang sama. Dengan demikian, sebagian peserta program evaluasi merupakan pegawai tetap yang wajib menandatangani pakta integritas. Premis tidak membuktikan bahwa seluruh peserta memiliki karakteristik tersebut."
         },
         {
             "uid": "TIU-HC2-020",
@@ -2732,19 +2750,19 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Nilai persediaan sebuah unit naik 20% pada kuartal pertama, turun 10% pada kuartal kedua, lalu naik 5% pada kuartal ketiga. Jika nilai awal Rp200 juta, nilai akhirnya adalah …",
             "options": [
-                "Rp226,8 juta",
-                "Rp225 juta",
-                "Rp220 juta",
-                "Rp210 juta",
-                "Rp230 juta"
+            "Rp226,8 juta",
+            "Rp225 juta",
+            "Rp220 juta",
+            "Rp210 juta",
+            "Rp230 juta"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
             "explanation": "Perubahan harus diterapkan secara berurutan pada nilai hasil tahap sebelumnya. Setelah naik 20%, nilai menjadi Rp240 juta; setelah turun 10%, nilainya menjadi Rp216 juta; setelah naik 5%, nilai akhir menjadi Rp226,8 juta. Menjumlahkan persentase perubahan secara langsung akan keliru karena basis perhitungan berubah pada setiap kuartal. Selisih kecil pada hasil akhir biasanya berasal dari mengabaikan urutan, menggunakan basis awal untuk semua persentase, atau melewatkan salah satu tahap."
         },
@@ -2752,331 +2770,331 @@ const QUESTION_BANK = {
             "uid": "TIU-HC2-021",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Sebuah denah menggunakan skala koordinat. Titik A berada di (−2, 3) dan titik B di (4, 11). Jarak lurus A ke B adalah …",
+            "question": "Tanpa menghitung nilai perpangkatan secara langsung, tentukan angka satuan dari hasil 7^2026 + 4^2025.",
             "options": [
-                "10 satuan",
-                "8 satuan",
-                "12 satuan",
-                "√52 satuan",
-                "14 satuan"
+            "1",
+            "3",
+            "5",
+            "7",
+            "9"
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 10 satuan.\n\nΔx=4−(−2)=6 dan Δy=11−3=8. Jarak=√(6²+8²)=√100=10 satuan."
+            "explanation": "Angka satuan perpangkatan 7 membentuk siklus 7, 9, 3, 1 dengan periode 4. Karena 2026 dibagi 4 bersisa 2, angka satuan 7^2026 adalah anggota kedua siklus, yaitu 9.\n\nAngka satuan perpangkatan 4 membentuk siklus 4, 6 dengan periode 2. Karena 2025 merupakan bilangan ganjil, angka satuan 4^2025 adalah 4.\n\nDengan demikian, angka satuan jumlah kedua bilangan adalah angka satuan 9 + 4, yaitu 3. Kuncinya adalah menggunakan periode siklus dan sisa pembagian pangkat, bukan menghitung bilangan berpangkat secara langsung."
         },
         {
             "uid": "TIU-HC2-022",
             "subtest": "TIU",
-            "category": "Verbal — Silogisme",
-            "question": "Pernyataan “Hanya pegawai yang telah mengikuti pelatihan yang boleh mengakses modul lanjutan” setara dengan …",
+            "category": "Numerik",
+            "question": "Perhatikan deret berikut: 2, 6, 15, 31, 56, ... . Setiap suku dibentuk berdasarkan pola perubahan yang teratur. Nilai suku berikutnya adalah ...",
             "options": [
-                "Pegawai yang tidak mengakses modul lanjutan belum mengikuti pelatihan.",
-                "Jika seseorang mengakses modul lanjutan, ia telah mengikuti pelatihan.",
-                "Semua peserta pelatihan dapat mengakses modul lanjutan.",
-                "Modul lanjutan dapat diakses pegawai tanpa pelatihan jika mendapat izin atasan.",
-                "Jika pegawai mengikuti pelatihan, ia memenuhi syarat untuk mengakses modul lanjutan."
+            "90",
+            "91",
+            "92",
+            "94",
+            "96"
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kata 'hanya' menetapkan syarat perlu: seseorang boleh mengakses modul lanjutan hanya apabila ia telah mengikuti pelatihan. Jika akses terjadi, pelatihan harus sudah diikuti. Arah sebaliknya tidak otomatis berlaku; mengikuti pelatihan saja belum membuktikan seseorang pasti memperoleh akses modul lanjutan."
+            "explanation": "Selisih antarsuku berturut-turut adalah 4, 9, 16, dan 25. Selisih tersebut merupakan bilangan kuadrat: 2², 3², 4², dan 5².\n\nKarena pola selisih meningkat mengikuti kuadrat bilangan berurutan, selisih berikutnya adalah 6² = 36. Maka suku selanjutnya adalah 56 + 36 = 92.\n\nPola harus diperiksa pada lapisan selisih, bukan hanya dengan membandingkan suku secara langsung."
         },
         {
             "uid": "TIU-HC2-023",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Dua garis pada bidang koordinat memiliki persamaan y = 2x + 1 dan y = −x + 7. Kedua garis tersebut bersama sumbu-X membatasi sebuah segitiga. Berapakah luas segitiga itu dalam satuan luas?",
+            "question": "Sebuah tabel dibentuk menggunakan tiga kolom numerik. Untuk setiap baris, nilai kolom A diperoleh dari kuadrat nomor baris ditambah 1, sedangkan nilai kolom B diperoleh dari dua kali nomor baris ditambah 3. Kolom C memiliki hubungan tetap dengan kedua kolom tersebut.\n\n| Nomor baris (n) | A | B | C |\n|---|---:|---:|---:|\n| 1 | 2 | 5 | 9 |\n| 2 | 5 | 7 | 33 |\n| 3 | 10 | 9 | 87 |\n| 4 | 17 | 11 | ? |\n\nJika pola hubungan kolom C tetap berlaku, nilai yang harus mengisi sel kosong adalah ...",
             "options": [
-                "15 satuan luas",
-                "20 satuan luas",
-                "18,75 satuan luas",
-                "17,5 satuan luas",
-                "22,5 satuan luas"
+            "171",
+            "177",
+            "183",
+            "189",
+            "195"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 18,75 satuan luas.\n\nTitik potong sumbu-X adalah −0,5 dan 7; titik potong kedua garis (2,5). Alas=7,5 dan tinggi=5, sehingga luas=½×7,5×5=18,75."
+            "explanation": "Hubungan kolom C dapat diperoleh dengan mengalikan nilai kolom A dan B, kemudian mengurangi nomor baris.\n\nPola tersebut berlaku pada seluruh baris yang tersedia:\n- Baris pertama: (2 × 5) − 1 = 9.\n- Baris kedua: (5 × 7) − 2 = 33.\n- Baris ketiga: (10 × 9) − 3 = 87.\n\nDengan pola yang sama, nilai pada baris keempat adalah (17 × 11) − 4 = 187 − 4 = 183.\n\nJadi, nilai yang mengisi sel kosong adalah 183."
         },
         {
             "uid": "TIU-HC2-024",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Nilai ujian dua kelompok digabungkan untuk menentukan median. Kelompok I terdiri atas 9 peserta: 2 peserta memperoleh nilai 50, 3 peserta nilai 60, dan 4 peserta nilai 70. Kelompok II terdiri atas 11 peserta: 2 peserta memperoleh nilai 60, 5 peserta nilai 70, dan 4 peserta nilai 80. Berapakah median nilai seluruh peserta setelah kedua kelompok digabungkan?",
+            "question": "Suatu bilangan diperoleh dari hasil perkalian 84 × 15. Tanpa menghitung hasil perkalian tersebut secara langsung, tentukan faktorisasi prima bilangan itu.",
             "options": [
-                "65",
-                "80",
-                "60",
-                "70",
-                "75"
+            "2² × 3 × 5 × 7",
+            "2 × 3² × 5 × 7",
+            "2² × 3² × 7",
+            "2² × 3² × 5 × 7",
+            "2³ × 3² × 5"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 70\n\nPenyelesaian: Jumlah peserta 20. Setelah digabung, frekuensi nilai 50=2, 60=5, 70=9, dan 80=4. Data tengah adalah urutan ke-10 dan ke-11; keduanya berada pada kelompok nilai 70. Median = 70."
+            "explanation": "Faktorisasi prima 84 adalah 2² × 3 × 7, sedangkan faktorisasi prima 15 adalah 3 × 5.\n\nKetika kedua bilangan dikalikan, faktor-faktor primanya digabungkan:\n(2² × 3 × 7) × (3 × 5) = 2² × 3² × 5 × 7.\n\nPerhatikan bahwa faktor 3 muncul pada kedua bilangan sehingga pangkatnya menjadi 2. Pendekatan faktorisasi menghindari kebutuhan menghitung hasil perkalian terlebih dahulu."
         },
         {
             "uid": "TIU-HC2-025",
             "subtest": "TIU",
-            "category": "Verbal — Silogisme",
-            "question": "Premis: Semua dokumen yang disahkan memiliki nomor registrasi. Sebagian dokumen unit P telah disahkan. Tidak ada dokumen tanpa verifikasi yang boleh disahkan. Kesimpulan yang pasti benar adalah …",
+            "category": "Numerik",
+            "question": "Sebuah kotak berisi 4 bola merah, 3 bola biru, dan 2 bola hijau. Tiga bola diambil sekaligus secara acak tanpa pengembalian. Berapakah peluang terambil tepat satu bola dari setiap warna?",
             "options": [
-                "Sebagian dokumen unit P memiliki nomor registrasi dan telah diverifikasi.",
-                "Semua dokumen unit P telah diverifikasi.",
-                "Semua dokumen bernomor registrasi berasal dari unit P.",
-                "Sebagian dokumen tanpa verifikasi memiliki nomor registrasi.",
-                "Tidak ada dokumen unit P yang memiliki nomor registrasi."
+            "1/6",
+            "2/7",
+            "1/3",
+            "3/7",
+            "4/9"
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Dokumen unit P yang telah disahkan termasuk kelompok dokumen bernomor registrasi. Karena tidak ada dokumen tanpa verifikasi yang boleh disahkan, dokumen yang disahkan itu juga telah diverifikasi. Opsi lain melakukan generalisasi dari sebagian menjadi semua, membalik hubungan, atau bertentangan dengan premis.\n\nKelemahan setiap pengecoh:\n• Semua dokumen unit P telah diverifikasi. — mengubah kuantor atau menarik kesimpulan yang lebih luas daripada premis.\n• Semua dokumen bernomor registrasi berasal dari unit P. — mengubah kuantor atau menarik kesimpulan yang lebih luas daripada premis.\n• Sebagian dokumen tanpa verifikasi memiliki nomor registrasi. — mengubah kuantor atau menarik kesimpulan yang lebih luas daripada premis.\n• Tidak ada dokumen unit P yang memiliki nomor registrasi. — mengubah kuantor atau menarik kesimpulan yang lebih luas daripada premis.\n\nUji ketepatan: Uji kesimpulan hanya dari premis. Pertahankan cakupan kuantor (semua/sebagian/tidak satu pun), arah implikasi, dan batas informasi; jangan memasukkan asumsi dunia nyata yang tidak dinyatakan."
+            "explanation": "Jumlah seluruh bola adalah 9. Banyak cara mengambil tiga bola tanpa memperhatikan urutan adalah C(9,3) = 84.\n\nAgar terambil tepat satu bola dari setiap warna, harus dipilih satu dari 4 bola merah, satu dari 3 bola biru, dan satu dari 2 bola hijau. Banyak kejadian yang memenuhi syarat adalah 4 × 3 × 2 = 24.\n\nPeluangnya adalah 24/84 = 2/7. Pengambilan sekaligus berarti urutan tidak diperhitungkan, sehingga kombinasi digunakan untuk menghitung ruang sampel."
         },
         {
             "uid": "TIU-HC2-026",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 83.0,40.0 56.0,67.0 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"69.0,40.0 49.5,51.3 49.5,28.7\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 81.7,31.7 71.9,61.8 40.1,61.8 30.3,31.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,53.0 44.7,33.5 67.3,33.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,26.5 79.4,53.5 56.0,67.0 32.6,53.5 32.6,26.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"43.0,40.0 62.5,28.7 62.5,51.3\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Perhatikan deret berikut: 4, 9, 7, 16, 10, 25, 13, ... . Nilai suku berikutnya adalah ...",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 77.1,23.2 82.3,46.0 67.7,64.3 44.3,64.3 29.7,46.0 34.9,23.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,26.5 79.4,53.5 56.0,67.0 32.6,53.5 32.6,26.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 77.1,23.2 82.3,46.0 67.7,64.3 44.3,64.3 29.7,46.0 34.9,23.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"69.0,40.0 49.5,51.3 49.5,28.7\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"69.5,16.6 82.7,36.0 75.8,58.4 54.0,66.9 33.7,55.2 30.2,32.0 46.1,14.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 77.1,23.2 82.3,46.0 67.7,64.3 44.3,64.3 29.7,46.0 34.9,23.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
+            "32",
+            "34",
+            "36",
+            "38",
+            "40"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Bangun luar bertambah sisi secara berurutan dari 3, 4, 5, 6, menjadi 7. Pada saat yang sama, segitiga di bagian dalam berotasi 90° setiap tahap sehingga pada tahap kelima kembali ke orientasi awal. Kedua transformasi harus diperiksa secara terpisah lalu digabungkan.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Deret terdiri atas dua pola yang saling berselang-seling.\n\nSuku pada posisi ganjil adalah 4, 7, 10, dan 13. Polanya bertambah 3, sehingga suku ganjil berikutnya adalah 16.\n\nSuku pada posisi genap adalah 9, 16, dan 25. Deret ini merupakan kuadrat bilangan berurutan, yaitu 3², 4², dan 5². Suku genap berikutnya adalah 6² = 36.\n\nKarena suku yang dicari menempati posisi genap, nilainya adalah 36. Memisahkan dua deret berdasarkan posisi merupakan langkah utama dalam menyelesaikan pola ini."
         },
         {
             "uid": "TIU-HC2-027",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,27.0 67.3,46.5 44.7,46.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 83.0,40.0 56.0,67.0 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"46.8,30.8 65.2,30.8 65.2,49.2 46.8,49.2\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"43.0,40.0 52.0,27.6 66.5,32.4 66.5,47.6 52.0,52.4\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 83.0,40.0 56.0,67.0 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"46.8,49.2 43.4,36.6 52.6,27.4 65.2,30.8 68.6,43.4 59.4,52.6\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Diketahui suatu bilangan real x memenuhi x + 1/x = 3, dengan x tidak sama dengan nol. Nilai x⁴ + 1/x⁴ adalah ...",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,53.0 45.8,48.1 43.3,37.1 50.4,28.3 61.6,28.3 68.7,37.1 66.2,48.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 83.0,40.0 56.0,67.0 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,53.0 45.8,48.1 43.3,37.1 50.4,28.3 61.6,28.3 68.7,37.1 66.2,48.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"46.8,49.2 43.1,38.5 49.1,29.0 60.3,27.7 68.3,35.7 67.0,46.9 57.5,52.9\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"69.5,16.6 69.5,63.4 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,53.0 45.8,48.1 43.3,37.1 50.4,28.3 61.6,28.3 68.7,37.1 66.2,48.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 79.4,53.5 32.6,53.5\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"56.0,53.0 45.8,48.1 43.3,37.1 50.4,28.3 61.6,28.3 68.7,37.1 66.2,48.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
+            "42",
+            "45",
+            "47",
+            "49",
+            "52"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Bentuk luar mengikuti pola ganjil segitiga dan genap persegi, sehingga tahap kelima kembali berbentuk segitiga. Bentuk dalam bertambah sisi dari 3 hingga 7 dan berotasi −45° setiap tahap. Gabungan bentuk luar, jumlah sisi bentuk dalam, dan orientasinya menentukan kelanjutan pola.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Gunakan identitas kuadrat:\n(x + 1/x)² = x² + 2 + 1/x².\n\nKarena x + 1/x = 3, diperoleh 9 = x² + 2 + 1/x², sehingga x² + 1/x² = 7.\n\nKuadratkan kembali:\n(x² + 1/x²)² = x⁴ + 2 + 1/x⁴.\n\nMaka 7² = x⁴ + 2 + 1/x⁴, sehingga x⁴ + 1/x⁴ = 49 − 2 = 47.\n\nStrategi ini menggunakan identitas aljabar secara bertahap tanpa perlu mencari nilai x secara individual."
         },
         {
             "uid": "TIU-HC2-028",
             "subtest": "TIU",
-            "category": "Figural — Penalaran Matriks",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;justify-content:center\"><svg width=\"210\" height=\"148\" viewBox=\"-21 -15 252 178\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"208\" height=\"146\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"6\" y=\"5\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><circle cx=\"36\" cy=\"27\" r=\"12\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"5\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><polygon points=\"112.0,37.0 92.0,37.0 92.0,17.0 112.0,17.0\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"138\" y=\"5\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><polygon points=\"168.0,12.0 181.0,34.5 155.0,34.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"6\" y=\"51\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><polygon points=\"46.0,83.0 26.0,83.0 26.0,63.0 46.0,63.0\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"51\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><polygon points=\"102.0,58.0 115.0,80.5 89.0,80.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"138\" y=\"51\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><circle cx=\"168\" cy=\"73\" r=\"12\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"6\" y=\"97\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><polygon points=\"36.0,104.0 49.0,126.5 23.0,126.5\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"72\" y=\"97\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><circle cx=\"102\" cy=\"119\" r=\"12\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"138\" y=\"97\" width=\"60\" height=\"40\" rx=\"4\" fill=\"white\" stroke=\"#94a3b8\"/><rect x=\"138\" y=\"97\" width=\"60\" height=\"40\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"168\" y=\"123\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#64748b\">?</text></svg></div></div>",
+            "category": "Numerik",
+            "question": "Mesin A dapat menyelesaikan suatu pekerjaan dalam 6 jam, sedangkan mesin B menyelesaikan pekerjaan yang sama dalam 8 jam. Sebuah saluran pembuangan dapat mengosongkan kapasitas pekerjaan dengan laju setara 1/24 pekerjaan per jam. Jika kedua mesin dan saluran pembuangan bekerja bersamaan sejak awal dengan laju tetap, berapa lama pekerjaan selesai?",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"71.9,56.9 40.1,56.9 40.1,25.1 71.9,25.1\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"71.9,56.9 40.1,56.9 40.1,25.1 71.9,25.1\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"19\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,17.2 76.6,52.9 35.4,52.9\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"19\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>"
+            "3 jam",
+            "3,5 jam",
+            "4 jam",
+            "4,5 jam",
+            "5 jam"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pola bentuk bergeser berurutan pada setiap baris dan kolom: lingkaran, persegi, segitiga. Dengan demikian, sel kanan bawah harus berbentuk persegi. Pola isian juga berselang-seling seperti papan catur; posisi kanan bawah memerlukan isian biru. Jadi gambar yang tepat adalah persegi berisi biru penuh."
+            "explanation": "Laju kerja mesin A adalah 1/6 pekerjaan per jam dan mesin B adalah 1/8 pekerjaan per jam. Saluran pembuangan mengurangi hasil bersih sebesar 1/24 pekerjaan per jam.\n\nLaju bersih gabungan = 1/6 + 1/8 − 1/24.\nDengan penyebut yang sama, diperoleh 4/24 + 3/24 − 1/24 = 6/24 = 1/4 pekerjaan per jam.\n\nWaktu penyelesaian adalah 1 ÷ 1/4 = 4 jam. Laju pembuangan harus diperlakukan sebagai pengurang produktivitas, bukan sebagai mesin tambahan."
         },
         {
             "uid": "TIU-HC2-029",
             "subtest": "TIU",
-            "category": "Figural — Analogi",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:8px\"><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">A</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"34.0,16.0 55.7,53.5 12.3,53.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"79\" cy=\"41\" r=\"10\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b\">→</span><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">B</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"34.0,28.5 44.8,47.2 23.2,47.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"79\" cy=\"41\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 5px\">::</span><div style=\"display:flex;flex-direction:column;align-items:center\"><span style=\"font-size:11px;color:#64748b\">C</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"50.7,57.7 17.3,57.7 17.3,24.3 50.7,24.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"91.5,41.0 79.0,53.5 66.5,41.0 79.0,28.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;color:#64748b\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Dari digit 0, 1, 2, 3, 4, dan 5 akan dibentuk bilangan empat angka. Setiap digit hanya boleh digunakan satu kali. Berapa banyak bilangan yang lebih besar dari 3.000 dan habis dibagi 5 yang dapat dibentuk?",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"42.3,49.3 25.7,49.3 25.7,32.7 42.3,32.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"104.0,41.0 79.0,66.0 54.0,41.0 79.0,16.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"50.7,57.7 17.3,57.7 17.3,24.3 50.7,24.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"91.5,41.0 79.0,53.5 66.5,41.0 79.0,28.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"46.5,41.0 34.0,53.5 21.5,41.0 34.0,28.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"95.7,57.7 62.3,57.7 62.3,24.3 95.7,24.3\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"59.0,41.0 34.0,66.0 9.0,41.0 34.0,16.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"87.3,49.3 70.7,49.3 70.7,32.7 87.3,32.7\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"42.3,49.3 25.7,49.3 25.7,32.7 42.3,32.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"91.5,41.0 79.0,53.5 66.5,41.0 79.0,28.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>"
+            "48",
+            "54",
+            "60",
+            "66",
+            "72"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pada pasangan A ke B, bentuk kiri berubah dari besar menjadi kecil, sedangkan bentuk kanan berubah dari kecil menjadi besar. Jenis dan urutan posisi kedua bentuk tetap. Maka pada pasangan C, persegi di kiri harus menjadi kecil dan belah ketupat di kanan menjadi besar."
+            "explanation": "Bilangan harus habis dibagi 5, sehingga digit terakhir harus 0 atau 5. Selain itu, digit pertama harus 3, 4, atau 5 agar bilangan lebih besar dari 3.000, dengan tetap memperhatikan bahwa digit tidak boleh berulang.\n\nKasus pertama: digit terakhir 0. Digit pertama dapat dipilih dari 3, 4, atau 5, sehingga ada 3 pilihan. Dua posisi tengah diisi dengan dua dari empat digit tersisa secara berurutan, yaitu 4 × 3 = 12 cara. Jumlahnya 3 × 12 = 36.\n\nKasus kedua: digit terakhir 5. Digit pertama hanya dapat berupa 3 atau 4, sehingga ada 2 pilihan. Dua posisi tengah diisi dengan dua dari empat digit tersisa secara berurutan, yaitu 12 cara. Jumlahnya 2 × 12 = 24.\n\nTotal bilangan = 36 + 24 = 60. Kedua kasus harus dipisahkan agar pembatasan digit terakhir dan digit pertama tidak terhitung ganda."
         },
         {
             "uid": "TIU-HC2-030",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Numerik",
+            "question": "Berapakah sisa pembagian 11²⁰²⁶ + 2²⁰²⁵ oleh 7?",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"30\" y=\"15\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"15\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/><rect x=\"30\" y=\"41\" width=\"22\" height=\"22\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"56\" y=\"41\" width=\"22\" height=\"22\" fill=\"#2563eb\" stroke=\"#475569\"/></svg>"
+            "1",
+            "3",
+            "5",
+            "6",
+            "0"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Dua kotak biru membentuk satu pasangan yang berpindah melalui empat orientasi secara berurutan: baris atas, diagonal, baris bawah, lalu diagonal berlawanan. Setelah rangkaian itu, pola kembali ke orientasi awal dengan kedua kotak berada pada baris atas."
+            "explanation": "Karena 11 kongruen dengan 4 modulo 7, maka 11²⁰²⁶ memiliki sisa yang sama dengan 4²⁰²⁶ modulo 7. Siklus perpangkatan 4 modulo 7 adalah 4, 2, 1 dan berulang setiap tiga pangkat. Karena 2026 bersisa 1 ketika dibagi 3, sisa 11²⁰²⁶ adalah 4.\n\nSiklus perpangkatan 2 modulo 7 adalah 2, 4, 1 dan berulang setiap tiga pangkat. Karena 2025 habis dibagi 3, sisa 2²⁰²⁵ adalah 1.\n\nSisa jumlahnya adalah 4 + 1 = 5. Dengan demikian, sisa pembagian yang dicari adalah 5."
         },
         {
             "uid": "TIU-HC2-031",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Tentukan sisa pembagian dari 11^2026 + 7^2025 oleh 13.",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40 M35 15 L77 65\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40 M30 15 L82 65 M20 40 L92 40\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40 M35 15 L77 65\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M30 60 L82 20 M30 20 L82 60 M56 12 L56 68 M30 40 L82 40 M35 15 L77 65 M30 15 L82 65\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>"
+            "3",
+            "4",
+            "5",
+            "7",
+            "9"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah garis bertambah tepat satu pada setiap tahap, sehingga tahap kelima memuat lima garis. Orientasi dan susunan garis juga harus meneruskan transformasi sebelumnya; penambahan jumlah saja tidak cukup apabila arah atau konfigurasi berubah.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Gunakan sifat bahwa dua belas merupakan periode pangkat bilangan yang relatif prima terhadap 13, berdasarkan Teorema Fermat.\n\nUntuk suku pertama, 11 ≡ −2 (mod 13). Karena 2026 ≡ 10 (mod 12), diperoleh 11^2026 ≡ (−2)^10 = 2^10 ≡ 10 (mod 13).\n\nUntuk suku kedua, 2025 ≡ 9 (mod 12). Karena 7^3 ≡ 5 (mod 13) dan 7^6 ≡ −1 (mod 13), maka 7^9 ≡ (−1) × 5 ≡ 8 (mod 13).\n\nDengan demikian, jumlah kedua sisa tersebut adalah 10 + 8 = 18. Setelah dikurangi kelipatan 13, diperoleh sisa pembagian sebesar 5."
         },
         {
             "uid": "TIU-HC2-032",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56.0 6.0 L56.0 56.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56.0 15.0 L56.0 65.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56.0 24.0 L56.0 74.0\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M68.5 9.3 L43.5 52.7\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M68.5 18.3 L43.5 61.7\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M68.5 27.3 L43.5 70.7\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M77.7 18.5 L34.3 43.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 27.5 L34.3 52.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 36.5 L34.3 61.5\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M81.0 31.0 L31.0 31.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M81.0 40.0 L31.0 40.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M81.0 49.0 L31.0 49.0\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Numerik",
+            "question": "Perhatikan deret berikut: 5, 12, 10, 21, 17, 32, 26, ... Jika pola yang berlaku dipertahankan, bilangan berikutnya adalah ....",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M77.7 43.5 L34.3 18.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 52.5 L34.3 27.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 61.5 L34.3 36.5\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M77.7 43.5 L34.3 18.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 52.5 L34.3 27.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 61.5 L34.3 36.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M20 20 L92 60\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M81.0 31.0 L31.0 31.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M81.0 40.0 L31.0 40.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M81.0 49.0 L31.0 49.0\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M68.5 52.7 L43.5 9.3\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M68.5 61.7 L43.5 18.3\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M68.5 70.7 L43.5 27.3\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M77.7 18.5 L34.3 43.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 27.5 L34.3 52.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M77.7 36.5 L34.3 61.5\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>"
+            "37",
+            "39",
+            "41",
+            "43",
+            "45"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kelompok terdiri atas tiga garis sejajar yang berotasi 30° searah jarum jam pada setiap tahap: 90°, 120°, 150°, 180°, lalu 210°. Jumlah garis dan sifat sejajarnya tetap, sedangkan orientasi berubah secara teratur. Konfigurasi yang mempertahankan jumlah garis tetapi berhenti pada orientasi sebelumnya, berputar melewati 210°, atau mengubah kesejajaran tidak meneruskan transformasi lengkap. Pemeriksaan harus mencocokkan jumlah, kesejajaran, dan sudut rotasi secara bersamaan."
+            "explanation": "Deret terdiri atas dua pola yang saling berselang-seling.\n\nSuku pada posisi ganjil adalah 5, 10, 17, dan 26. Selisih berturut-turutnya adalah 5, 7, dan 9. Karena selisih meningkat dua satuan, selisih berikutnya adalah 11. Dengan demikian, suku ganjil berikutnya adalah 26 + 11 = 37.\n\nSuku pada posisi genap adalah 12, 21, dan 32. Selisihnya 9 dan 11, sehingga suku genap berikutnya adalah 32 + 13 = 45.\n\nNamun, setelah delapan suku, posisi yang harus diisi adalah posisi kesembilan, yaitu posisi ganjil. Oleh karena itu, nilai yang dicari adalah 37."
         },
         {
             "uid": "TIU-HC2-033",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,13.0 83.0,40.0 56.0,67.0 29.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 61.6,28.3 64.0,29.7 66.0,31.7 67.5,34.0 68.6,36.7 69.0,39.4 68.8,42.2 68.0,44.9 66.7,47.4 64.8,49.5 62.6,51.2 60.0,52.4 57.3,52.9 54.5,52.9 51.7,52.3 49.2,51.1 47.0,49.3 45.2,47.2 43.9,44.7 43.2,42.0 43.0,39.2 43.5,36.4 44.6,33.8 46.2,31.5 48.2,29.6 50.7,28.1 53.3,27.3 56.1,27.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"75.1,20.9 75.1,59.1 36.9,59.1 36.9,20.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 59.9,27.6 60.8,27.9 61.7,28.3 62.6,28.8 63.4,29.3 64.2,29.9 64.9,30.5 65.6,31.3 66.2,32.0 66.8,32.8 67.3,33.6 67.8,34.5 68.2,35.4 68.5,36.4 68.7,37.3 68.9,38.3 69.0,39.3 69.0,40.2 68.9,41.2 68.8,42.2 68.6,43.2 68.3,44.1 68.0,45.0 67.6,45.9 67.1,46.8 66.5,47.6 65.9,48.4 65.3,49.1 64.6,49.8 63.8,50.4 63.0,51.0 62.1,51.5 61.3,51.9 60.3,52.3 59.4,52.5 58.4,52.8 57.5,52.9 56.5,53.0 55.5,53.0 54.5,52.9 53.6,52.8 52.6,52.5 51.7,52.3 50.7,51.9 49.9,51.5 49.0,51.0 48.2,50.4 47.4,49.8 46.7,49.1 46.1,48.4 45.5,47.6 44.9,46.8 44.4,45.9 44.0,45.0 43.7,44.1 43.4,43.2 43.2,42.2 43.1,41.2 43.0,40.2 43.0,39.3 43.1,38.3 43.3,37.3 43.5,36.4 43.8,35.4 44.2,34.5 44.7,33.6 45.2,32.8 45.7,32.0 46.4,31.3 47.1,30.6 47.8,29.9 48.6,29.3 49.4,28.8 50.3,28.3 51.2,27.9 52.1,27.6 53.1,27.3 54.0,27.1 55.0,27.0 56.0,27.0 57.0,27.0 58.0,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"83.0,40.0 56.0,67.0 29.0,40.0 56.0,13.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"68.0,34.9 68.3,35.8 68.6,36.8 68.8,37.7 68.9,38.7 69.0,39.7 69.0,40.7 68.9,41.7 68.7,42.6 68.5,43.6 68.2,44.5 67.8,45.4 67.4,46.3 66.9,47.2 66.3,48.0 65.7,48.7 65.0,49.4 64.2,50.1 63.4,50.7 62.6,51.2 61.8,51.7 60.9,52.1 59.9,52.4 59.0,52.7 58.0,52.8 57.0,53.0 56.1,53.0 55.1,53.0 54.1,52.9 53.1,52.7 52.2,52.4 51.2,52.1 50.3,51.7 49.5,51.2 48.6,50.7 47.9,50.1 47.1,49.5 46.4,48.8 45.8,48.0 45.2,47.2 44.7,46.4 44.2,45.5 43.8,44.6 43.5,43.7 43.3,42.7 43.1,41.8 43.0,40.8 43.0,39.8 43.1,38.8 43.2,37.8 43.4,36.9 43.7,35.9 44.0,35.0 44.4,34.1 44.9,33.3 45.4,32.4 46.0,31.7 46.7,30.9 47.4,30.3 48.2,29.6 49.0,29.1 49.8,28.6 50.7,28.1 51.6,27.8 52.5,27.5 53.5,27.2 54.5,27.1 55.5,27.0 56.4,27.0 57.4,27.1 58.4,27.2 59.4,27.4 60.3,27.7 61.2,28.1 62.1,28.5 62.9,29.0 63.8,29.6 64.5,30.2 65.2,30.9 65.9,31.6 66.5,32.4 67.1,33.2 67.5,34.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"75.1,59.1 36.9,59.1 36.9,20.9 75.1,20.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"68.0,34.9 68.8,37.6 69.0,40.4 68.6,43.2 67.6,45.8 66.1,48.2 64.1,50.2 61.7,51.7 59.1,52.6 56.3,53.0 53.5,52.8 50.8,51.9 48.4,50.5 46.3,48.6 44.7,46.3 43.6,43.8 43.0,41.0 43.1,38.2 43.8,35.5 45.1,32.9 46.9,30.8 49.1,29.0 51.6,27.8 54.3,27.1 57.1,27.0 59.9,27.6 62.5,28.7 64.7,30.4 66.6,32.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Perhatikan tabel berikut. Setiap baris dibentuk menggunakan hubungan matematis yang konsisten antara keempat kolom.\n\n| P | Q | R | S |\n|---:|---:|---:|---:|\n| 2 | 3 | 7 | 11 |\n| 3 | 5 | 14 | 28 |\n| 4 | 7 | 23 | 53 |\n| 5 | 9 | 34 | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,67.0 29.0,40.0 56.0,13.0 83.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 61.6,28.3 64.0,29.7 66.0,31.7 67.5,34.0 68.6,36.7 69.0,39.4 68.8,42.2 68.0,44.9 66.7,47.4 64.8,49.5 62.6,51.2 60.0,52.4 57.3,52.9 54.5,52.9 51.7,52.3 49.2,51.1 47.0,49.3 45.2,47.2 43.9,44.7 43.2,42.0 43.0,39.2 43.5,36.4 44.6,33.8 46.2,31.5 48.2,29.6 50.7,28.1 53.3,27.3 56.1,27.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"75.1,59.1 36.9,59.1 36.9,20.9 75.1,20.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 61.6,28.3 64.0,29.7 66.0,31.7 67.5,34.0 68.6,36.7 69.0,39.4 68.8,42.2 68.0,44.9 66.7,47.4 64.8,49.5 62.6,51.2 60.0,52.4 57.3,52.9 54.5,52.9 51.7,52.3 49.2,51.1 47.0,49.3 45.2,47.2 43.9,44.7 43.2,42.0 43.0,39.2 43.5,36.4 44.6,33.8 46.2,31.5 48.2,29.6 50.7,28.1 53.3,27.3 56.1,27.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,67.0 29.0,40.0 56.0,13.0 83.0,40.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 61.6,28.3 64.0,29.7 66.0,31.7 67.5,34.0 68.6,36.7 69.0,39.4 68.8,42.2 68.0,44.9 66.7,47.4 64.8,49.5 62.6,51.2 60.0,52.4 57.3,52.9 54.5,52.9 51.7,52.3 49.2,51.1 47.0,49.3 45.2,47.2 43.9,44.7 43.2,42.0 43.0,39.2 43.5,36.4 44.6,33.8 46.2,31.5 48.2,29.6 50.7,28.1 53.3,27.3 56.1,27.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,67.0 29.0,40.0 56.0,13.0 83.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"58.9,27.3 59.9,27.6 60.8,27.9 61.7,28.3 62.6,28.8 63.4,29.3 64.2,29.9 64.9,30.5 65.6,31.3 66.2,32.0 66.8,32.8 67.3,33.6 67.8,34.5 68.2,35.4 68.5,36.4 68.7,37.3 68.9,38.3 69.0,39.3 69.0,40.2 68.9,41.2 68.8,42.2 68.6,43.2 68.3,44.1 68.0,45.0 67.6,45.9 67.1,46.8 66.5,47.6 65.9,48.4 65.3,49.1 64.6,49.8 63.8,50.4 63.0,51.0 62.1,51.5 61.3,51.9 60.3,52.3 59.4,52.5 58.4,52.8 57.5,52.9 56.5,53.0 55.5,53.0 54.5,52.9 53.6,52.8 52.6,52.5 51.7,52.3 50.7,51.9 49.9,51.5 49.0,51.0 48.2,50.4 47.4,49.8 46.7,49.1 46.1,48.4 45.5,47.6 44.9,46.8 44.4,45.9 44.0,45.0 43.7,44.1 43.4,43.2 43.2,42.2 43.1,41.2 43.0,40.2 43.0,39.3 43.1,38.3 43.3,37.3 43.5,36.4 43.8,35.4 44.2,34.5 44.7,33.6 45.2,32.8 45.7,32.0 46.4,31.3 47.1,30.6 47.8,29.9 48.6,29.3 49.4,28.8 50.3,28.3 51.2,27.9 52.1,27.6 53.1,27.3 54.0,27.1 55.0,27.0 56.0,27.0 57.0,27.0 58.0,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,67.0 29.0,40.0 56.0,13.0 83.0,40.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"68.0,34.9 68.3,35.8 68.6,36.8 68.8,37.7 68.9,38.7 69.0,39.7 69.0,40.7 68.9,41.7 68.7,42.6 68.5,43.6 68.2,44.5 67.8,45.4 67.4,46.3 66.9,47.2 66.3,48.0 65.7,48.7 65.0,49.4 64.2,50.1 63.4,50.7 62.6,51.2 61.8,51.7 60.9,52.1 59.9,52.4 59.0,52.7 58.0,52.8 57.0,53.0 56.1,53.0 55.1,53.0 54.1,52.9 53.1,52.7 52.2,52.4 51.2,52.1 50.3,51.7 49.5,51.2 48.6,50.7 47.9,50.1 47.1,49.5 46.4,48.8 45.8,48.0 45.2,47.2 44.7,46.4 44.2,45.5 43.8,44.6 43.5,43.7 43.3,42.7 43.1,41.8 43.0,40.8 43.0,39.8 43.1,38.8 43.2,37.8 43.4,36.9 43.7,35.9 44.0,35.0 44.4,34.1 44.9,33.3 45.4,32.4 46.0,31.7 46.7,30.9 47.4,30.3 48.2,29.6 49.0,29.1 49.8,28.6 50.7,28.1 51.6,27.8 52.5,27.5 53.5,27.2 54.5,27.1 55.5,27.0 56.4,27.0 57.4,27.1 58.4,27.2 59.4,27.4 60.3,27.7 61.2,28.1 62.1,28.5 62.9,29.0 63.8,29.6 64.5,30.2 65.2,30.9 65.9,31.6 66.5,32.4 67.1,33.2 67.5,34.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
+            "82",
+            "84",
+            "86",
+            "88",
+            "90"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Bangun luar berganti secara selang-seling antara wajik dan persegi tegak, sedangkan lingkaran di bagian dalam tetap sama pada setiap panel. Setelah panel keempat yang berbentuk persegi tegak, tahap berikutnya kembali menggunakan bangun luar berbentuk wajik dengan lingkaran tetap di tengah."
+            "explanation": "Tabel memuat dua hubungan berbeda yang harus ditemukan secara terpisah.\n\nKolom R diperoleh dari kuadrat P ditambah Q. Hubungan tersebut terlihat pada setiap baris: 2² + 3 = 7; 3² + 5 = 14; 4² + 7 = 23; dan 5² + 9 = 34.\n\nKolom S menggunakan hubungan kebalikan susunan, yaitu kuadrat Q ditambah P. Hal ini menghasilkan 3² + 2 = 11; 5² + 3 = 28; dan 7² + 4 = 53.\n\nDengan menerapkan hubungan kedua pada baris terakhir, diperoleh 9² + 5 = 81 + 5 = 86. Perlu dibedakan bahwa pola kolom R tidak dapat langsung digunakan untuk menentukan nilai kolom S."
         },
         {
             "uid": "TIU-HC2-034",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L30.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 62.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 17.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"68\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L56.0 66.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L30.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L56.0 14.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L64.0 64.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L35.0 55.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L35.0 24.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L64.0 15.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"68\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Numerik",
+            "question": "Tanpa menghitung hasil akhir 84 × 15 secara langsung, tentukan bentuk operasi yang nilainya setara dengan perkalian tersebut.",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L69.0 62.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 62.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L30.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 17.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L69.0 17.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L64.0 64.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L35.0 55.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L35.0 24.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L64.0 15.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L78.5 53.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L56.0 66.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L33.5 53.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L33.5 27.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L56.0 14.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L78.5 27.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L69.0 62.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 62.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L30.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L43.0 17.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L69.0 17.5\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"68\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"26\" fill=\"white\" stroke=\"#334155\"/><path d=\"M56 40 L82.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L72.2 60.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L50.2 65.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L32.6 51.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L32.6 28.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L50.2 14.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M56 40 L72.2 19.7\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"11\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
+            "(7 × 12) × (10 + 5)",
+            "(7 × 10) × (12 + 5)",
+            "(7 × (12 + 3)) × 10",
+            "(7 × 12) × (10 + 4)",
+            "7 × (12 × 10 + 5)"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah jari-jari bertambah satu setiap tahap: 2, 3, 4, 5, lalu 6. Titik penanda berpindah dua posisi setiap tahap dan pada tahap kelima kembali ke posisi awal. Jumlah jari-jari dan posisi titik merupakan dua aturan yang harus dipenuhi sekaligus.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Uraikan kedua faktor pada operasi awal menjadi bentuk yang lebih sederhana: 84 = 7 × 12 dan 15 = 10 + 5.\n\nDengan menggunakan sifat asosiatif perkalian dan mempertahankan nilai masing-masing faktor, diperoleh 84 × 15 = (7 × 12) × (10 + 5).\n\nBentuk lain yang tampak serupa belum tentu setara. Perubahan faktor 84 menjadi 70 atau 105 mengubah nilai perkalian. Demikian pula, mengganti 15 menjadi 14 mengubah faktor kedua. Pada bentuk terakhir, penjumlahan dilakukan di dalam kelompok yang berbeda sehingga hasilnya tidak mempertahankan perkalian awal.\n\nPrinsip yang diuji adalah pemahaman terhadap faktorisasi serta sifat distributif, asosiatif, dan kesetaraan operasi hitung."
         },
         {
             "uid": "TIU-HC2-035",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"34\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"38\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"42\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"46\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Numerik",
+            "question": "Sebuah kotak berisi 10 bola yang terdiri atas 6 bola merah dan 4 bola biru. Dua bola diambil secara berurutan tanpa pengembalian. Berapakah peluang terambil tepat satu bola merah dan satu bola biru, tanpa memperhatikan urutan pengambilan?",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"50\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"42\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"38\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"34\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"54\" cy=\"40\" r=\"20\" fill=\"#bfdbfe\" fill-opacity=\".45\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"58\" cy=\"40\" r=\"20\" fill=\"#fed7aa\" fill-opacity=\".45\" stroke=\"#ea580c\" stroke-width=\"2\"/></svg>"
+            "1/3",
+            "2/5",
+            "8/15",
+            "3/5",
+            "2/3"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jarak antarpusat pada empat panel berturut-turut adalah 44, 36, 28, dan 20 satuan. Jarak berkurang 8 satuan setiap tahap karena masing-masing pusat bergerak 4 satuan saling mendekat. Jarak tahap berikutnya adalah 12 satuan; konfigurasi yang benar mempertahankan jari-jari kedua lingkaran dan menghasilkan jarak tersebut."
+            "explanation": "Karena pengambilan dilakukan tanpa pengembalian, peluang pengambilan kedua bergantung pada warna bola yang telah terambil pertama.\n\nPeluang memperoleh satu bola merah dan kemudian satu bola biru adalah (6/10) × (4/9) = 24/90.\n\nSebaliknya, peluang memperoleh satu bola biru dan kemudian satu bola merah adalah (4/10) × (6/9) = 24/90.\n\nKedua kejadian tersebut saling lepas dan mencakup seluruh kemungkinan untuk memperoleh tepat satu bola dari setiap warna. Oleh karena itu, peluang totalnya adalah 24/90 + 24/90 = 48/90 = 8/15.\n\nPenggunaan peluang dengan pengembalian akan menghasilkan ruang sampel yang berbeda. Karena bola pertama tidak dikembalikan, jumlah bola pada pengambilan kedua hanya sembilan."
         },
         {
             "uid": "TIU-HC3-001",
@@ -3084,21 +3102,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Premis: Seluruh berkas yang telah diverifikasi diberi kode autentikasi. Sebagian berkas dari unit R telah diverifikasi. Tidak ada berkas berkode autentikasi yang boleh diubah tanpa jejak audit. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Sebagian berkas unit R tidak boleh diubah tanpa jejak audit.",
-                "Semua berkas yang boleh diubah tanpa jejak audit berasal dari unit R.",
-                "Sebagian berkas unit R belum diverifikasi dan tidak berkode autentikasi.",
-                "Tidak ada berkas unit R yang dapat diberi kode autentikasi.",
-                "Seluruh berkas dari unit R yang telah diverifikasi boleh diubah tanpa jejak audit."
+            "Sebagian berkas unit R tidak boleh diubah tanpa jejak audit.",
+            "Semua berkas yang boleh diubah tanpa jejak audit berasal dari unit R.",
+            "Sebagian berkas unit R belum diverifikasi dan tidak berkode autentikasi.",
+            "Tidak ada berkas unit R yang dapat diberi kode autentikasi.",
+            "Seluruh berkas dari unit R yang telah diverifikasi boleh diubah tanpa jejak audit."
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Sebagian berkas unit R telah diverifikasi. Seluruh berkas yang telah diverifikasi memperoleh kode autentikasi. Tidak satu pun dokumen berkode autentikasi boleh diubah tanpa jejak audit. Jadi, sebagian berkas unit R yang telah diverifikasi juga tidak boleh diubah tanpa jejak audit. Kesimpulan ini mempertahankan cakupan 'sebagian' dan tidak menyatakan semua berkas unit R telah diverifikasi."
+            "explanation": "Sebagian berkas unit R telah diverifikasi. Berdasarkan premis pertama, berkas-berkas tersebut pasti memperoleh kode autentikasi. Premis ketiga menyatakan bahwa setiap berkas berkode autentikasi tidak boleh diubah tanpa jejak audit. Dengan menggabungkan kedua hubungan itu, sebagian berkas unit R yang telah diverifikasi pasti tidak boleh diubah tanpa jejak audit. Kesimpulan hanya berlaku untuk sebagian berkas yang disebutkan, bukan seluruh berkas unit R."
         },
         {
             "uid": "TIU-HC3-002",
@@ -3106,21 +3124,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Analitis",
             "question": "Lima analis A, B, C, D, dan E mempresentasikan laporan pada hari berbeda, Senin hingga Jumat. A mempresentasikan laporan sebelum C; B tepat satu hari setelah D; E tidak menempati hari Senin maupun Jumat; C mempresentasikan laporan setelah E; A tidak mempresentasikan laporan pada hari Senin; dan D mempresentasikan laporan sebelum A. Jika B tidak mempresentasikan laporan pada hari Kamis, urutan presentasi yang memenuhi seluruh ketentuan adalah …",
             "options": [
-                "A–D–E–B–C",
-                "E–D–B–A–C",
-                "E–D–A–B–C",
-                "A–E–D–B–C",
-                "D–B–A–E–C"
+            "A–D–E–B–C",
+            "E–D–B–A–C",
+            "E–D–A–B–C",
+            "A–E–D–B–C",
+            "D–B–A–E–C"
             ],
-            "correctIndex": 1,
+            "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "D harus berada sebelum A dan B harus tepat sehari setelah D. Karena B tidak boleh Kamis, pasangan D–B hanya mungkin Senin–Selasa atau Selasa–Rabu. Pasangan Senin–Selasa tidak memenuhi ketentuan karena A harus berada setelah D, sedangkan C harus setelah A dan E harus sebelum C. Dengan demikian, D berada pada Selasa dan B pada Rabu. A dan E menempati Senin dan Kamis, tetapi A tidak boleh Senin, sehingga E berada pada Senin dan A pada Kamis. C menempati Jumat. Urutan yang memenuhi seluruh ketentuan adalah E–D–B–A–C."
+            "explanation": "D harus tepat sehari sebelum B, sedangkan D juga harus sebelum A dan A sebelum C. Karena B tidak boleh Kamis, pasangan D–B tidak dapat menempati Kamis–Jumat. Periksa susunan D–B–A–E–C: D berada pada Senin, B pada Selasa, A pada Rabu, E pada Kamis, dan C pada Jumat. B tepat setelah D; D sebelum A; A sebelum C; E sebelum C; A bukan Senin; E bukan Senin atau Jumat; dan B bukan Kamis. Susunan ini memenuhi seluruh batasan."
         },
         {
             "uid": "TIU-HC3-003",
@@ -3128,21 +3146,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Proporsi laporan yang selesai dalam tujuh hari pada lima bulan berturut-turut adalah 42%, 49%, 53%, 61%, dan 66%. Pada periode yang sama, jumlah laporan masuk berubah dari 200 menjadi 500 per bulan dan komposisi jenis laporan juga berubah. Kesimpulan yang paling kuat tanpa melampaui data adalah …",
             "options": [
-                "Perubahan komposisi laporan perlu diperhitungkan karena dapat memengaruhi perbandingan proporsi penyelesaian antarbulan.",
-                "Kebijakan baru mungkin berkontribusi terhadap kenaikan proporsi, tetapi tren lima bulan belum mengisolasi pengaruh kebijakan.",
-                "Proporsi penyelesaian dalam tujuh hari meningkat pada lima pengamatan, tetapi data belum membuktikan bahwa kecepatan proses individual membaik atau penyebabnya berasal dari kebijakan tertentu.",
-                "Produktivitas rata-rata unit mungkin meningkat, tetapi perubahan jumlah dan komposisi laporan perlu dipertimbangkan sebelum menilai kinerja pegawai.",
-                "Jumlah laporan yang selesai dalam tujuh hari pasti meningkat dengan persentase yang sama karena proporsinya terus naik."
+            "Perubahan komposisi laporan perlu diperhitungkan karena dapat memengaruhi perbandingan proporsi penyelesaian antarbulan.",
+            "Kebijakan baru mungkin berkontribusi terhadap kenaikan proporsi, tetapi tren lima bulan belum mengisolasi pengaruh kebijakan.",
+            "Proporsi penyelesaian dalam tujuh hari meningkat pada lima pengamatan, tetapi data belum membuktikan bahwa kecepatan proses individual membaik atau penyebabnya berasal dari kebijakan tertentu.",
+            "Produktivitas rata-rata unit mungkin meningkat, tetapi perubahan jumlah dan komposisi laporan perlu dipertimbangkan sebelum menilai kinerja pegawai.",
+            "Jumlah laporan yang selesai dalam tujuh hari pasti meningkat dengan persentase yang sama karena proporsinya terus naik."
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Proporsi laporan yang selesai dalam tujuh hari meningkat pada kelima bulan pengamatan. Akan tetapi, jumlah laporan masuk berubah cukup besar dan komposisi jenis laporan juga berubah. Karena itu, tren proporsi tersebut tidak membuktikan bahwa waktu proses setiap laporan menjadi lebih cepat, apalagi bahwa kebijakan tertentu menjadi penyebabnya. Analisis perlu mengendalikan volume, jenis laporan, dan karakteristik kasus."
+            "explanation": "Data menunjukkan kenaikan proporsi penyelesaian dalam tujuh hari pada setiap pengamatan. Namun, proporsi agregat tidak menjelaskan apakah waktu penyelesaian setiap laporan menjadi lebih singkat. Perubahan volume dan komposisi jenis laporan dapat mengubah proporsi tersebut, sementara tidak tersedia kelompok pembanding atau pengendalian faktor lain untuk menguji penyebabnya. Karena itu, kesimpulan yang sah terbatas pada tren proporsi yang teramati, bukan perbaikan kecepatan individual atau dampak kebijakan tertentu."
         },
         {
             "uid": "TIU-HC3-004",
@@ -3150,21 +3168,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah pekerjaan dapat diselesaikan oleh A dalam 12 hari dan oleh B dalam 18 hari. A dan B bekerja bersama selama 2 hari. Setelah itu, produktivitas A meningkat 50% dari produktivitas awalnya, sedangkan produktivitas B menjadi dua pertiga dari produktivitas awalnya. Jika keduanya melanjutkan pekerjaan bersama dengan produktivitas baru tersebut, berapa lama waktu yang diperlukan sejak pekerjaan dimulai hingga selesai?",
             "options": [
-                "211/35 hari",
-                "216/35 hari",
-                "236/35 hari",
-                "226/35 hari",
-                "221/35 hari"
+            "211/35 hari",
+            "216/35 hari",
+            "236/35 hari",
+            "226/35 hari",
+            "221/35 hari"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 226/35 hari.\n\nLaju awal 5/36; dua hari menghasilkan 5/18 pekerjaan, sisa 13/18. Laju baru 1/8+1/27=35/216; waktu sisa=(13/18)/(35/216)=156/35 hari. Total=2+156/35=226/35 hari."
+            "explanation": "Laju kerja awal A adalah 1/12 pekerjaan per hari dan B adalah 1/18, sehingga laju gabungan 5/36. Dalam dua hari, keduanya menyelesaikan 2 × 5/36 = 5/18 pekerjaan; sisanya 13/18. Setelah perubahan, laju A menjadi 1,5 × 1/12 = 1/8, sedangkan laju B menjadi (2/3) × 1/18 = 1/27. Laju gabungan baru adalah 1/8 + 1/27 = 35/216. Waktu untuk menyelesaikan sisa pekerjaan ialah (13/18) ÷ (35/216) = 156/35 hari. Total waktu sejak awal = 2 + 156/35 = 226/35 hari."
         },
         {
             "uid": "TIU-HC3-005",
@@ -3172,21 +3190,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah lingkaran berpusat di titik (2, −1) dan berjari-jari 5 satuan. Sebuah garis dengan persamaan 3x + 4y = 7 memotong lingkaran tersebut. Berapakah panjang tali busur yang terbentuk?",
             "options": [
-                "5√6 satuan",
-                "8√6 satuan",
-                "2√6 satuan",
-                "6√6 satuan",
-                "4√6 satuan"
+            "5√6 satuan",
+            "8√6 satuan",
+            "2√6 satuan",
+            "6√6 satuan",
+            "4√6 satuan"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 4√6 satuan.\n\nJarak pusat ke garis adalah |6−4−7|/5=1. Setengah tali busur=√(5²−1²)=2√6, sehingga panjang seluruh tali busur=4√6."
+            "explanation": "Ubah persamaan garis menjadi 3x + 4y − 7 = 0. Jarak pusat (2, −1) ke garis adalah |3(2) + 4(−1) − 7|/√(3²+4²) = 5/5 = 1 satuan. Garis tegak lurus dari pusat ke tali busur membagi tali busur menjadi dua bagian sama panjang. Dengan Teorema Pythagoras, setengah tali busur = √(5² − 1²) = √24 = 2√6. Jadi, panjang seluruh tali busur = 4√6 satuan."
         },
         {
             "uid": "TIU-HC3-006",
@@ -3194,21 +3212,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah segitiga memiliki titik sudut A(0,0), B(8,0), dan C(2,6). Berapakah panjang median dari titik C ke sisi AB?",
             "options": [
-                "2√10",
-                "5√2",
-                "4√3",
-                "2√6",
-                "3√5"
+            "2√10",
+            "5√2",
+            "4√3",
+            "2√6",
+            "3√5"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 2√10.\n\nTitik tengah AB=(4,0). Median dari C(2,6) ke titik tengah itu memiliki panjang √[(4−2)²+(0−6)²]=√40=2√10."
+            "explanation": "Median dari C menuju sisi AB berakhir di titik tengah AB. Titik tengah AB adalah ((0+8)/2, (0+0)/2) = (4,0). Jarak dari C(2,6) ke (4,0) adalah √[(4−2)² + (0−6)²] = √(4+36) = √40 = 2√10 satuan."
         },
         {
             "uid": "TIU-HC3-007",
@@ -3216,21 +3234,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah kendaraan menempuh rute 300 km dalam tiga segmen. Sebanyak 20% jarak ditempuh dengan kecepatan 60 km/jam, 40% berikutnya dengan kecepatan 75 km/jam, dan sisanya dengan kecepatan 90 km/jam. Setelah segmen kedua, kendaraan berhenti selama 15 menit. Berapakah kecepatan rata-rata perjalanan dari awal berangkat hingga tiba, dengan waktu berhenti ikut dihitung?",
             "options": [
-                "71,7 km/jam",
-                "73,5 km/jam",
-                "75 km/jam",
-                "76,3 km/jam",
-                "78 km/jam"
+            "71,7 km/jam",
+            "73,5 km/jam",
+            "75 km/jam",
+            "76,3 km/jam",
+            "78 km/jam"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jarak tiap segmen berturut-turut adalah 60 km, 120 km, dan 120 km. Waktu tempuhnya: 60/60 = 1 jam; 120/75 = 1,6 jam; dan 120/90 = 4/3 jam. Tambahkan waktu berhenti 15 menit = 1/4 jam. Total waktu = 1 + 1,6 + 4/3 + 1/4 = 251/60 jam. Kecepatan rata-rata = total jarak/total waktu = 300 ÷ (251/60) = 18.000/251 ≈ 71,713 km/jam, sehingga dibulatkan menjadi 71,7 km/jam. Rata-rata aritmetika kecepatan atau pengabaian waktu berhenti tidak menghasilkan kecepatan rata-rata perjalanan yang benar."
+            "explanation": "Jarak tiap segmen adalah 60 km, 120 km, dan 120 km. Waktu tempuhnya berturut-turut 60/60 = 1 jam, 120/75 = 8/5 jam, dan 120/90 = 4/3 jam. Waktu berhenti 15 menit = 1/4 jam. Total waktu = 1 + 8/5 + 4/3 + 1/4 = 251/60 jam. Kecepatan rata-rata perjalanan = total jarak ÷ total waktu = 300 ÷ (251/60) = 18.000/251 ≈ 71,713 km/jam, sehingga dibulatkan menjadi 71,7 km/jam. Waktu berhenti wajib masuk dalam total waktu karena soal meminta kecepatan rata-rata perjalanan dari awal hingga tiba."
         },
         {
             "uid": "TIU-HC3-008",
@@ -3238,21 +3256,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Untuk suatu bilangan positif x diketahui x + 6/x = 5. Nilai x³ + 216/x³ adalah ....",
             "options": [
-                "32",
-                "30",
-                "35",
-                "40",
-                "38"
+            "32",
+            "30",
+            "35",
+            "40",
+            "38"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 35\n\nPenyelesaian: Gunakan identitas a³+b³=(a+b)³−3ab(a+b), dengan a=x dan b=6/x. Diketahui a+b=5 dan ab=6, sehingga x³+216/x³=5³−3×6×5=125−90=35."
+            "explanation": "Gunakan identitas a³ + b³ = (a+b)³ − 3ab(a+b), dengan a = x dan b = 6/x. Diketahui a+b = 5 dan ab = 6. Maka x³ + 216/x³ = 5³ − 3(6)(5) = 125 − 90 = 35. Hasilnya tidak bergantung pada nilai x yang memenuhi persamaan tersebut."
         },
         {
             "uid": "TIU-HC3-009",
@@ -3260,21 +3278,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah tim terdiri atas 5 pegawai administrasi dan 4 pegawai teknis. Tiga orang dipilih secara acak untuk tim pemeriksa. Peluang terpilih tepat 2 pegawai teknis adalah …",
             "options": [
-                "5/14",
-                "3/7",
-                "1/2",
-                "2/9",
-                "5/21"
+            "5/14",
+            "3/7",
+            "1/2",
+            "2/9",
+            "5/21"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Banyak cara memilih tepat 2 teknis dan 1 administrasi adalah C(4,2)×C(5,1)=30. Seluruh cara memilih 3 dari 9 orang adalah C(9,3)=84. Peluangnya 30/84=5/14."
+            "explanation": "Agar terpilih tepat dua pegawai teknis, pilih 2 dari 4 pegawai teknis dan 1 dari 5 pegawai administrasi. Banyak susunannya C(4,2) × C(5,1) = 6 × 5 = 30. Banyak seluruh cara memilih 3 orang dari 9 pegawai adalah C(9,3) = 84. Peluang yang diminta = 30/84 = 5/14."
         },
         {
             "uid": "TIU-HC3-010",
@@ -3282,21 +3300,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah bilangan terdiri atas tiga digit berbeda. Digit puluhannya 2 lebih besar daripada digit ratusannya, digit satuannya 4 lebih besar daripada digit ratusannya, dan bilangan tersebut habis dibagi 9 serta 4. Bilangan itu adalah ....",
             "options": [
-                "680",
-                "579",
-                "246",
-                "357",
-                "468"
+            "680",
+            "579",
+            "246",
+            "357",
+            "468"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 468\n\nPenyelesaian: Misalkan digit ratusan d, maka digit puluhan d+2 dan satuan d+4. Karena bilangan habis dibagi 4, dua digit terakhir 11d+24 harus habis dibagi 4; ini memberi d=4 dalam rentang digit yang mungkin. Bilangannya 468, dan jumlah digit 4+6+8=18 sehingga juga habis dibagi 9."
+            "explanation": "Misalkan digit ratusan adalah d. Digit puluhan dan satuan berturut-turut adalah d+2 dan d+4. Karena bilangan habis dibagi 4, dua digit terakhir 11d+24 harus habis dibagi 4. Ini mensyaratkan d kelipatan 4. Dengan batas digit dan syarat bahwa digit ratusan tidak boleh nol, kemungkinan yang tersisa adalah d = 4. Bilangannya menjadi 468. Pemeriksaan syarat habis dibagi 9: jumlah digitnya 4+6+8 = 18, yang merupakan kelipatan 9. Ketiga digit juga berbeda, sehingga 468 memenuhi seluruh ketentuan."
         },
         {
             "uid": "TIU-HC3-011",
@@ -3304,21 +3322,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah sistem inspeksi memeriksa produk dari dua lini. Lini A menghasilkan 60% produk dengan tingkat cacat 2%, sedangkan lini B menghasilkan 40% dengan tingkat cacat 5%. Sensor memberi alarm pada 90% produk cacat, tetapi juga memberi alarm palsu pada 4% produk tidak cacat. Jika sebuah produk memicu alarm, peluang produk itu benar-benar cacat adalah …",
             "options": [
-                "90/211",
-                "3/7",
-                "45/106",
-                "9/20",
-                "32/75"
+            "90/211",
+            "3/7",
+            "45/106",
+            "9/20",
+            "32/75"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 90/211\n\nPenyelesaian: Peluang produk cacat =0,60×0,02+0,40×0,05=0,032. Peluang alarm dan produk cacat =0,032×0,90=0,0288. Peluang alarm palsu =P(tidak cacat)×P(alarm|tidak cacat)=0,968×0,04=0,03872. Jadi P(alarm)=0,0288+0,03872=0,06752. Dengan Bayes, P(cacat|alarm)=0,0288/0,06752=90/211."
+            "explanation": "Tentukan peluang sebuah produk cacat terlebih dahulu dengan mempertimbangkan kontribusi kedua lini: P(cacat) = (0,60 × 0,02) + (0,40 × 0,05) = 0,032. Maka P(tidak cacat) = 0,968. Peluang produk cacat sekaligus memicu alarm adalah 0,032 × 0,90 = 0,0288. Peluang produk tidak cacat tetapi memicu alarm palsu adalah 0,968 × 0,04 = 0,03872. Jadi P(alarm) = 0,0288 + 0,03872 = 0,06752. Dengan Teorema Bayes, P(cacat | alarm) = 0,0288/0,06752 = 90/211. Perhitungan harus memasukkan alarm benar dan alarm palsu sebagai seluruh kemungkinan penyebab alarm."
         },
         {
             "uid": "TIU-HC3-012",
@@ -3326,43 +3344,43 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Dari 80 pelamar, 45 memenuhi ambang kompetensi analitis, 38 memenuhi ambang komunikasi, dan 25 memenuhi keduanya. Seorang pelamar dipilih secara acak dari kelompok yang memenuhi sedikitnya satu ambang. Peluang pelamar itu hanya memenuhi tepat satu ambang adalah …",
             "options": [
-                "7/16",
-                "33/58",
-                "25/58",
-                "13/29",
-                "33/80"
+            "7/16",
+            "33/58",
+            "25/58",
+            "13/29",
+            "33/80"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 33/58\n\nPenyelesaian: Yang hanya memenuhi analitis =45−25=20; yang hanya memenuhi komunikasi =38−25=13. Jadi yang memenuhi tepat satu ambang =33. Yang memenuhi sedikitnya satu =45+38−25=58. Peluang =33/58."
+            "explanation": "Kelompok yang hanya memenuhi ambang analitis berjumlah 45 − 25 = 20 orang. Kelompok yang hanya memenuhi ambang komunikasi berjumlah 38 − 25 = 13 orang. Jadi, jumlah yang memenuhi tepat satu ambang adalah 20 + 13 = 33 orang. Jumlah pelamar yang memenuhi sedikitnya satu ambang dihitung dengan prinsip inklusi-eksklusi: 45 + 38 − 25 = 58 orang. Karena pemilihan dilakukan hanya dari kelompok 58 orang tersebut, peluangnya adalah 33/58."
         },
         {
             "uid": "TIU-HC3-013",
             "subtest": "TIU",
             "category": "Numerik",
-            "question": "Suatu deret disusun dengan memisahkan suku berindeks ganjil dan genap. Suku ganjilnya: 3, 8, 18, 35, 61. Suku genapnya: 5, 12, 24, 45. Pada subderet genap, selisih berturut-turut meningkat dengan kenaikan 5, 9, 13, dan seterusnya. Berapakah suku kesepuluh?",
+            "question": "Suatu deret disusun dengan memisahkan suku berindeks ganjil dan genap. Suku ganjilnya: 3, 8, 18, 35, 61. Suku genapnya: 5, 12, 24, 45. Pada subderet genap, selisih antarsuku berturut-turut adalah 7, 12, dan 21. Kenaikan selisih tersebut membentuk pola 5, 9, 13, dan seterusnya. Berapakah suku kesepuluh?",
             "options": [
-                "77",
-                "81",
-                "79",
-                "83",
-                "75"
+            "77",
+            "81",
+            "79",
+            "83",
+            "75"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pola subderet genap adalah 5, 12, 24, 45. Selisihnya berturut-turut 7, 12, dan 21. Kenaikan antarselisih adalah 5, 9, sehingga mengikuti pola kenaikan +4 berikutnya, yaitu 13. Selisih selanjutnya menjadi 21+13=34. Maka suku genap berikutnya adalah 45+34=79."
+            "explanation": "Suku kesepuluh merupakan suku genap berikutnya, sehingga gunakan subderet 5, 12, 24, 45. Selisihnya adalah 7, 12, dan 21. Kenaikan antarselisih berturut-turut ialah 5 dan 9; pola kenaikan itu bertambah 4 setiap tahap, sehingga kenaikan berikutnya 13. Dengan demikian, selisih berikutnya = 21 + 13 = 34, dan suku genap selanjutnya = 45 + 34 = 79. Subderet ganjil tidak diperlukan untuk menentukan suku kesepuluh."
         },
         {
             "uid": "TIU-HC3-014",
@@ -3370,21 +3388,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Sebuah panel beranggotakan 5 orang dipilih dari 4 analis senior dan 5 analis junior. Proses seleksi mensyaratkan sedikitnya 2 analis senior. Jika semua kombinasi yang memenuhi syarat memiliki peluang sama, peluang panel terpilih terdiri atas tepat 3 analis senior adalah …",
             "options": [
-                "4/9",
-                "3/7",
-                "5/14",
-                "8/21",
-                "2/7"
+            "4/9",
+            "3/7",
+            "5/14",
+            "8/21",
+            "2/7"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 8/21\n\nPenyelesaian: Jumlah panel dengan sedikitnya dua senior: tepat 2 senior =C(4,2)C(5,3)=60; tepat 3 senior =C(4,3)C(5,2)=40; tepat 4 senior =C(4,4)C(5,1)=5. Total 105 panel. Peluang tepat 3 senior =40/105=8/21."
+            "explanation": "Karena panel harus berisi sedikitnya dua senior dan jumlah anggota panel lima orang, kemungkinan komposisinya adalah 2, 3, atau 4 senior. Banyak panel dengan tepat 2 senior adalah C(4,2) × C(5,3) = 60. Dengan tepat 3 senior: C(4,3) × C(5,2) = 40. Dengan tepat 4 senior: C(4,4) × C(5,1) = 5. Jadi seluruh panel yang memenuhi syarat berjumlah 60 + 40 + 5 = 105. Peluang tepat 3 senior adalah 40/105 = 8/21."
         },
         {
             "uid": "TIU-HC3-015",
@@ -3392,21 +3410,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Penalaran Induktif",
             "question": "Pada empat unit yang menerapkan pengingat otomatis, proporsi laporan tepat waktu meningkat. Pada tiga unit yang tidak menerapkannya, proporsi tersebut relatif tetap. Kesimpulan paling kuat adalah …",
             "options": [
-                "Pengingat otomatis menjadi faktor utama kenaikan ketepatan waktu pada empat unit tersebut, meskipun kondisi operasional tiap unit dapat berbeda.",
-                "Unit tanpa pengingat kemungkinan menghadapi kendala koordinasi atau beban kerja yang berbeda dari unit yang menerapkannya.",
-                "Pola tersebut menunjukkan bahwa pengingat otomatis dapat meningkatkan ketepatan waktu pada sebagian besar organisasi dengan karakteristik serupa.",
-                "Hasil positif pada empat unit memberi dasar untuk menerapkan pengingat ke seluruh organisasi, kemudian mengevaluasi dampaknya setelah perluasan.",
-                "Pada unit yang diamati, pengingat berkaitan dengan kenaikan ketepatan waktu, tetapi faktor lain belum terisolasi."
+            "Pengingat otomatis menjadi faktor utama kenaikan ketepatan waktu pada empat unit tersebut, meskipun kondisi operasional tiap unit dapat berbeda.",
+            "Unit tanpa pengingat kemungkinan menghadapi kendala koordinasi atau beban kerja yang berbeda dari unit yang menerapkannya.",
+            "Pola tersebut menunjukkan bahwa pengingat otomatis dapat meningkatkan ketepatan waktu pada sebagian besar organisasi dengan karakteristik serupa.",
+            "Hasil positif pada empat unit memberi dasar untuk menerapkan pengingat ke seluruh organisasi, kemudian mengevaluasi dampaknya setelah perluasan.",
+            "Pada unit yang diamati, pengingat berkaitan dengan kenaikan ketepatan waktu, tetapi faktor lain belum terisolasi."
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Empat unit yang memakai pengingat menunjukkan kenaikan proporsi laporan tepat waktu, sedangkan tiga unit tanpa pengingat relatif tetap. Pola ini mendukung adanya asosiasi antara pengingat dan ketepatan waktu pada unit yang diamati. Namun, perbedaan karakteristik unit, beban kerja, atau kebijakan lain belum dikendalikan, sehingga hubungan sebab-akibat belum dapat dipastikan."
+            "explanation": "Empat unit yang menerapkan pengingat menunjukkan kenaikan proporsi laporan tepat waktu, sedangkan tiga unit yang tidak menerapkannya relatif tetap. Perbedaan pola tersebut mendukung adanya hubungan atau asosiasi antara penerapan pengingat dan ketepatan waktu pada unit yang diamati. Namun, informasi tidak menyatakan bahwa kedua kelompok setara dalam beban kerja, karakteristik laporan, sumber daya, atau kebijakan lain. Karena faktor-faktor tersebut belum dikendalikan, data belum cukup untuk menetapkan pengingat sebagai penyebab kenaikan atau menggeneralisasikan dampaknya ke organisasi lain."
         },
         {
             "uid": "TIU-HC3-016",
@@ -3414,21 +3432,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Semua kebijakan berbasis bukti menggunakan data yang dapat ditelusuri. Sebagian rekomendasi tim M merupakan kebijakan berbasis bukti. Semua dokumen yang datanya tidak dapat ditelusuri harus ditinjau ulang. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Sebagian rekomendasi tim M menggunakan data yang dapat ditelusuri.",
-                "Rekomendasi tim M yang berbasis bukti tidak perlu ditinjau ulang.",
-                "Semua data yang dapat ditelusuri digunakan dalam rekomendasi tim M.",
-                "Sebagian rekomendasi tim M perlu ditinjau ulang karena belum tentu seluruh datanya dapat ditelusuri.",
-                "Sebagian rekomendasi tim M mungkin bukan kebijakan berbasis bukti."
+            "Sebagian rekomendasi tim M menggunakan data yang dapat ditelusuri.",
+            "Rekomendasi tim M yang berbasis bukti tidak perlu ditinjau ulang.",
+            "Semua data yang dapat ditelusuri digunakan dalam rekomendasi tim M.",
+            "Sebagian rekomendasi tim M perlu ditinjau ulang karena belum tentu seluruh datanya dapat ditelusuri.",
+            "Sebagian rekomendasi tim M mungkin bukan kebijakan berbasis bukti."
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Sebagian rekomendasi tim M termasuk kebijakan berbasis bukti. Semua kebijakan berbasis bukti menggunakan data yang dapat ditelusuri. Dengan menerapkan sifat umum itu pada sebagian rekomendasi yang disebut, dapat dipastikan bahwa sebagian rekomendasi tim M menggunakan data yang dapat ditelusuri. Tidak ada dasar untuk memperluas kesimpulan kepada seluruh rekomendasi tim M."
+            "explanation": "Premis kedua memastikan bahwa ada sebagian rekomendasi tim M yang termasuk kebijakan berbasis bukti. Premis pertama menyatakan bahwa setiap kebijakan berbasis bukti menggunakan data yang dapat ditelusuri. Karena itu, sebagian rekomendasi tim M yang termasuk kelompok tersebut pasti menggunakan data yang dapat ditelusuri. Premis mengenai peninjauan ulang dokumen tanpa data terlacak tidak mengubah kesimpulan ini dan tidak membuktikan bahwa dokumen dengan data terlacak otomatis bebas dari peninjauan ulang."
         },
         {
             "uid": "TIU-HC3-017",
@@ -3436,21 +3454,21 @@ const QUESTION_BANK = {
             "category": "Verbal — Silogisme",
             "question": "Premis: Semua laporan yang lolos audit substansi memiliki jejak sumber yang dapat ditelusuri. Tidak ada laporan tanpa jejak sumber yang boleh dipakai sebagai dasar keputusan final. Sebagian laporan unit X lolos audit substansi. Kesimpulan yang pasti benar adalah …",
             "options": [
-                "Semua laporan dengan jejak sumber berasal dari unit X.",
-                "Sebagian laporan unit X memiliki jejak sumber yang dapat ditelusuri.",
-                "Tidak ada laporan unit X yang memerlukan pemeriksaan lanjutan.",
-                "Sebagian laporan unit X tidak dapat dipakai sebagai dasar keputusan final.",
-                "Semua laporan unit X dapat dipakai sebagai dasar keputusan final."
+            "Semua laporan dengan jejak sumber berasal dari unit X.",
+            "Sebagian laporan unit X memiliki jejak sumber yang dapat ditelusuri.",
+            "Tidak ada laporan unit X yang memerlukan pemeriksaan lanjutan.",
+            "Sebagian laporan unit X tidak dapat dipakai sebagai dasar keputusan final.",
+            "Semua laporan unit X dapat dipakai sebagai dasar keputusan final."
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Sebagian laporan unit X lolos audit substansi. Semua laporan yang lolos audit substansi memiliki jejak sumber yang dapat ditelusuri. Oleh sebab itu, sebagian laporan unit X memiliki jejak sumber yang dapat ditelusuri. Premis tentang larangan penggunaan laporan tanpa jejak sumber memperkuat konteks pengendalian, tetapi tidak diperlukan untuk menarik kesimpulan utama."
+            "explanation": "Premis ketiga menyatakan bahwa sebagian laporan unit X lolos audit substansi. Menurut premis pertama, setiap laporan yang lolos audit substansi pasti memiliki jejak sumber yang dapat ditelusuri. Maka, sebagian laporan unit X pasti memiliki jejak sumber yang dapat ditelusuri. Premis kedua hanya melarang penggunaan laporan yang tidak memiliki jejak sumber; premis itu tidak menyatakan bahwa semua laporan yang memiliki jejak sumber otomatis boleh menjadi dasar keputusan final."
         },
         {
             "uid": "TIU-HC3-018",
@@ -3458,21 +3476,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Kurva y = x² − 6x + 5 dan garis y = −x + 5 berpotongan di dua titik. Berapakah luas daerah yang dibatasi oleh kedua grafik tersebut?",
             "options": [
-                "25",
-                "50/3",
-                "125/6",
-                "125/8",
-                "175/6"
+            "25",
+            "50/3",
+            "125/6",
+            "125/8",
+            "175/6"
             ],
             "correctIndex": 2,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Titik potong diperoleh dari x² − 6x + 5 = −x + 5, sehingga x² − 5x = 0 dan x = 0 atau x = 5. Pada interval tersebut, garis berada di atas parabola. Luas daerah adalah integral selisih fungsi: ∫₀⁵ [(-x + 5) − (x² − 6x + 5)] dx = ∫₀⁵ (5x − x²) dx = [5x²/2 − x³/3]₀⁵ = 125/2 − 125/3 = 125/6 satuan luas."
+            "explanation": "Titik potong diperoleh dengan menyamakan kedua persamaan: x² − 6x + 5 = −x + 5, sehingga x² − 5x = 0 dan x = 0 atau x = 5. Selisih fungsi garis terhadap parabola adalah (−x + 5) − (x² − 6x + 5) = 5x − x². Nilai ini tidak negatif pada interval 0 sampai 5, sehingga garis berada di atas parabola. Luas daerah = ∫₀⁵(5x − x²) dx = [5x²/2 − x³/3]₀⁵ = 125/2 − 125/3 = 125/6 satuan luas."
         },
         {
             "uid": "TIU-HC3-019",
@@ -3480,21 +3498,21 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Akar-akar persamaan kuadrat x²−5x+3=0 adalah p dan q. Tanpa menentukan nilai p dan q satu per satu, nilai (p³+q³)/(p−q)² adalah …",
             "options": [
-                "16/3",
-                "125/13",
-                "80/7",
-                "80/13",
-                "25/13"
+            "16/3",
+            "125/13",
+            "80/7",
+            "80/13",
+            "25/13"
             ],
             "correctIndex": 3,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 80/13\n\nPenyelesaian: Dari persamaan kuadrat, p+q=5 dan pq=3. Maka p³+q³=(p+q)³−3pq(p+q)=125−45=80. Selain itu (p−q)²=(p+q)²−4pq=25−12=13. Nilai yang diminta =80/13."
+            "explanation": "Dari rumus Vieta untuk x² − 5x + 3 = 0 diperoleh p + q = 5 dan pq = 3. Pembilang dapat dihitung tanpa mencari akar: p³ + q³ = (p+q)³ − 3pq(p+q) = 5³ − 3(3)(5) = 80. Penyebutnya (p−q)² = (p+q)² − 4pq = 5² − 4(3) = 13. Jadi nilai pecahan tersebut adalah 80/13."
         },
         {
             "uid": "TIU-HC3-020",
@@ -3502,351 +3520,267 @@ const QUESTION_BANK = {
             "category": "Numerik",
             "question": "Perhatikan barisan berikut: 4, 7, 23, 28, 64, 71, .... Berapakah suku berikutnya?",
             "options": [
-                "136",
-                "127",
-                "143",
-                "126",
-                "135"
+            "136",
+            "127",
+            "143",
+            "126",
+            "135"
             ],
             "correctIndex": 4,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Kunci: 135.\n\nAturan pembentukannya adalah penambahan yang berselang-seling: pada langkah ganjil ditambahkan bilangan ganjil berurutan mulai dari 3, sedangkan pada langkah genap ditambahkan kuadrat bilangan genap berurutan mulai dari 4². Jadi, +3, +4², +5, +6², +7, lalu +8²=64. Sehingga suku berikutnya 71+64=135."
+            "explanation": "Perhatikan operasi yang berselang-seling. Pada langkah ganjil, ditambahkan bilangan ganjil berurutan: +3, +5, +7, dan seterusnya. Pada langkah genap, ditambahkan kuadrat bilangan genap berurutan: +4², +6², dan berikutnya +8². Polanya menghasilkan 4 + 3 = 7; 7 + 16 = 23; 23 + 5 = 28; 28 + 36 = 64; 64 + 7 = 71. Maka suku berikutnya = 71 + 64 = 135."
         },
         {
-            "uid": "TIU-HC3-021",
-            "subtest": "TIU",
-            "category": "Numerik",
-            "question": "Titik P terletak pada garis y = x − 1 dan berjarak sama dari titik A(0, 0) dan B(6, 8). Berapakah koordinat x titik P?",
-            "options": [
-                "29/7",
-                "33/7",
-                "31/7",
-                "25/7",
-                "27/7"
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kunci: 29/7.\n\nKarena P=(x,x−1) berjarak sama dari A(0,0) dan B(6,8), x²+(x−1)²=(x−6)²+(x−9)². Penyederhanaan memberi 28x=116, sehingga x=29/7."
+            uid: "TIU-HC3-021",
+            subtest: "TIU",
+            category: "Numerik",
+            question: "Titik P terletak pada garis y = x − 1 dan berjarak sama dari titik A(0, 0) dan B(6, 8). Berapakah koordinat x titik P?",
+            options: ["29/7", "33/7", "31/7", "25/7", "27/7"],
+            correctIndex: 0,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "Karena P berjarak sama dari A dan B, berlaku PA² = PB². Dengan P = (x, x − 1), diperoleh x² + (x − 1)² = (x − 6)² + (x − 9)². Ekspansi menghasilkan 2x² − 2x + 1 = 2x² − 30x + 117. Setelah suku sejenis disederhanakan, diperoleh 28x = 116. Jadi x = 116/28 = 29/7."
         },
         {
-            "uid": "TIU-HC3-022",
-            "subtest": "TIU",
-            "category": "Numerik",
-            "question": "Sebuah instansi menggabungkan data permohonan dari tiga kanal: 150 permohonan melalui kanal daring, 110 melalui loket, dan 95 melalui aplikasi bergerak. Audit menemukan 40 permohonan tercatat pada daring dan loket, 35 pada daring dan aplikasi, 25 pada loket dan aplikasi, serta 15 permohonan tercatat pada ketiga kanal sekaligus. Setelah seluruh duplikasi lintas kanal dihapus, berapa jumlah permohonan unik?",
-            "options": [
-                "255 permohonan",
-                "260 permohonan",
-                "270 permohonan",
-                "275 permohonan",
-                "285 permohonan"
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Gunakan prinsip inklusi–eksklusi tiga himpunan. Jumlah awal seluruh catatan adalah 150 + 110 + 95 = 355. Kurangi irisan berpasangan: 40 + 35 + 25 = 100, sehingga tersisa 255. Namun, 15 permohonan yang tercatat pada ketiga kanal telah terkurangi terlalu banyak dalam pengurangan irisan berpasangan, sehingga harus ditambahkan kembali satu kali. Jumlah unik = 355 − 100 + 15 = 270 permohonan."
+            uid: "TIU-HC3-022",
+            subtest: "TIU",
+            category: "Numerik",
+            question: "Sebuah instansi menggabungkan data permohonan dari tiga kanal: 150 permohonan melalui kanal daring, 110 melalui loket, dan 95 melalui aplikasi bergerak. Audit menemukan 40 permohonan tercatat pada daring dan loket, 35 pada daring dan aplikasi, 25 pada loket dan aplikasi, serta 15 permohonan tercatat pada ketiga kanal sekaligus. Setelah seluruh duplikasi lintas kanal dihapus, berapa jumlah permohonan unik?",
+            options: ["255 permohonan", "260 permohonan", "270 permohonan", "275 permohonan", "285 permohonan"],
+            correctIndex: 2,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "Gunakan prinsip inklusi–eksklusi tiga himpunan: |A ∪ B ∪ C| = |A| + |B| + |C| − |A ∩ B| − |A ∩ C| − |B ∩ C| + |A ∩ B ∩ C|. Substitusikan data: 150 + 110 + 95 − 40 − 35 − 25 + 15 = 270. Irisan tiga kanal ditambahkan kembali karena sebelumnya telah terkurangi tiga kali, padahal seharusnya hanya dihitung satu kali. Jadi jumlah permohonan unik adalah 270."
         },
         {
-            "uid": "TIU-HC3-023",
-            "subtest": "TIU",
-            "category": "Numerik",
-            "question": "Sebuah persamaan kuadrat x² − 8x + k = 0 memiliki dua akar real p dan q. Jika p² + q² = 40, nilai k adalah …",
-            "options": [
-                "14",
-                "16",
-                "12",
-                "18",
-                "10"
-            ],
-            "correctIndex": 2,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kunci: 12\n\nPenyelesaian: Menurut rumus Vieta, p+q=8 dan pq=k. Karena p²+q²=(p+q)²−2pq, maka 40=64−2k. Jadi 2k=24 dan k=12."
+            uid: "TIU-HC3-023",
+            subtest: "TIU",
+            category: "Numerik",
+            question: "Sebuah persamaan kuadrat x² − 8x + k = 0 memiliki dua akar real p dan q. Jika p² + q² = 40, nilai k adalah …",
+            options: ["14", "16", "12", "18", "10"],
+            correctIndex: 2,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "Berdasarkan rumus Vieta, jumlah akar p + q = 8 dan hasil kali akar pq = k. Gunakan identitas p² + q² = (p + q)² − 2pq. Diperoleh 40 = 8² − 2k = 64 − 2k. Maka 2k = 24 dan k = 12. Diskriminannya adalah 64 − 48 = 16, sehingga kedua akar memang real."
         },
         {
-            "uid": "TIU-HC3-024",
-            "subtest": "TIU",
-            "category": "Numerik",
-            "question": "Lima unit mencatat waktu penyelesaian (hari): 8, 11, 13, 17, dan x. Rata-rata kelima unit adalah 14 hari. Setelah nilai x diketahui, berapakah median waktu penyelesaian?",
-            "options": [
-                "13 hari",
-                "14 hari",
-                "15 hari",
-                "17 hari",
-                "18 hari"
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Jumlah lima data harus 5×14=70 hari. Empat data yang diketahui berjumlah 8+11+13+17=49 hari, sehingga x=70−49=21 hari. Setelah diurutkan, datanya menjadi 8, 11, 13, 17, 21. Karena terdapat lima data, median adalah data ketiga, yaitu 13 hari."
+            uid: "TIU-HC3-024",
+            subtest: "TIU",
+            category: "Numerik",
+            question: "Lima unit mencatat waktu penyelesaian (hari): 8, 11, 13, 17, dan x. Rata-rata kelima unit adalah 14 hari. Setelah nilai x diketahui, berapakah median waktu penyelesaian?",
+            options: ["13 hari", "14 hari", "15 hari", "17 hari", "18 hari"],
+            correctIndex: 0,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "Jumlah seluruh data = 5 × 14 = 70 hari. Jumlah empat data yang diketahui = 8 + 11 + 13 + 17 = 49 hari. Dengan demikian, x = 70 − 49 = 21 hari. Urutan data setelah diurutkan adalah 8, 11, 13, 17, 21. Karena terdapat lima data, median merupakan data ketiga, yaitu 13 hari."
         },
         {
-            "uid": "TIU-HC3-025",
-            "subtest": "TIU",
-            "category": "Verbal — Analitis",
-            "question": "Lima agenda A, B, C, D, dan E dijadwalkan dalam lima slot berurutan. A harus dilaksanakan sebelum C dengan tepat satu agenda di antaranya; D dilaksanakan setelah B tetapi sebelum A; E tidak boleh berada pada slot pertama maupun terakhir; dan C tidak boleh berada pada slot keempat. Jika B dilaksanakan pada slot pertama, urutan agenda yang memenuhi seluruh ketentuan adalah …",
-            "options": [
-                "D–A–C–B–E",
-                "B–D–C–A–E",
-                "A–C–B–D–E",
-                "B–A–C–D–E",
-                "B–D–E–A–C"
-            ],
-            "correctIndex": 4,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "B menempati slot pertama. Karena D harus setelah B dan sebelum A, D menempati slot kedua atau ketiga. A harus sebelum C dengan tepat satu agenda di antaranya, sehingga pasangan A dan C harus berjarak dua slot. Dengan mempertimbangkan posisi D sebelum A, larangan C pada slot keempat, serta E yang tidak boleh berada di slot pertama maupun terakhir, diperoleh urutan B–D–E–A–C."
+            uid: "TIU-HC3-025",
+            subtest: "TIU",
+            category: "Verbal — Analitis",
+            question: "Lima agenda A, B, C, D, dan E dijadwalkan dalam lima slot berurutan. A harus dilaksanakan sebelum C dengan tepat satu agenda di antaranya; D dilaksanakan setelah B tetapi sebelum A; E tidak boleh berada pada slot pertama maupun terakhir; dan C tidak boleh berada pada slot keempat. Jika B dilaksanakan pada slot pertama, urutan agenda yang memenuhi seluruh ketentuan adalah …",
+            options: ["D–A–C–B–E", "B–D–C–A–E", "A–C–B–D–E", "B–A–C–D–E", "B–D–A–E–C"],
+            correctIndex: 4,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "B menempati slot pertama. Karena D harus setelah B tetapi sebelum A, maka D harus menempati slot kedua atau ketiga. A harus mendahului C dengan tepat satu agenda di antaranya, sehingga posisi C harus dua slot setelah A. C tidak boleh menempati slot keempat. Pada susunan B–D–A–E–C, posisi B, D, A, E, dan C berturut-turut adalah slot 1, 2, 3, 4, dan 5. A berada dua posisi sebelum C, D berada setelah B dan sebelum A, serta E berada di antara slot kedua dan kelima. Seluruh ketentuan terpenuhi."
         },
         {
-            "uid": "TIU-HC3-026",
-            "subtest": "TIU",
-            "category": "Numerik",
-            "question": "Jika x adalah bilangan real positif yang memenuhi x + 1/x = 4, berapakah nilai x⁵ + 1/x⁵?",
-            "options": [
-                "724",
-                "752",
-                "696",
-                "648",
-                "604"
-            ],
-            "correctIndex": 0,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "Kunci: 724\n\nPenyelesaian: Misalkan Sₙ=xⁿ+x⁻ⁿ. Dari x+x⁻¹=4, diperoleh S₂=4²−2=14. Selanjutnya S₃=4×14−4=52; S₄=4×52−14=194; S₅=4×194−52=724."
+            uid: "TIU-HC3-026",
+            subtest: "TIU",
+            category: "Numerik",
+            question: "Jika x adalah bilangan real positif yang memenuhi x + 1/x = 4, berapakah nilai x⁵ + 1/x⁵?",
+            options: ["724", "752", "696", "648", "604"],
+            correctIndex: 0,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "Misalkan Sₙ = xⁿ + x⁻ⁿ. Berlaku relasi Sₙ = (x + 1/x)Sₙ₋₁ − Sₙ₋₂. Diketahui S₀ = 2 dan S₁ = 4. Maka S₂ = 4 × 4 − 2 = 14; S₃ = 4 × 14 − 4 = 52; S₄ = 4 × 52 − 14 = 194; dan S₅ = 4 × 194 − 52 = 724. Jadi nilai yang dicari adalah 724."
         },
         {
-            "uid": "TIU-HC3-027",
-            "subtest": "TIU",
-            "category": "Verbal — Analitis",
-            "question": "Enam presentasi A, B, C, D, E, dan F dijadwalkan dalam enam slot berurutan. B dilaksanakan tepat setelah D; A harus dilaksanakan sebelum C; E dilaksanakan setelah B tetapi sebelum F; C tidak boleh menempati slot terakhir; dan D harus dilaksanakan sebelum A. Jika F menempati slot keenam, urutan yang memenuhi seluruh ketentuan adalah …",
-            "options": [
-                "D–B–A–E–C–F",
-                "D–B–E–A–C–F",
-                "A–D–B–E–C–F",
-                "D–A–B–E–C–F",
-                "D–B–E–C–A–F"
-            ],
-            "correctIndex": 1,
-            "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
-            ],
-            "explanation": "F menempati slot keenam, sedangkan E harus berada setelah B dan sebelum F. Pasangan D–B harus berurutan dan D harus mendahului A. Karena A juga harus mendahului C, susunan D–B–E–A–C–F memenuhi seluruh hubungan urutan dan batasan posisi yang diberikan."
+            uid: "TIU-HC3-027",
+            subtest: "TIU",
+            category: "Verbal — Analitis",
+            question: "Enam presentasi A, B, C, D, E, dan F dijadwalkan dalam enam slot berurutan. B dilaksanakan tepat setelah D; A harus dilaksanakan sebelum C; E dilaksanakan setelah B tetapi sebelum F; C tidak boleh menempati slot terakhir; dan D harus dilaksanakan sebelum A. Jika F menempati slot keenam, urutan yang memenuhi seluruh ketentuan adalah …",
+            options: ["D–B–A–C–F–E", "D–B–E–A–C–F", "A–D–B–E–C–F", "D–A–B–E–C–F", "D–B–E–C–A–F"],
+            correctIndex: 1,
+            optionScores: [0, 0, 0, 0, 0],
+            explanation: "F harus menempati slot keenam. D harus tepat sebelum B dan harus berada sebelum A. E harus setelah B tetapi sebelum F. Pada susunan D–B–E–A–C–F, urutannya adalah D pada slot pertama, B pada slot kedua, E pada slot ketiga, A pada slot keempat, C pada slot kelima, dan F pada slot keenam. B tepat setelah D, A sebelum C, E setelah B dan sebelum F, C bukan di slot terakhir, serta D sebelum A. Seluruh ketentuan terpenuhi."
         },
         {
             "uid": "TIU-HC3-028",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56.0\" cy=\"12.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"25.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"38.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"36.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"49.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"75.5\" cy=\"51.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"30.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"43.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"56.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"69.0\" cy=\"64.0\" r=\"3.5\" fill=\"#2563eb\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah titik mengikuti 1, 2, 4, 7 dengan pertambahan +1, +2, +3; berikutnya +4 sehingga menjadi 11. Opsi lain salah menghitung selisih atau jumlah akhir.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Jumlah titik pada empat panel berturut-turut adalah 1, 2, 4, dan 7. Pertambahannya membentuk pola +1, +2, +3, sehingga tahap berikutnya bertambah 4 titik: 7 + 4 = 11. Konfigurasi lanjutan mengisi tiga posisi yang tersisa pada baris keempat dan satu posisi awal pada baris kelima. Jadi jumlah titik yang benar adalah 11."
         },
         {
             "uid": "TIU-HC3-029",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 15)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 40)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 65)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 40)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 65)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 15)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 65)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 15)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 40)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 15)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 40)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 65)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 40)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 65)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 15)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 65)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 15)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 40)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 15)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 40)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 65)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 40)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 65)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 15)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g><circle cx=\"66\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 65)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 15)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 40)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g><circle cx=\"82\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 40)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 65)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 15)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 65)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 15)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 40)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 15)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 40)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 65)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 40)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 65)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 15)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g><circle cx=\"66\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><g transform=\"translate(56 65)\"><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#2563eb\"/></g><g transform=\"translate(56 15)\"><rect x=\"-7\" y=\"-7\" width=\"14\" height=\"14\" fill=\"#ea580c\"/></g><g transform=\"translate(56 40)\"><polygon points=\"0,-8 8,7 -8,7\" fill=\"#16a34a\"/></g><circle cx=\"82\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Urutan posisi berulang setiap tiga tahap. Setelah panel keempat kembali ke susunan awal, panel kelima harus bergeser satu posisi ke bawah secara siklis. Pengecoh menunjukkan pergeseran yang salah atau urutan terbalik.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Ketiga bentuk bergeser satu posisi ke bawah secara siklis pada setiap tahap: lingkaran, persegi, dan segitiga masing-masing berpindah ke posisi berikutnya, sedangkan bentuk yang melewati posisi terbawah kembali ke posisi teratas. Panel keempat mengulang susunan panel pertama. Karena itu, panel berikutnya mengulang susunan panel kedua: lingkaran di tengah, persegi di bawah, dan segitiga di atas."
         },
         {
             "uid": "TIU-HC3-030",
             "subtest": "TIU",
-            "category": "Figural — Serial",
+            "category": "Figural",
             "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><circle cx=\"40\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><circle cx=\"40\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"9\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"68\" y=\"9\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"20\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"44\" y=\"30\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"30\" width=\"19\" height=\"17\" fill=\"#2563eb\" stroke=\"#64748b\"/><rect x=\"20\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"44\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/><rect x=\"68\" y=\"51\" width=\"19\" height=\"17\" fill=\"#f1f5f9\" stroke=\"#64748b\"/></svg>"
             ],
             "correctIndex": 1,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Tiga kotak aktif membentuk konfigurasi yang bergerak secara siklis pada kisi. Polanya bergantian antara pasangan kotak pada dua sudut dengan satu kotak di pusat, dan tiga kotak pada sisi-sisi kisi. Setelah konfigurasi keempat, susunan berikutnya menempatkan dua kotak pada sudut bawah dan satu kotak di pusat."
+            "explanation": "Anggap sembilan sel dibaca berurutan dari kiri ke kanan, dimulai dari baris teratas. Pada setiap tahap, ketiga sel biru bergeser satu indeks ke kanan: P1 berada pada indeks 0, 2, dan 4; P2 pada 1, 3, dan 5; P3 pada 2, 4, dan 6; P4 pada 3, 5, dan 7. Maka tahap berikutnya menempati indeks 4, 6, dan 8, yaitu sel tengah, kiri bawah, dan kanan bawah."
         },
         {
             "uid": "TIU-HC3-031",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84 M32 16 L80 64\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84 M32 16 L80 64 M32 64 L80 16\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati urutan gambar berikut. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,22.0 70.7,47.5 41.3,47.5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"68.0,27.0 60.4,55.4 39.6,34.6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"73.0,39.0 47.5,53.7 47.5,24.3\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"64\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"68.0,51.0 39.6,43.4 60.4,22.6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"64\" r=\"5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84 M32 16 L80 64 M32 64 L80 16\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84 M32 16 L80 64\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M56 12 V68 M28 40 H84 M32 16 L80 64 M32 64 L80 16\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"56\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,56.0 41.3,30.5 70.7,30.5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,56.0 41.3,30.5 70.7,30.5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"68.0,51.0 39.6,43.4 60.4,22.6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,56.0 41.3,30.5 70.7,30.5\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"64\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"44.0,51.0 51.6,22.6 72.4,43.4\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#ea580c\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Tahap keempat telah memuat keempat sumbu utama. Karena pola jumlah sumbu telah mencapai seluruh posisi yang tersedia, tahap kelima mempertahankan empat garis tersebut; tidak ada dasar untuk menghilangkan atau menambahkan sumbu baru.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Dua pola berlangsung bersamaan. Segitiga berputar 45° searah jarum jam pada setiap tahap: menghadap atas, serong kanan atas, kanan, lalu serong kanan bawah. Tahap berikutnya menghadap bawah. Penanda oranye bergerak searah jarum jam melalui sudut kiri atas, kanan atas, kanan bawah, dan kiri bawah, lalu kembali ke kiri atas. Jadi gambar berikutnya harus menampilkan segitiga menghadap bawah dan penanda di sudut kiri atas."
         },
         {
             "uid": "TIU-HC3-032",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M46.0 20 L66.0 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"46.0\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M43.5 60 L68.5 60\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"43.5\" cy=\"60\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M41.0 20 L71.0 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"41.0\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M38.5 60 L73.5 60\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"38.5\" cy=\"60\" r=\"4\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati urutan gambar berikut. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"53\" width=\"14\" height=\"12\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"47\" width=\"14\" height=\"18\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"41\" width=\"14\" height=\"24\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"18\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"51\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"43\" width=\"14\" height=\"22\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"35\" width=\"14\" height=\"30\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"37\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"49\" width=\"14\" height=\"16\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"39\" width=\"14\" height=\"26\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"29\" width=\"14\" height=\"36\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"56\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"47\" width=\"14\" height=\"18\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"35\" width=\"14\" height=\"30\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"23\" width=\"14\" height=\"42\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M36.0 20 L76.0 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M36.0 60 L76.0 60\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"60\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M38.5 20 L73.5 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"38.5\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M33.5 20 L78.5 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"33.5\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M36.0 20 L76.0 20\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"20\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"82\" cy=\"10\" r=\"4\" fill=\"#ef4444\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"45\" width=\"14\" height=\"20\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"31\" width=\"14\" height=\"34\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"17\" width=\"14\" height=\"48\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"94\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"45\" width=\"14\" height=\"20\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"33\" width=\"14\" height=\"32\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"17\" width=\"14\" height=\"48\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"94\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"45\" width=\"14\" height=\"20\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"31\" width=\"14\" height=\"34\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"19\" width=\"14\" height=\"46\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"94\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"45\" width=\"14\" height=\"20\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"31\" width=\"14\" height=\"34\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"17\" width=\"14\" height=\"48\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><line x1=\"15\" y1=\"65\" x2=\"97\" y2=\"65\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"21\" y=\"43\" width=\"14\" height=\"22\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"49\" y=\"31\" width=\"14\" height=\"34\" rx=\"2\" fill=\"#2563eb\"/><rect x=\"77\" y=\"17\" width=\"14\" height=\"48\" rx=\"2\" fill=\"#2563eb\"/><circle cx=\"94\" cy=\"15\" r=\"5\" fill=\"#ea580c\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Panjang ruas bertambah 5 satuan dari 20, 25, 30, 35 menjadi 40. Penanda berganti posisi atas–bawah sehingga tahap kelima kembali ke posisi atas. Pengecoh salah pada panjang atau posisi penanda.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Tinggi tiga batang bertambah dengan selisih tetap yang berbeda. Batang pertama bertambah 2 satuan: 12, 14, 16, 18, sehingga berikutnya 20. Batang kedua bertambah 4 satuan: 18, 22, 26, 30, sehingga berikutnya 34. Batang ketiga bertambah 6 satuan: 24, 30, 36, 42, sehingga berikutnya 48. Penanda oranye bergerak ke kanan satu posisi setiap tahap; setelah posisi 18, 37, 56, dan 75, penanda berikutnya berada di posisi 94."
         },
         {
             "uid": "TIU-HC3-033",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:2px\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L56.0 22.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L56.0 52.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"10\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L65.0 24.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L66.4 46.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"40\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L71.6 31.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L66.4 34.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"68\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;gap:3px;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"82\" height=\"70\" viewBox=\"-8 -7 98 84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"80\" height=\"68\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L74.0 40.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L56.0 28.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"40\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;color:#64748b;margin:0 4px\">→</span><span style=\"font-size:11px;color:#64748b\">?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati urutan gambar berikut. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"17.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"56.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"13\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"73.0\" y2=\"24.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"69.0\" y2=\"48.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"41\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"80.0\" y2=\"41.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"69.0\" y2=\"33.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"69\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"73.0\" y2=\"58.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"26.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"41\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L71.6 49.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L45.6 34.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"10\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L65.0 55.6\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L45.6 34.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"10\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L71.6 49.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L50.0 29.6\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"10\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L71.6 49.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L45.6 34.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"40\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"40\" r=\"27\" fill=\"white\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M56.0 17.0 L56.0 14.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 20.1 L69.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 28.5 L78.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M79.0 40.0 L82.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M75.9 51.5 L78.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M67.5 59.9 L69.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56.0 63.0 L56.0 66.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 59.9 L43.0 62.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 51.5 L33.5 53.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M33.0 40.0 L30.0 40.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M36.1 28.5 L33.5 27.0\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M44.5 20.1 L43.0 17.5\" stroke=\"#64748b\" stroke-width=\"1.4\"/><path d=\"M56 40 L74.0 40.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M56 40 L44.0 40.0\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"10\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"65.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"43.0\" y2=\"33.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"13\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"65.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"43.0\" y2=\"33.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"41\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"73.0\" y2=\"58.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"26.0\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"13\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"56.0\" y2=\"65.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"43.0\" y2=\"33.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"41\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><circle cx=\"56\" cy=\"41\" r=\"29\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"41\" x2=\"39.0\" y2=\"58.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"41\" x2=\"43.0\" y2=\"33.5\" stroke=\"#16a34a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"13\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"56\" cy=\"41\" r=\"3\" fill=\"#334155\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Pola menghasilkan sudut jarum pertama 120° dan sudut jarum kedua −60°. Posisi titik penanda juga mengikuti urutan tersendiri hingga kembali atau berpindah ke posisi 1 sebagaimana ditunjukkan rangkaian. Ketiga perubahan tersebut harus konsisten pada saat yang sama.\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Tiga atribut berubah secara teratur. Jarum biru berputar 45° searah jarum jam pada setiap tahap, sehingga setelah posisi atas, serong kanan atas, kanan, dan serong kanan bawah, posisinya menjadi bawah. Jarum hijau berputar 60° berlawanan arah jarum jam pada setiap tahap; setelah posisi bawah, serong kanan bawah, serong kanan atas, dan atas, posisinya menjadi serong kiri atas. Titik oranye berpindah searah jarum jam dari atas ke kanan, bawah, kiri, lalu kembali ke atas. Ketiga perubahan harus muncul bersamaan."
         },
         {
             "uid": "TIU-HC3-034",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"28\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"84\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"80\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"44\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"76\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"72\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati urutan gambar berikut. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><circle cx=\"28\" cy=\"62\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><circle cx=\"28\" cy=\"41\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"28\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"56\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"72\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"64\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M20 40 H92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"40\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"68\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"84\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"84\" cy=\"41\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"56\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"84\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><rect x=\"20\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"13\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"34\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"20\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><rect x=\"48\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#94a3b8\"/><rect x=\"76\" y=\"55\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#2563eb\" stroke=\"#94a3b8\"/><circle cx=\"84\" cy=\"20\" r=\"3.5\" fill=\"#ea580c\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Titik biru bergerak 8 satuan ke kanan: 28, 36, 44, 52, 60. Titik oranye bergerak 4 satuan ke kiri: 84, 80, 76, 72, 68. Dengan meneruskan kedua laju dan arah secara independen, pasangan koordinat berikutnya adalah (60, 68).\n\nCara mengevaluasi pilihan: cocokkan seluruh atribut secara bersamaan, bukan hanya satu ciri. Periksa jumlah dan bentuk elemen, orientasi, pola isian, serta posisi penanda sesuai atribut yang muncul pada urutan. Pengecoh dapat tampak mirip karena hanya mengubah satu atribut; satu penyimpangan saja membuat konfigurasi tidak melanjutkan pola secara utuh."
+            "explanation": "Jumlah kotak biru bertambah satu pada setiap tahap. Urutan kotak yang ditambahkan adalah kiri atas, tengah, kanan bawah, kanan atas, lalu tengah kanan. Dengan demikian, tahap berikutnya memuat lima kotak biru pada posisi tersebut. Secara terpisah, titik oranye bergerak dari kiri bawah ke kiri tengah, kiri atas, tengah atas, lalu kanan atas. Jadi konfigurasi berikutnya harus memiliki lima kotak biru dan titik oranye di sudut kanan atas."
         },
         {
             "uid": "TIU-HC3-035",
             "subtest": "TIU",
-            "category": "Figural — Serial",
-            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati informasi visual berikut. Tentukan jawaban yang paling tepat.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M48 40 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
+            "category": "Figural",
+            "question": "<div><div style=\"font-weight:600;margin-bottom:6px\">Cermati urutan gambar berikut. Tentukan konfigurasi yang melanjutkan pola.</div><div style=\"display:flex;flex-wrap:wrap;align-items:center\"><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P1</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P2</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P3</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/></svg></div><div style=\"display:inline-flex;flex-direction:column;align-items:center;margin:2px\"><span style=\"font-size:10px;color:#64748b\">P4</span><svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg></div><span style=\"font-size:20px;margin:0 4px\">→ ?</span></div></div>",
             "options": [
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M48 40 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56 48 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M48 40 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M48 40 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56 48 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M64 56 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M48 40 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M56 48 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><circle cx=\"56\" cy=\"40\" r=\"4\" fill=\"#ea580c\"/></svg>",
-                "<svg width=\"112\" height=\"82\" viewBox=\"-11 -8 134 98\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><path d=\"M24 16 V64 H72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M32 24 V64 H72\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/><path d=\"M40 32 V64 H72\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3\"/></svg>"
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"65.5,36.9 61.9,48.1 50.1,48.1 46.5,36.9 56.0,30.0\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"65.5,36.9 61.9,48.1 50.1,48.1 46.5,36.9 56.0,30.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"66.0,40.0 59.1,49.5 47.9,45.9 47.9,34.1 59.1,30.5\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>",
+            "<svg width=\"112\" height=\"82\" viewBox=\"0 0 112 82\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"110\" height=\"80\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\"/><polygon points=\"56.0,14.0 80.7,32.0 71.3,61.0 40.7,61.0 31.3,32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"62.8,19.1 78.0,40.0 62.8,60.9 38.2,52.9 38.2,27.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"66.6,25.4 73.1,45.6 56.0,58.0 38.9,45.6 45.4,25.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"67.3,31.8 67.3,48.2 51.7,53.3 42.0,40.0 51.7,26.7\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"65.5,36.9 61.9,48.1 50.1,48.1 46.5,36.9 56.0,30.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/></svg>"
             ],
             "correctIndex": 0,
             "optionScores": [
-                0,
-                0,
-                0,
-                0,
-                0
+            0,
+            0,
+            0,
+            0,
+            0
             ],
-            "explanation": "Jumlah bentuk siku bertingkat bertambah satu pada setiap panel: P1 memuat 1 bentuk, P2 memuat 2 bentuk, P3 memuat 3 bentuk, dan P4 memuat 4 bentuk. Karena itu panel berikutnya harus memuat 5 bentuk siku."
+            "explanation": "Setiap tahap menambahkan satu pentagon yang lebih kecil di dalam pentagon sebelumnya. Orientasi pentagon bertambah 18° searah jarum jam pada setiap tahap: 0°, 18°, 36°, dan 54°, sehingga pentagon berikutnya berorientasi 72°. Warna garis berulang dalam siklus biru, oranye, hijau, biru, sehingga bentuk kelima harus berwarna oranye. Jawaban harus memenuhi ukuran, orientasi, dan warna sekaligus."
         }
     ],
     "TKP": [
@@ -3856,21 +3790,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Anda menjadi petugas loket saat antrean panjang. Seorang warga lanjut usia gagal menyelesaikan verifikasi digital karena tidak memahami instruksi pada layar. Petugas pendamping sedang membantu pemohon lain, sedangkan rekan menyarankan warga itu kembali bersama keluarga. Tindakan Anda …",
             "options": [
-                "Menjelaskan bagian instruksi yang paling sulit, lalu meminta warga mencoba kembali sambil tetap memantau apakah prosesnya berhasil.",
-                "Menghubungkan warga dengan petugas pendamping dan menyampaikan kendala spesifik agar bantuan dapat diberikan tanpa mengulang proses dari awal.",
-                "Mengatur antrean agar rekan yang tersedia dapat mendampingi warga, kemudian memeriksa apakah prosedur tersebut dapat diselesaikan pada kunjungan itu.",
-                "Mendampingi warga menyelesaikan verifikasi dengan tetap mengelola antrean dan memastikan bantuan tidak mengurangi hak pemohon lain.",
-                "Mendampingi penyelesaian sesuai kebutuhan, mencatat hambatan yang berulang, dan mengusulkan perbaikan instruksi atau akses bantuan agar kendala serupa berkurang."
+                "Menguraikan instruksi pada layar dengan bahasa sederhana, lalu meminta warga melanjutkan sendiri dan memeriksa hasilnya setelah beberapa saat.",
+                "Menghubungi petugas pendamping, menyampaikan tahap verifikasi yang membuat warga kesulitan, lalu mengatur agar warga mendapat giliran bantuan berikutnya.",
+                "Mendampingi warga menjalani verifikasi langkah demi langkah, sambil memberi informasi kepada antrean mengenai perkiraan waktu dan meminta rekan membantu mengatur giliran.",
+                "Mengajak rekan membagi tugas sementara agar satu petugas mendampingi warga sampai proses selesai dan petugas lain menjaga antrean tetap berjalan.",
+                "Mendampingi warga sesuai kebutuhannya sampai verifikasi selesai, menjaga agar antrean tetap tertib, lalu mencatat hambatan digital tersebut untuk diusulkan perbaikannya."
             ],
             "correctIndex": null,
             "optionScores": [
                 1,
-                3,
                 2,
+                3,
                 4,
                 5
             ],
-            "explanation": "Respons terbaik menggabungkan penyelesaian kebutuhan warga saat itu dengan perbaikan layanan yang mencegah hambatan berulang. Pendampingan harus disesuaikan dengan kebutuhan pengguna, tetap menjaga kelancaran antrean, dan menghasilkan masukan konkret bagi aksesibilitas prosedur digital."
+            "explanation": "Pilihan paling optimal menyelesaikan kebutuhan warga pada kunjungan itu, menjaga hak pemohon lain melalui pengelolaan antrean, dan menggunakan hambatan yang ditemukan sebagai bahan perbaikan layanan. Bantuan parsial atau pengaturan petugas tetap berguna, tetapi belum selalu memastikan proses warga selesai sekaligus mencegah kendala berulang."
         },
         {
             "uid": "TKP-002",
@@ -3878,21 +3812,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Seorang warga datang dengan nada marah karena dokumennya melewati tenggat yang dijanjikan. Pemeriksaan awal menunjukkan keterlambatan berasal dari kesalahan internal, tetapi unit teknis belum memastikan waktu pemulihan. Anda bertugas menerima pengaduan dan dapat mengoordinasikan tindak lanjut. Anda …",
             "options": [
-                "Meminta maaf atas keterlambatan, menjelaskan bahwa penyebab sedang diperiksa, lalu memberi kanal untuk memperoleh pembaruan status.",
-                "Mencatat keluhan dan segera meneruskannya kepada unit teknis, kemudian menyampaikan kepada warga bahwa tindak lanjut sedang diminta.",
-                "Mengakui adanya kesalahan internal, memeriksa dampaknya pada dokumen, dan meminta unit teknis menetapkan langkah koreksi sebelum memberi kepastian waktu.",
-                "Menjelaskan kondisi secara terbuka, menyampaikan estimasi yang telah diverifikasi, mengawal penyelesaian, dan memberi pembaruan bila estimasi berubah.",
-                "Meminta maaf, menawarkan prioritas penyelesaian sesuai ketentuan, dan menjelaskan bahwa penyebab keterlambatan akan dievaluasi setelah dokumen selesai."
+                "Meminta maaf, memeriksa status dokumen bersama warga, lalu menghubungi unit teknis untuk memperoleh informasi tindak lanjut yang dapat disampaikan.",
+                "Mencatat pengaduan secara lengkap, meminta unit teknis menetapkan langkah koreksi dan estimasi, lalu menyepakati waktu pembaruan dengan warga.",
+                "Mengakui adanya kesalahan internal, menjelaskan bagian proses yang sedang diperiksa, dan menawarkan kanal komunikasi agar warga dapat menanyakan perkembangan.",
+                "Meminta maaf, mengawal dokumen ke unit teknis, menyampaikan estimasi setelah dikonfirmasi, dan memberi pembaruan proaktif sampai penyelesaian tercapai.",
+                "Menghubungi atasan dan unit teknis untuk menentukan prioritas penanganan, lalu menyampaikan hasil koordinasi kepada warga setelah ada keputusan."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
                 3,
+                4,
+                2,
                 5,
-                4
+                1
             ],
-            "explanation": "Penanganan yang paling kuat tidak berhenti pada permintaan maaf atau penerusan keluhan. Warga perlu memperoleh informasi yang jujur, estimasi yang memiliki dasar, pengawalan sampai masalah selesai, serta pembaruan jika keadaan berubah. Evaluasi penyebab tetap penting, tetapi tidak boleh menggantikan tanggung jawab atas penyelesaian kasus yang sedang dihadapi."
+            "explanation": "Respons paling optimal menggabungkan pengakuan atas kesalahan, informasi yang telah diverifikasi, pengawalan aktif, dan pembaruan proaktif sampai dokumen selesai. Mencatat pengaduan, meminta penetapan estimasi, atau berkoordinasi dengan atasan merupakan langkah yang relevan, tetapi kurang lengkap jika warga belum memperoleh satu penanggung jawab yang mengawal kasus dan memberi kabar."
         },
         {
             "uid": "TKP-003",
@@ -3900,21 +3834,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Di luar jam loket, seorang warga datang dengan kebutuhan yang menurutnya mendesak. Anda masih berada di kantor, tetapi tidak memiliki kewenangan membuka seluruh jenis layanan setelah jam kerja. Ada petugas piket dan kanal penanganan darurat yang dapat dihubungi. Anda …",
             "options": [
-                "Menjelaskan jam layanan dan memberikan kontak petugas piket agar warga dapat meminta tindak lanjut sesuai prosedur.",
-                "Memeriksa jenis kebutuhan warga terlebih dahulu, lalu menentukan apakah ada langkah awal yang boleh dilakukan di luar jam loket.",
-                "Menghubungi petugas piket, menyampaikan ringkasan kebutuhan warga, dan memastikan warga mengetahui langkah serta tempat tindak lanjut.",
-                "Membantu bagian proses yang berada dalam kewenangan Anda, kemudian mengatur agar verifikasi lanjutan dilakukan melalui petugas berwenang.",
-                "Menilai tingkat urgensi, menghubungkan warga dengan kanal yang berwenang, dan memastikan serah-terima informasi dilakukan tanpa membuka akses di luar kewenangan."
+                "Memeriksa jenis kebutuhan dan batas kewenangan, lalu menghubungi petugas piket untuk memastikan apakah warga dapat memperoleh penanganan saat itu.",
+                "Menghubungi kanal penanganan darurat, menyampaikan kebutuhan warga, dan menjelaskan prosedur yang harus ditempuh untuk memperoleh layanan.",
+                "Meminta petugas piket mengambil alih penanganan, kemudian memberi warga informasi kontak dan lokasi tindak lanjut yang sesuai.",
+                "Melakukan langkah awal yang termasuk kewenangan Anda, lalu mencatat kebutuhan warga agar petugas piket dapat melanjutkan pemeriksaan.",
+                "Menilai urgensi kebutuhan, melakukan langkah awal yang diizinkan, dan menghubungkan warga dengan petugas atau kanal berwenang melalui serah-terima informasi yang jelas."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
                 3,
                 4,
                 2,
+                1,
                 5
             ],
-            "explanation": "Respons terbaik memastikan kebutuhan mendesak tidak diabaikan, tetapi tetap menjaga batas kewenangan dan keamanan proses. Penilaian urgensi, penghubungan dengan kanal yang tepat, serta serah-terima informasi yang jelas memberi kepastian tindak lanjut tanpa mengambil tindakan di luar prosedur."
+            "explanation": "Pilihan paling optimal memastikan urgensi dinilai, bantuan awal tetap berada dalam batas kewenangan, dan petugas berwenang menerima informasi yang cukup untuk melanjutkan tanpa membuat warga mengulang penjelasan. Menghubungi kanal atau petugas piket merupakan tindakan tepat, tetapi serah-terima yang lengkap dan langkah awal yang sah memberi kesinambungan layanan lebih baik."
         },
         {
             "uid": "TKP-004",
@@ -3922,21 +3856,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Anda menemukan bahwa informasi pada situs instansi berbeda dengan informasi yang diberikan petugas loket. Akibatnya, beberapa warga harus bolak-balik. Anda …",
             "options": [
-                "Meneruskan temuan kepada pengelola situs dan menyarankan petugas loket mengacu pada informasi di situs hingga ada pembaruan.",
-                "Melaporkan perbedaan kepada atasan dan menyampaikan kepada warga bahwa informasi masih perlu dikonfirmasi sebelum memberikan penjelasan lebih lanjut.",
-                "Sementara mengacu pada informasi di situs instansi karena dikelola secara resmi, sambil mencatat perbedaan tersebut untuk dikonfirmasi kepada petugas terkait.",
-                "Memeriksa ketentuan terbaru, mengoordinasikan koreksi pada kedua kanal, dan memastikan warga menerima informasi yang konsisten.",
-                "Menanyakan dasar informasi yang digunakan petugas loket dan mencocokkannya dengan ketentuan yang berlaku sebelum menjelaskan perbedaan kepada warga."
+                "Mengumpulkan contoh informasi yang berbeda dari kedua kanal, lalu meminta pengelola masing-masing kanal memeriksa sumber ketentuan yang digunakan.",
+                "Mencocokkan kedua informasi dengan ketentuan terbaru, menyampaikan hasil verifikasi kepada petugas loket, dan meminta pengelola situs memperbarui bagian yang tidak sesuai.",
+                "Melaporkan perbedaan kepada atasan disertai contoh kasus warga, lalu mengusulkan agar satu sumber resmi ditetapkan sebagai acuan sementara.",
+                "Menghubungi petugas loket dan pengelola situs untuk menyamakan informasi berdasarkan dokumen ketentuan yang berlaku, kemudian memeriksa kembali hasil pembaruannya.",
+                "Memeriksa ketentuan terbaru, mengoordinasikan koreksi pada kedua kanal, memberi penjelasan yang sama kepada warga terdampak, dan memastikan pembaruan telah diterapkan."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
                 2,
                 3,
-                5,
-                4
+                1,
+                4,
+                5
             ],
-            "explanation": "Inti penilaian: Warga memperoleh layanan yang setara, informasi yang jelas, dan kepastian penyelesaian.\nKarena itu, respons terbaik adalah: Memeriksa ketentuan terbaru, mengoordinasikan koreksi pada kedua kanal, dan memastikan warga menerima informasi yang konsisten."
+            "explanation": "Respons paling optimal tidak menganggap salah satu kanal otomatis benar. Ketentuan terbaru harus diverifikasi, kedua kanal diselaraskan, warga terdampak diberi informasi yang benar, dan hasil pembaruan diperiksa. Mengumpulkan bukti atau mengoordinasikan koreksi sudah tepat, tetapi belum lengkap bila informasi kepada warga dan verifikasi penerapan belum dipastikan."
         },
         {
             "uid": "TKP-005",
@@ -3944,21 +3878,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Seorang warga memberikan uang kepada petugas setelah memperoleh pelayanan yang menurutnya sangat baik. Ia menyebutnya sebagai tanda terima kasih. Anda …",
             "options": [
-                "Menerima pemberian sebagai ungkapan terima kasih pribadi karena pelayanan telah selesai dan warga tidak meminta layanan tambahan.",
-                "Menyarankan warga menyampaikan apresiasi melalui pesan atau surat kepada pimpinan, lalu menyerahkan penanganan pemberian uang kepada petugas piket.",
-                "Menolak dengan sopan, menjelaskan ketentuan gratifikasi yang berlaku, dan melaporkan pemberian jika termasuk kategori yang wajib dilaporkan.",
-                "Menerima pemberian bernilai kecil setelah memastikan warga tidak meminta imbalan atau perlakuan khusus, lalu mencari tahu apakah pemberian itu perlu dilaporkan.",
-                "Menolak pemberian di hadapan saksi, lalu berkonsultasi dengan unit pengendalian gratifikasi untuk memastikan prosedur pelaporannya."
+                "Menolak pemberian dengan sopan, menjelaskan bahwa petugas tidak dapat menerima uang, lalu mencatat identitas kejadian untuk dikonsultasikan kepada unit pengendalian gratifikasi.",
+                "Menolak pemberian, menyampaikan ketentuan yang berlaku kepada warga, dan meminta arahan petugas pengelola gratifikasi mengenai kewajiban pelaporan.",
+                "Menolak uang di hadapan saksi, mengamankan informasi terkait pemberian sesuai prosedur, lalu melaporkannya melalui mekanisme resmi yang berlaku.",
+                "Menjelaskan bahwa apresiasi dapat disampaikan melalui kanal pengaduan atau penghargaan resmi, kemudian mengonfirmasi kepada unit terkait apakah kejadian perlu dilaporkan.",
+                "Menolak dengan sopan, menjelaskan larangan dan prosedur gratifikasi secara proporsional, serta segera melaporkan pemberian melalui mekanisme resmi apabila termasuk kategori wajib lapor."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                2,
-                5,
                 3,
-                4
+                4,
+                2,
+                1,
+                5
             ],
-            "explanation": "Respons terbaik: Menolak dengan sopan, menjelaskan ketentuan gratifikasi yang berlaku, dan melaporkan pemberian jika termasuk kategori yang wajib dilaporkan.\nDengan cara tersebut, kebutuhan warga ditangani secara responsif tanpa mengabaikan ketentuan pelayanan."
+            "explanation": "Pilihan paling optimal menolak pemberian tanpa mempermalukan warga, menjelaskan ketentuan secara proporsional, dan memenuhi kewajiban pelaporan melalui mekanisme resmi. Konsultasi atau pencatatan merupakan langkah yang berguna, tetapi tidak boleh menggantikan pelaporan ketika pemberian termasuk kategori yang wajib dilaporkan."
         },
         {
             "uid": "TKP-006",
@@ -3966,21 +3900,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Unit Anda memiliki target penyelesaian dokumen yang tinggi. Untuk mengejar target, seorang rekan mengusulkan agar dokumen yang belum lengkap tetap diproses dan kekurangannya diperbaiki belakangan. Anda …",
             "options": [
-                "Menahan dokumen yang belum lengkap dan meminta pemohon mengurus kekurangannya sebelum proses dilanjutkan.",
-                "Memproses dokumen yang kekurangannya dianggap tidak mendasar, lalu meminta pemohon melengkapinya setelah target unit tercapai.",
-                "Tetap melakukan verifikasi yang diwajibkan, menelusuri penyederhanaan yang dibolehkan prosedur, dan menyampaikan hambatan target beserta usulan tindak lanjut.",
-                "Meminta atasan menetapkan apakah dokumen yang belum lengkap dapat diproses, lalu menjalankan keputusan sambil menyampaikan dampaknya terhadap target.",
-                "Menolak usulan memproses dokumen yang belum lengkap dan meminta pimpinan menetapkan langkah percepatan yang tetap memenuhi standar pemeriksaan."
+                "Memeriksa kelengkapan dokumen sesuai daftar periksa, lalu memberi tahu pemohon bagian yang perlu dilengkapi dan cara memperbaikinya.",
+                "Memilah kekurangan berdasarkan ketentuan, berkonsultasi dengan penanggung jawab verifikasi tentang dokumen yang dapat diperbaiki tanpa mengabaikan persyaratan, lalu mencatat tindak lanjutnya.",
+                "Menjaga seluruh tahapan verifikasi wajib, mengidentifikasi proses yang dapat disederhanakan secara sah, dan mengajukan usulan percepatan beserta dampaknya kepada pimpinan.",
+                "Meminta tim menyusun pembagian pemeriksaan berdasarkan jenis dokumen agar berkas lengkap dapat diproses lebih cepat sementara kekurangan berkas ditindaklanjuti.",
+                "Mengusulkan penyesuaian alur dan pembagian petugas kepada atasan, dengan tetap menahan tahapan yang mensyaratkan kelengkapan sampai dokumen memenuhi ketentuan."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
                 2,
+                3,
                 5,
-                4,
-                3
+                1,
+                4
             ],
-            "explanation": "Respons paling tepat: Tetap melakukan verifikasi yang diwajibkan, menelusuri penyederhanaan yang dibolehkan prosedur, dan menyampaikan hambatan target beserta usulan tindak lanjut.\nAlasannya, tindakan ini pelayanan tetap adil, transparan, dan dapat ditindaklanjuti."
+            "explanation": "Pilihan paling optimal menjaga seluruh verifikasi wajib sekaligus aktif mencari efisiensi yang dibolehkan prosedur dan menyampaikan solusi terukur untuk target unit. Memilah kekurangan, membagi pemeriksaan, atau mengusulkan penyesuaian alur juga konstruktif, tetapi harus tetap didasarkan pada standar verifikasi dan tidak menunda penanganan masalah sistemik."
         },
         {
             "uid": "TKP-007",
@@ -3988,21 +3922,21 @@ const QUESTION_BANK = {
             "category": "Sosial Budaya",
             "question": "Anda melayani warga yang tidak memahami bahasa Indonesia dengan baik. Ia membawa dokumen penting tetapi salah mengisi formulir. Anda …",
             "options": [
-                "Memperbaiki bagian yang keliru berdasarkan dokumen warga, lalu meminta warga menandatangani formulir hasil perbaikan.",
-                "Menghubungi petugas atau fasilitas penerjemahan yang tersedia untuk membantu komunikasi saat itu, tetapi belum memastikan kembali apakah warga memahami isi formulir sebelum proses diteruskan.",
-                "Menyarankan warga datang kembali dengan pendamping yang dapat membantu menerjemahkan, agar informasi pada formulir dapat dipastikan sebelum layanan dilanjutkan.",
-                "Membantu mengisi bagian formulir yang keliru berdasarkan dokumen warga, lalu meminta warga memeriksa dan menyetujui hasilnya sebelum diproses.",
-                "Menggunakan bahasa sederhana atau bantuan visual, memanfaatkan fasilitas penerjemahan yang tersedia, lalu memastikan warga memahami isi formulir."
+                "Menggunakan bahasa sederhana untuk menjelaskan bagian yang keliru, lalu meminta warga memperbaiki sendiri dengan pendampingan Anda.",
+                "Menghubungi fasilitas penerjemahan yang tersedia, mendampingi warga saat mengisi ulang bagian yang salah, dan meminta warga mengonfirmasi informasi sebelum formulir diproses.",
+                "Mencocokkan bagian formulir dengan dokumen pendukung, menjelaskan koreksi kepada warga, lalu meminta persetujuannya sebelum perubahan dicatat.",
+                "Menggunakan bahasa sederhana atau bantuan visual, memanfaatkan penerjemahan yang tersedia, dan meminta warga menjelaskan kembali informasi penting untuk memastikan pemahamannya sebelum menyetujui formulir.",
+                "Mengatur bantuan penerjemah untuk bagian yang belum dipahami, kemudian memeriksa bersama warga apakah setiap isian telah sesuai dengan dokumen dan maksudnya."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                3,
                 2,
-                4,
-                5
+                3,
+                1,
+                5,
+                4
             ],
-            "explanation": "Skor tertinggi diberikan pada tindakan yang mengatasi hambatan bahasa sekaligus memastikan warga memahami isi formulir sebelum menyetujuinya. Bantuan bahasa sederhana, visual, atau penerjemahan menjaga ketepatan data dan martabat warga. Menghubungkan warga dengan petugas penerjemah tanpa memeriksa pemahamannya merupakan bantuan parsial; meminta warga kembali bersama pendamping memindahkan beban akses kepada warga dan seharusnya menjadi pilihan yang lebih rendah jika bantuan instansi tersedia. Petugas juga tidak boleh mengisi atau mengubah pernyataan substantif tanpa konfirmasi dan persetujuan warga."
+            "explanation": "Pilihan paling optimal mengatasi hambatan bahasa sekaligus memeriksa pemahaman warga, bukan hanya menyelesaikan pengisian formulir. Penerjemahan, pencocokan dokumen, dan konfirmasi warga merupakan langkah penting; memastikan warga memahami isi dan menyetujui isian sebelum diproses memberi perlindungan paling menyeluruh terhadap ketepatan data dan hak warga."
         },
         {
             "uid": "TKP-008",
@@ -4010,21 +3944,21 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Dalam evaluasi pelayanan, warga mengeluhkan bahwa petugas sering memberikan jawaban berbeda untuk pertanyaan yang sama. Anda …",
             "options": [
-                "Menjelaskan bahwa petugas mungkin menggunakan cara penyampaian yang berbeda dan menyarankan warga mencatat informasi yang diterima tanpa meninjau kesesuaian sumbernya.",
-                "Menyarankan warga menghubungi petugas yang sama untuk pertanyaan lanjutan agar penjelasan yang diterima lebih konsisten.",
-                "Mengajukan usulan standardisasi jawaban kepada pimpinan dan menunggu persetujuan sebelum menyelaraskan penjelasan antarpetugas.",
-                "Menyusun panduan jawaban bersama dengan merujuk pada sumber informasi resmi, lalu mengevaluasi konsistensi penerapannya oleh petugas.",
-                "Mengingatkan rekan secara informal agar memeriksa sumber informasi sebelum menjawab pertanyaan warga."
+                "Mengumpulkan contoh pertanyaan yang mendapat jawaban berbeda, lalu membahasnya dalam pertemuan tim untuk menentukan sumber rujukan yang perlu digunakan.",
+                "Mengusulkan satu format jawaban dan meminta setiap petugas memeriksa informasi dari sumber resmi sebelum menyampaikannya kepada warga.",
+                "Menyusun panduan jawaban bersama berdasarkan sumber resmi, menetapkan mekanisme pembaruan ketika ketentuan berubah, dan mengevaluasi konsistensi penerapannya.",
+                "Mengajak petugas membandingkan jawaban yang selama ini diberikan, kemudian menyepakati penjelasan yang paling mudah dipahami warga selama sesuai ketentuan.",
+                "Menyampaikan temuan kepada koordinator dan menawarkan bantuan menyusun daftar pertanyaan umum beserta rujukan resmi untuk digunakan petugas."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
                 3,
                 2,
                 5,
-                4
+                4,
+                1
             ],
-            "explanation": "Tindakan yang dipilih: Menyusun panduan jawaban bersama dengan merujuk pada sumber informasi resmi, lalu mengevaluasi konsistensi penerapannya oleh petugas.\nLangkah tersebut tepat karena kebutuhan warga ditangani secara responsif tanpa mengabaikan ketentuan pelayanan."
+            "explanation": "Pilihan paling optimal menghasilkan panduan bersama yang bersumber resmi, memiliki mekanisme pembaruan, dan dievaluasi penerapannya. Mengumpulkan contoh, menyepakati format, atau menyusun daftar pertanyaan umum adalah kontribusi yang relevan, tetapi tanpa pengendalian pembaruan dan evaluasi, perbedaan jawaban dapat muncul kembali."
         },
         {
             "uid": "TKP-009",
@@ -4032,351 +3966,351 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Anda menemukan seorang warga berkebutuhan khusus kesulitan menggunakan fasilitas pelayanan yang tersedia. Belum ada petunjuk khusus dari atasan. Anda …",
             "options": [
-                "Mengarahkan warga melalui jalur pelayanan umum yang tersedia agar tata cara pelayanan tetap seragam bagi seluruh pengguna.",
-                "Meminta arahan petugas berwenang sebelum membantu dan menjelaskan kepada warga bahwa tata cara bantuan perlu dipastikan terlebih dahulu.",
-                "Menghubungi petugas lain yang lebih berpengalaman dalam mendampingi penyandang disabilitas dan meminta warga menunggu bantuannya.",
-                "Menjelaskan keterbatasan fasilitas yang ada dan menawarkan penjadwalan ulang saat petugas pendukung tersedia.",
-                "Mengidentifikasi hambatan yang dihadapi warga, memberi bantuan sesuai kebutuhan dan kewenangan, serta mengusulkan perbaikan aksesibilitas kepada unit terkait."
+                "Menanyakan hambatan yang dialami warga, lalu mendampingi penggunaan fasilitas yang tersedia selama bantuan tersebut sesuai kewenangan Anda.",
+                "Menghubungi petugas yang memahami kebutuhan aksesibilitas, menjelaskan kondisi warga, dan mengatur bantuan tanpa meminta warga mengulang proses.",
+                "Menilai kebutuhan bantuan bersama warga, menyesuaikan cara pelayanan dalam batas kewenangan, dan berkoordinasi dengan unit terkait untuk mengatasi hambatan fasilitas.",
+                "Menawarkan alternatif fasilitas atau jalur layanan yang dapat digunakan saat itu, kemudian menyampaikan keterbatasan akses kepada pengelola fasilitas.",
+                "Mendampingi warga menggunakan fasilitas yang paling sesuai, memastikan kebutuhannya terpenuhi tanpa mengurangi hak pengguna lain, lalu mengusulkan perbaikan aksesibilitas berdasarkan hambatan yang ditemukan."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
+                2,
                 3,
                 4,
-                2,
+                1,
                 5
             ],
-            "explanation": "Inti penilaian: Pelayanan tetap adil, transparan, dan dapat ditindaklanjuti.\nKarena itu, respons terbaik adalah: Mengidentifikasi hambatan yang dihadapi warga, memberi bantuan sesuai kebutuhan dan kewenangan, serta mengusulkan perbaikan aksesibilitas kepada unit terkait."
+            "explanation": "Respons paling optimal berangkat dari kebutuhan warga, memberi bantuan nyata dalam batas kewenangan, menjaga kesetaraan akses, dan mendorong perbaikan fasilitas. Koordinasi dengan petugas ahli atau penggunaan alternatif layanan juga tepat, tetapi harus dipastikan tidak sekadar memindahkan beban kepada warga dan tetap menghasilkan tindak lanjut aksesibilitas."
         },
         {
             "uid": "TKP-010",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Atasan meminta Anda mengubah tanggal pada laporan agar tampak sesuai jadwal yang telah ditetapkan. Ia menyatakan perubahan itu hanya untuk merapikan administrasi dan tidak mengubah isi laporan. Anda mengetahui tanggal tersebut merupakan jejak waktu pelaksanaan yang harus akurat. Anda …",
             "options": [
-                "Meminta penjelasan tertulis mengenai alasan perubahan dan menunda pengeditan sampai dasar koreksinya dapat diverifikasi.",
-                "Menolak mengubah tanggal yang tidak sesuai fakta, menjelaskan risiko pencatatan, dan menawarkan koreksi resmi yang meninggalkan jejak audit.",
-                "Menyimpan salinan dokumen asli, lalu meminta rekan memeriksa apakah perubahan tanggal tersebut berpengaruh pada validitas laporan.",
-                "Menyampaikan keberatan secara pribadi dan meminta atasan mempertimbangkan dampaknya sebelum dokumen disahkan.",
-                "Mengusulkan agar tanggal pelaksanaan dan tanggal penyelesaian dicantumkan terpisah sehingga kebutuhan administrasi dapat dipenuhi tanpa mengubah fakta."
+                "Meminta atasan menjelaskan dasar administrasi perubahan, lalu membandingkannya dengan dokumen pendukung sebelum menyetujui koreksi.",
+                "Menolak perubahan tanggal yang tidak sesuai fakta, menjelaskan risiko pencatatan, dan menawarkan koreksi resmi yang tetap meninggalkan jejak audit.",
+                "Mengusulkan pencantuman tanggal pelaksanaan dan tanggal penyelesaian secara terpisah, kemudian meminta persetujuan atasan agar format tersebut digunakan secara konsisten.",
+                "Mengarsipkan dokumen asli, mendiskusikan risiko perubahan dengan atasan, dan meminta unit tata usaha atau pengawasan memastikan prosedur koreksi yang sah.",
+                "Menyampaikan keberatan secara profesional, menunjukkan ketentuan pencatatan yang berlaku, dan mengajukan alternatif administrasi yang memenuhi kebutuhan tanpa mengubah fakta."
             ],
             "correctIndex": null,
             "optionScores": [
-                3,
-                5,
                 2,
+                5,
+                4,
                 1,
-                4
+                3
             ],
-            "explanation": "Tindakan yang paling tepat menjaga keakuratan catatan sekaligus menawarkan jalan keluar yang sah. Pemisahan antara tanggal pelaksanaan dan tanggal penyelesaian dapat memenuhi kebutuhan administrasi tanpa memalsukan jejak waktu. Koreksi harus dapat ditelusuri dan tidak mengaburkan fakta yang menjadi dasar pertanggungjawaban."
+            "explanation": "Pilihan paling optimal secara tegas menjaga keakuratan fakta, menjelaskan risiko, dan menawarkan jalur koreksi resmi yang dapat ditelusuri. Memisahkan tanggal pelaksanaan dan penyelesaian juga dapat menjadi solusi apabila sesuai ketentuan. Meminta dasar tertulis atau berkonsultasi membantu verifikasi, tetapi tidak boleh menunda penolakan terhadap perubahan yang telah diketahui tidak sesuai fakta."
         },
         {
             "uid": "TKP-011",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda mengetahui rekan kerja menerima fasilitas dari penyedia barang yang sedang mengikuti proses pengadaan di instansimu. Rekan tersebut mengatakan fasilitas itu tidak memengaruhi keputusannya. Anda …",
             "options": [
-                "Menyampaikan kekhawatiran melalui forum internal yang lebih luas agar instansi segera memberi perhatian.",
-                "Mengumpulkan informasi yang dapat diperoleh secara sah, lalu berkonsultasi dengan atasan atau unit pengawasan tentang penggunaan kanal pelaporan resmi sebelum mengajukan laporan.",
-                "Mengingatkan rekan tentang potensi konflik kepentingan dan melaporkannya melalui mekanisme yang ditetapkan.",
-                "Mencatat informasi yang diketahui dan menunggu hasil pengadaan sebelum memutuskan apakah perlu mengambil langkah berikutnya.",
-                "Mengingatkan rekan secara pribadi bahwa fasilitas dari peserta pengadaan dapat menimbulkan persepsi konflik kepentingan, tanpa meneruskan persoalan tersebut."
+            "Mengajak rekan membahas aturan penerimaan fasilitas, kemudian menyampaikan kekhawatiran kepada atasan apabila penjelasan yang diberikan belum memastikan bahwa fasilitas tersebut telah ditangani sesuai ketentuan.",
+            "Mencatat fakta yang Anda ketahui dan berkonsultasi dengan unit pengawasan mengenai kanal pelaporan yang tepat, kemudian menyampaikan laporan sesuai mekanisme yang berlaku.",
+            "Mengingatkan rekan tentang risiko konflik kepentingan, meminta agar fasilitas tersebut dilaporkan atau dikembalikan sesuai ketentuan, serta menyampaikan informasi faktual melalui kanal resmi.",
+            "Menyampaikan kekhawatiran kepada atasan langsung dengan menjelaskan informasi yang Anda ketahui, lalu mengikuti arahan mengenai langkah penanganan berikutnya.",
+            "Mengajak rekan mengembalikan fasilitas dan menyimpan catatan percakapan sebagai dokumentasi, kemudian memantau apakah persoalan serupa terulang."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                5,
-                2,
-                3
+            3,
+            4,
+            5,
+            2,
+            1
             ],
-            "explanation": "Respons paling tepat: Mengingatkan rekan tentang potensi konflik kepentingan dan melaporkannya melalui mekanisme yang ditetapkan.\nAlasannya, tindakan ini keputusan dapat dipertanggungjawabkan dan tidak mengorbankan integritas."
+            "explanation": "Pilihan paling kuat menggabungkan pencegahan langsung, penanganan fasilitas sesuai ketentuan, dan pelaporan faktual melalui kanal resmi. Konsultasi kanal pelaporan juga tepat, tetapi belum secepat tindakan yang sekaligus meminta penanganan fasilitas. Melapor kepada atasan tanpa tindak lanjut yang jelas masih bergantung pada arahan berikutnya. Mengajak rekan mengembalikan fasilitas dan memantau pengulangan belum memastikan konflik kepentingan tercatat dan ditangani secara resmi. Percakapan pribadi saja paling terbatas karena tidak menjamin adanya pengungkapan kepada pihak berwenang."
         },
         {
             "uid": "TKP-012",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menemukan kesalahan pada laporan yang sudah dikirim ke pimpinan. Kesalahan tersebut berasal dari kelalaianmu dan berpotensi memengaruhi keputusan. Anda …",
             "options": [
-                "Memberi tahu pimpinan bahwa ada bagian laporan yang perlu ditinjau kembali, lalu menunggu kesempatan untuk menjelaskan rinciannya.",
-                "Memperbaiki salinan file yang Anda miliki dan menyiapkannya untuk disampaikan, tetapi menunggu arahan sebelum meminta penggantian laporan yang sudah terkirim.",
-                "Segera memberi tahu pimpinan tentang kesalahan dan dampaknya, kemudian mengirimkan laporan yang telah dikoreksi beserta penjelasan perubahan.",
-                "Meminta rekan menyampaikan kepada pimpinan bahwa laporan perlu dikoreksi, lalu menyerahkan hasil perbaikan untuk ditindaklanjuti.",
-                "Menyebutkan bahwa data awal yang diterima kurang tepat sebelum memeriksa kembali proses pengolahan dan memastikan sumber kesalahan."
+            "Segera memberi tahu pimpinan bahwa terdapat kekeliruan, menjelaskan bagian yang terdampak, dan menyampaikan perkiraan waktu untuk mengirimkan koreksi setelah pemeriksaan ulang.",
+            "Memeriksa kembali sumber data dan proses pengolahan, menyiapkan laporan pengganti, lalu menyampaikan koreksi kepada pimpinan setelah seluruh angka dipastikan.",
+            "Segera menginformasikan kesalahan dan potensi dampaknya kepada pimpinan, memeriksa ulang sumber data, lalu mengirimkan laporan terkoreksi disertai catatan perubahan.",
+            "Meminta rekan yang memahami bagian terkait memeriksa ulang data, kemudian bersama-sama menyampaikan koreksi dan penjelasan kepada pimpinan.",
+            "Menghubungi pimpinan untuk menjelaskan bahwa laporan perlu diperiksa kembali, sambil menelusuri penyebab kesalahan sebelum menentukan bentuk koreksinya."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                3,
-                5,
-                4,
-                2
+            4,
+            3,
+            5,
+            2,
+            1
             ],
-            "explanation": "Pertimbangan utama: Tindakan dilakukan secara transparan sesuai kewenangan dan aturan.\nRespons yang paling tepat ialah: Segera memberi tahu pimpinan tentang kesalahan dan dampaknya, kemudian mengirimkan laporan yang telah dikoreksi beserta penjelasan perubahan."
+            "explanation": "Respons paling optimal segera memberi tahu pimpinan agar keputusan tidak terus menggunakan informasi keliru, sekaligus memeriksa ulang data dan mengirimkan koreksi yang dapat ditelusuri. Memberi tahu dampak dan waktu koreksi sudah baik, tetapi belum memastikan koreksi selesai. Menyiapkan laporan pengganti sebelum memberi tahu pimpinan berisiko menunda informasi penting. Melibatkan rekan dapat membantu pemeriksaan, tetapi tanggung jawab pribadi tetap perlu dinyatakan langsung. Sekadar meminta laporan ditinjau tanpa menjelaskan kesalahan dan dampaknya belum cukup transparan."
         },
         {
             "uid": "TKP-013",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Seorang teman dekat meminta informasi internal yang belum boleh dipublikasikan. Ia beralasan informasi tersebut diperlukan untuk kepentingan bisnisnya. Anda …",
             "options": [
-                "Menyampaikan sebagian informasi internal yang dianggap berguna bagi teman, dengan meminta agar sumber informasi tidak disebutkan.",
-                "Menyampaikan informasi yang sudah dipublikasikan dan menjelaskan secara umum bahwa informasi lain belum dapat dibagikan, tanpa mengarahkan teman ke prosedur permintaan resmi.",
-                "Membagikan ringkasan informasi yang Anda anggap tidak sensitif setelah meminta teman tidak meneruskannya kepada pihak lain.",
-                "Menjawab bahwa permintaan tersebut belum dapat dipenuhi dan menyarankan teman menunggu pengumuman resmi.",
-                "Menolak permintaan itu dengan sopan, lalu menjelaskan bahwa informasi hanya dapat diperoleh melalui saluran resmi yang berwenang."
+            "Menjelaskan bahwa informasi tersebut belum dapat dibagikan, lalu membantu teman menemukan informasi publik yang relevan dengan kebutuhannya.",
+            "Menyampaikan informasi yang sudah dipublikasikan dan menjelaskan prosedur resmi untuk mengajukan permintaan atas informasi lain yang dapat dibuka.",
+            "Meminta teman menjelaskan secara rinci tujuan penggunaan informasi, kemudian memeriksa apakah ada bagian yang dapat diberikan tanpa melanggar ketentuan.",
+            "Menolak memberikan informasi yang belum terbuka untuk umum, menjelaskan batas kewenangan, dan mengarahkan teman ke saluran resmi untuk permintaan informasi.",
+            "Menjelaskan bahwa informasi baru dapat dibagikan setelah ada persetujuan pejabat berwenang, lalu meminta teman menunggu keputusan tersebut."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                2,
-                3,
-                5
+            3,
+            4,
+            2,
+            5,
+            1
             ],
-            "explanation": "Tindakan yang dipilih: Menolak permintaan itu dengan sopan, lalu menjelaskan bahwa informasi hanya dapat diperoleh melalui saluran resmi yang berwenang.\nLangkah tersebut tepat karena kejujuran, objektivitas, kepatuhan prosedur, dan akuntabilitas tetap terjaga."
+            "explanation": "Pilihan terbaik menjaga kerahasiaan sekaligus memberi jalan yang sah melalui saluran resmi. Memberikan informasi publik dan menjelaskan prosedur juga tepat, tetapi penolakan eksplisit atas informasi yang belum terbuka membuat batas kerahasiaan lebih jelas. Membantu mencari informasi publik bermanfaat, tetapi belum mengarahkan permintaan atas informasi internal ke prosedur yang berwenang. Meminta tujuan penggunaan tidak dengan sendirinya memberi dasar untuk membuka informasi. Meminta teman menunggu persetujuan tanpa mengarahkannya ke prosedur resmi merupakan tindak lanjut yang paling tidak lengkap."
         },
         {
             "uid": "TKP-014",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dalam tim, seorang pegawai sering mengklaim hasil kerja bersama sebagai hasil kerjanya sendiri. Hal tersebut membuat anggota lain kehilangan motivasi. Anda …",
             "options": [
-                "Menyampaikan kekhawatiran kepada pimpinan berdasarkan masukan anggota tim, sambil meminta pimpinan meninjau situasi tanpa terlebih dahulu mengklarifikasi kepada pegawai terkait.",
-                "Tidak menindaklanjuti klaim tersebut selama pekerjaan tim selesai, dengan mengandalkan pimpinan untuk mengenali kontribusi tiap anggota.",
-                "Menyampaikan langsung kepada pegawai itu bahwa kontribusi tim perlu diakui, tetapi belum menyiapkan catatan kontribusi sebagai dasar pembahasan.",
-                "Menelaah bukti kontribusi, mengklarifikasi persoalan secara profesional, lalu menyepakati pencatatan pembagian kerja yang terbuka untuk tim.",
-                "Membatasi peran Anda pada pekerjaan berikutnya dan menyimpan catatan tugas sendiri, agar kontribusi Anda lebih mudah dikenali bila persoalan berulang."
+            "Mengumpulkan contoh pembagian pekerjaan dan hasil yang telah diselesaikan, lalu membahasnya dengan pimpinan agar kontribusi anggota dapat diperiksa secara objektif.",
+            "Mengajak pegawai tersebut berbicara secara pribadi, menjelaskan dampak klaim sepihak terhadap tim, dan meminta agar kontribusi anggota disebutkan secara proporsional.",
+            "Mengusulkan kepada tim agar setiap pekerjaan berikutnya memiliki daftar penanggung jawab dan catatan kontribusi yang diperbarui selama proses berlangsung.",
+            "Mengklarifikasi pembagian kontribusi dalam forum tim dengan merujuk pada catatan pekerjaan, kemudian mengajak anggota menyepakati cara pencatatan hasil bersama.",
+            "Menjaga komunikasi dengan anggota yang terdampak dan mencatat kontribusi pekerjaan sendiri secara teratur untuk mengantisipasi evaluasi berikutnya."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                2,
-                5,
-                3
+            4,
+            3,
+            2,
+            5,
+            1
             ],
-            "explanation": "Inti penilaian: Setiap pihak memahami peran serta tindak lanjut yang menjadi tanggung jawabnya.\nKarena itu, respons terbaik adalah: Menelaah bukti kontribusi, mengklarifikasi persoalan secara profesional, lalu menyepakati pencatatan pembagian kerja yang terbuka untuk tim."
+            "explanation": "Tindakan paling optimal mengklarifikasi persoalan berdasarkan catatan yang dapat diperiksa, lalu membangun kesepakatan transparan agar kontribusi seluruh anggota diakui. Membawa bukti kepada pimpinan tepat bila diperlukan, tetapi belum membangun penyelesaian bersama di tingkat tim. Percakapan pribadi dapat menjadi langkah awal yang baik, namun belum memperbaiki mekanisme pengakuan kontribusi. Membuat daftar untuk pekerjaan mendatang bersifat preventif tetapi belum menangani masalah yang sedang terjadi. Mencatat pekerjaan sendiri saja tidak menyelesaikan dampak pada anggota lain."
         },
         {
             "uid": "TKP-015",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menerima perintah yang menurut Anda bertentangan dengan prosedur, tetapi atasan menyatakan bahwa perintah tersebut merupakan kebiasaan lama di unit kerja. Anda …",
             "options": [
-                "Menjalankan instruksi atasan dengan berpegang pada kebiasaan yang selama ini berlaku di unit.",
-                "Meminta masukan dari beberapa rekan yang memahami prosedur sebelum menentukan apakah instruksi tersebut dapat dijalankan.",
-                "Menjalankan instruksi sementara sambil mencatat keberatan Anda, dengan harapan prosedur dapat ditinjau kembali setelah pekerjaan selesai.",
-                "Menyampaikan bahwa Anda belum dapat menjalankan instruksi tersebut sebelum memperoleh penjelasan mengenai dasar prosedurnya.",
-                "Memeriksa ketentuan yang berlaku, meminta penjelasan atasan, dan mengajukan cara kerja yang sesuai melalui jalur kedinasan."
+            "Meminta atasan mengonfirmasi instruksi secara tertulis, kemudian memeriksa kesesuaiannya dengan ketentuan sebelum melaksanakan pekerjaan.",
+            "Mendiskusikan instruksi dengan rekan yang memahami proses kerja, lalu menyampaikan hasil konsultasi kepada atasan untuk memperoleh kejelasan.",
+            "Menunda bagian pekerjaan yang berisiko melanggar prosedur sambil memeriksa ketentuan dan menyiapkan alternatif penyelesaian.",
+            "Memeriksa ketentuan yang berlaku, meminta penjelasan atasan, dan mengusulkan cara kerja yang sesuai melalui jalur kedinasan sebelum melanjutkan tugas.",
+            "Menyampaikan keberatan kepada atasan dengan merujuk pada prosedur yang Anda ketahui, lalu meminta arahan lebih lanjut mengenai pelaksanaan tugas."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                3,
-                2,
-                5
+            3,
+            2,
+            4,
+            5,
+            1
             ],
-            "explanation": "Respons terbaik: Memeriksa ketentuan yang berlaku, meminta penjelasan atasan, dan mengajukan cara kerja yang sesuai melalui jalur kedinasan.\nDengan cara tersebut, tindakan dilakukan secara transparan sesuai kewenangan dan aturan."
+            "explanation": "Respons paling kuat memadukan verifikasi aturan, komunikasi dengan atasan, dan usulan alternatif yang tetap memungkinkan pekerjaan berjalan secara sah. Meminta konfirmasi tertulis membantu akuntabilitas, tetapi perlu disertai pembahasan substansi dan solusi. Menunda bagian berisiko sambil memeriksa aturan cukup bertanggung jawab, meski koordinasi dan usulan alternatif belum selengkap pilihan terbaik. Berkonsultasi dengan rekan dapat menambah perspektif, tetapi keputusan perlu diklarifikasi melalui jalur kedinasan. Menyampaikan keberatan tanpa terlebih dahulu memeriksa ketentuan dan menawarkan alternatif masih kurang lengkap."
         },
         {
             "uid": "TKP-016",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Dalam proses seleksi penyedia barang, Anda mengetahui salah satu peserta merupakan kerabat dekatmu. Anda …",
             "options": [
-                "Menunggu sampai ada anggota panitia yang menanyakan hubungan tersebut sebelum menyampaikannya.",
-                "Tetap menjadi penilai karena merasa mampu bersikap objektif, meskipun belum menyampaikan hubungan keluarga tersebut kepada pihak yang berwenang.",
-                "Membatasi komunikasi dengan kerabat pada informasi jadwal dan persyaratan yang juga tersedia secara terbuka bagi seluruh peserta.",
-                "Menyampaikan hubungan tersebut kepada pihak berwenang, lalu mengikuti mekanisme penanganan konflik kepentingan yang ditetapkan.",
-                "Meminta dibebaskan dari seluruh penugasan pengadaan, termasuk yang tidak terkait dengan tender tersebut, agar tidak timbul keraguan atas objektivitas."
+            "Memberi tahu ketua panitia tentang hubungan keluarga tersebut dan meminta arahan apakah Anda masih dapat menjalankan tugas pada tahapan yang tidak melibatkan penilaian peserta itu.",
+            "Membatasi komunikasi dengan kerabat hanya pada informasi umum yang tersedia bagi semua peserta, sambil menjaga agar proses penilaian tetap mengikuti kriteria.",
+            "Menyampaikan hubungan keluarga kepada pejabat berwenang, mengungkapkan tahapan tugas yang Anda jalankan, dan mengikuti keputusan resmi mengenai pembatasan atau pengunduran diri dari proses terkait.",
+            "Mengajukan penggantian dari seluruh kegiatan pengadaan di unit untuk sementara waktu agar tidak muncul persepsi keberpihakan.",
+            "Mendokumentasikan hubungan tersebut dan meminta anggota panitia lain meninjau hasil penilaian Anda secara independen."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                3,
-                5,
-                2
+            3,
+            2,
+            5,
+            4,
+            1
             ],
-            "explanation": "Respons paling tepat: Menyampaikan hubungan tersebut kepada pihak berwenang, lalu mengikuti mekanisme penanganan konflik kepentingan yang ditetapkan.\nAlasannya, tindakan ini kejujuran, objektivitas, kepatuhan prosedur, dan akuntabilitas tetap terjaga."
+            "explanation": "Pilihan paling tepat mengungkapkan hubungan secara terbuka kepada pejabat berwenang dan mengikuti mekanisme penanganan konflik kepentingan sesuai ruang lingkupnya. Meminta arahan ketua panitia merupakan langkah baik, tetapi pengungkapan dan tindak lanjut formal perlu dipastikan. Mengundurkan diri dari seluruh kegiatan pengadaan dapat berlebihan jika konflik hanya terkait proses tertentu. Membatasi komunikasi tidak menghilangkan kewajiban mengungkapkan hubungan. Pemeriksaan independen setelah penilaian tidak menggantikan pengungkapan sejak awal."
         },
         {
             "uid": "TKP-017",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda diminta menandatangani dokumen yang belum Anda periksa secara menyeluruh. Atasan mengatakan dokumen itu sudah diperiksa pegawai lain. Anda …",
             "options": [
-                "Menunda penandatanganan sampai seluruh dokumen selesai Anda periksa, tanpa lebih dahulu mengklarifikasi bagian yang menjadi tanggung jawab Anda atau menyampaikan temuan kepada atasan.",
-                "Meminta atasan mengambil alih penandatanganan tanpa terlebih dahulu menawarkan pemeriksaan atau klarifikasi atas dokumen.",
-                "Meminta waktu untuk memeriksa bagian dokumen yang menjadi tanggung jawab Anda sebelum menandatanganinya.",
-                "Menandatangani dokumen dengan mencantumkan bahwa tanggung jawab atas isinya berada pada pegawai yang menyusun.",
-                "Menandatangani dokumen karena pegawai lain telah memeriksanya dan penyelesaian perlu dilakukan sesuai tenggat."
+            "Meminta waktu untuk memeriksa bagian dokumen yang menjadi tanggung jawab Anda, mencocokkan data pendukung, dan menyampaikan temuan sebelum menandatangani.",
+            "Meminta pegawai yang telah memeriksa dokumen menjelaskan hasil pemeriksaannya, lalu meninjau bagian yang menjadi tanggung jawab Anda sebelum mengambil keputusan.",
+            "Mengusulkan agar dokumen ditandatangani setelah pemeriksaan bersama dengan pegawai pemeriksa selesai dan setiap temuan telah ditindaklanjuti.",
+            "Memeriksa bagian yang paling berpengaruh terhadap keputusan terlebih dahulu, kemudian meminta waktu tambahan untuk menuntaskan bagian lain sebelum menandatangani.",
+            "Meminta atasan menunjuk pemeriksa tambahan agar dokumen dapat segera diselesaikan sesuai tenggat tanpa mengurangi proses verifikasi."
             ],
             "correctIndex": null,
             "optionScores": [
-                4,
-                3,
-                5,
-                1,
-                2
+            5,
+            3,
+            4,
+            2,
+            1
             ],
-            "explanation": "Pertimbangan utama: Keputusan dapat dipertanggungjawabkan dan tidak mengorbankan integritas.\nRespons yang paling tepat ialah: Meminta waktu untuk memeriksa bagian dokumen yang menjadi tanggung jawab Anda sebelum menandatanganinya."
+            "explanation": "Tindakan terbaik memastikan bagian yang menjadi tanggung jawab penandatangan diperiksa terhadap data pendukung, temuan disampaikan, dan tanda tangan diberikan setelah verifikasi. Pemeriksaan bersama dapat memperkuat kontrol, tetapi tidak menggantikan pemeriksaan pribadi atas tanggung jawab Anda. Menunggu pemeriksaan bersama merupakan langkah hati-hati, meski kurang langsung dalam mengambil tanggung jawab pemeriksaan. Memeriksa bagian paling berdampak saja belum memadai jika bagian lain juga termasuk tanggung jawab penandatangan. Menambah pemeriksa membantu kapasitas, tetapi tidak menghapus kewajiban Anda untuk memahami dokumen sebelum menandatangani."
         },
         {
             "uid": "TKP-018",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dalam rapat tim, seorang anggota menyampaikan kritik terhadap idemu dengan nada cukup keras. Anda …",
             "options": [
-                "Mengusulkan agar rapat dihentikan sementara sampai pimpinan menetapkan aturan komunikasi yang perlu diikuti.",
-                "Mengawali tanggapan dengan mengingatkan rekan agar menjaga kesantunan, kemudian memberi ruang untuk melanjutkan pembahasan kritiknya.",
-                "Menyimak isi kritik, meminta penjelasan bila ada hal yang belum jelas, lalu menanggapinya dengan merujuk pada data.",
-                "Menerima masukan yang disampaikan tanpa menguji isinya dalam rapat agar pembahasan dapat segera diakhiri.",
-                "Tidak menanggapi substansi kritik saat itu karena cara penyampaiannya dinilai kurang menghargai forum."
+            "Meminta pimpinan rapat membantu menjaga alur diskusi, lalu mengundang rekan menjelaskan dasar kritik agar dapat dibahas bersama.",
+            "Menyampaikan dengan tenang bahwa Anda terbuka terhadap masukan, kemudian meminta rekan menjelaskan bagian yang perlu diperbaiki.",
+            "Menyimak isi kritik, mengajukan pertanyaan untuk memperjelas dasar pendapat, lalu menanggapi menggunakan data dan tetap menjaga fokus pada tujuan rapat.",
+            "Menanggapi substansi kritik terlebih dahulu, kemudian mengajak rekan menyepakati cara menyampaikan perbedaan pendapat agar diskusi berikutnya lebih efektif.",
+            "Mencatat kritik yang disampaikan dan meminta waktu setelah rapat untuk membahasnya secara lebih terarah dengan rekan tersebut."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                5,
-                3,
-                2
+            3,
+            4,
+            5,
+            2,
+            1
             ],
-            "explanation": "Tindakan yang dipilih: Menyimak isi kritik, meminta penjelasan bila ada hal yang belum jelas, lalu menanggapinya dengan merujuk pada data.\nLangkah tersebut tepat karena kerja sama berjalan terarah tanpa mengaburkan akuntabilitas masing-masing pihak."
+            "explanation": "Pilihan paling optimal menjaga ketenangan, menggali substansi kritik, dan merespons berdasarkan data tanpa mengalihkan rapat menjadi konflik pribadi. Meminta pimpinan menjaga alur diskusi dapat membantu, tetapi belum seaktif menangani substansi secara langsung. Menyatakan keterbukaan dan meminta penjelasan merupakan respons konstruktif, meski belum menegaskan pengujian kritik dengan data. Membahas tata cara komunikasi setelah substansi dapat menunda penyelesaian persoalan dalam rapat. Menunda seluruh pembahasan sampai setelah rapat paling kurang memanfaatkan kesempatan memperbaiki gagasan bersama."
         },
         {
             "uid": "TKP-019",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dua rekan kerja berselisih mengenai pembagian tugas. Keduanya merasa mendapat beban lebih besar. Anda sebagai anggota tim akan …",
             "options": [
-                "Melaporkan perselisihan kepada pimpinan sebagai persoalan pribadi, tanpa terlebih dahulu meminta klarifikasi dari kedua rekan.",
-                "Memetakan beban kerja dan prioritas bersama, lalu membantu keduanya menyepakati pembagian tugas serta cara meninjau kembali beban tersebut.",
-                "Menganjurkan keduanya membicarakan pembagian tugas secara langsung, tetapi belum membantu memperjelas prioritas atau kebutuhan tim.",
-                "Menyampaikan dukungan kepada rekan yang lebih Anda kenal karena memahami situasi kerjanya.",
-                "Mengambil alih sebagian tugas yang diperselisihkan untuk sementara agar pekerjaan tetap berjalan, lalu membahas pembagian selanjutnya setelah situasi lebih tenang."
+            "Mengajak keduanya menyampaikan rincian pekerjaan yang sedang ditangani, lalu merangkum perbedaan beban untuk dibahas bersama.",
+            "Memetakan beban dan tenggat setiap tugas bersama kedua rekan, menyepakati pembagian berdasarkan prioritas serta kapasitas, dan menentukan waktu evaluasi ulang.",
+            "Mengusulkan agar pimpinan meninjau ulang pembagian tugas dengan membawa daftar pekerjaan dan tenggat dari masing-masing rekan.",
+            "Menawarkan bantuan pada tugas yang paling mendesak sambil mengajak keduanya membicarakan pembagian kerja setelah beban sementara berkurang.",
+            "Mengajak kedua rekan menyepakati pembagian tugas secara langsung berdasarkan daftar pekerjaan, kemudian memantau apakah kesepakatan berjalan seimbang."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                5,
-                2,
-                3,
-                4
+            3,
+            5,
+            4,
+            1,
+            2
             ],
-            "explanation": "Inti penilaian: Tujuan bersama, pembagian tanggung jawab, dan koordinasi tetap jelas.\nKarena itu, respons terbaik adalah: Memetakan beban kerja dan prioritas bersama, lalu membantu keduanya menyepakati pembagian tugas serta cara meninjau kembali beban tersebut."
+            "explanation": "Respons paling lengkap menggunakan data beban dan tenggat, menyepakati pembagian yang mempertimbangkan kapasitas serta prioritas, dan menetapkan evaluasi. Meminta pimpinan meninjau ulang dengan data tepat bila kewenangan pembagian berada pada pimpinan, tetapi belum memfasilitasi kesepakatan awal. Mengumpulkan rincian pekerjaan merupakan langkah awal yang baik, namun belum menghasilkan pembagian dan tindak lanjut. Memantau kesepakatan membantu, tetapi tanpa penilaian prioritas dan kapasitas berisiko mempertahankan pembagian yang tidak seimbang. Mengambil tugas mendesak hanya meredakan keadaan sementara dan tidak menyelesaikan akar masalah."
         },
         {
             "uid": "TKP-020",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Tim Anda harus menyelesaikan pekerjaan lintas unit, tetapi unit lain lambat memberikan data. Tenggat waktu semakin dekat. Anda …",
             "options": [
-                "Mengirimkan kembali permintaan data melalui jalur resmi dan menunggu balasan, meskipun waktu penyelesaian semakin terbatas.",
-                "Menghubungi penanggung jawab unit terkait untuk menjelaskan tenggat, menyepakati waktu penyerahan, dan menyiapkan alternatif yang dapat diverifikasi serta digunakan sesuai kewenangan.",
-                "Menggunakan data yang diperoleh secara informal sebagai bahan sementara tanpa memastikan validitasnya atau kewenangan penggunaannya.",
-                "Menghubungi unit terkait untuk menanyakan perkembangan data dan memperjelas kebutuhan, tetapi belum menetapkan batas waktu atau alternatif tindak lanjut.",
-                "Memberi tahu pimpinan bahwa keterlambatan data berasal dari unit lain, tetapi belum menyertakan usulan agar pekerjaan tetap berjalan."
+            "Mengirim pengingat melalui jalur resmi dengan mencantumkan data yang masih dibutuhkan dan tenggat penyerahannya, lalu memperbarui jadwal kerja tim.",
+            "Menghubungi penanggung jawab unit terkait, mengklarifikasi kendala, menyepakati waktu penyerahan, dan menyiapkan alternatif data yang dapat diverifikasi serta digunakan sesuai kewenangan.",
+            "Mengusulkan kepada pimpinan agar dilakukan koordinasi antarunit, sambil menyusun daftar bagian pekerjaan yang dapat diselesaikan tanpa menunggu data tersebut.",
+            "Menghubungi unit terkait untuk meminta perkembangan dan memperjelas format data, kemudian menyampaikan perubahan jadwal kepada anggota tim.",
+            "Menggunakan data periode sebelumnya sebagai dasar sementara setelah memeriksa sumber dan validitasnya, serta meminta persetujuan penggunaan sambil menunggu data terbaru."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                5,
-                1,
-                4,
-                3
+            2,
+            5,
+            4,
+            3,
+            1
             ],
-            "explanation": "Respons terbaik: Menghubungi penanggung jawab unit terkait untuk menjelaskan tenggat, menyepakati waktu penyerahan, dan menyiapkan alternatif yang dapat diverifikasi serta digunakan sesuai kewenangan.\nDengan cara tersebut, setiap pihak memahami peran serta tindak lanjut yang menjadi tanggung jawabnya."
+            "explanation": "Tindakan paling optimal menyelesaikan hambatan langsung dengan penanggung jawab, menyepakati tenggat yang realistis, dan menyiapkan alternatif yang sah serta dapat diverifikasi. Mengeskalasi koordinasi sambil mengerjakan bagian yang tidak bergantung pada data juga efektif, tetapi belum menyelesaikan komunikasi operasional langsung dengan unit sumber. Meminta perkembangan dan memperjelas format membantu, namun belum menetapkan waktu penyerahan atau alternatif. Pengingat resmi menjaga jejak komunikasi, tetapi cenderung pasif jika tenggat sudah dekat. Menggunakan data lama berisiko tidak mewakili kondisi terbaru dan memerlukan persetujuan serta penilaian kesesuaian yang ketat."
         },
         {
             "uid": "TKP-021",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Seorang anggota tim baru sering melakukan kesalahan karena belum memahami sistem kerja. Rekan lain mulai mengeluh karena harus memperbaiki pekerjaannya. Anda …",
             "options": [
-                "Meminta anggota lain tetap membantu memperbaiki hasil kerja pegawai baru untuk sementara, lalu menunggu perbaikan sebelum membahas penyebab kesalahan secara khusus.",
-                "Menjelaskan alur kerja kepada pegawai baru, menunjukkan contoh yang benar, dan membuat pemeriksaan awal untuk mengurangi kesalahan berikutnya.",
-                "Mengusulkan agar tugas pegawai baru dialihkan kepada orang lain sebelum mengidentifikasi bagian yang belum dipahami atau mencoba pendampingan.",
-                "Mengarahkan pegawai baru untuk mempelajari panduan kerja terlebih dahulu dan memintanya berkonsultasi bila kesalahan serupa masih terjadi.",
-                "Mengalihkan sebagian tugas yang berisiko kepada anggota berpengalaman sambil memberi pegawai baru kesempatan belajar secara bertahap."
+            "Mengajak pegawai baru meninjau kembali hasil yang pernah keliru dan menunjukkan bagian yang perlu diperhatikan, kemudian memintanya mencoba kembali dengan arahan seperlunya.",
+            "Menjelaskan alur kerja kepada pegawai baru, menunjukkan contoh hasil yang benar, mendampinginya saat mencoba, dan menyepakati pemeriksaan awal untuk melihat perkembangan.",
+            "Mengusulkan pembagian ulang tugas sementara berdasarkan tingkat kesulitan, sambil meminta pegawai baru mengikuti pembekalan sebelum kembali menangani pekerjaan secara mandiri.",
+            "Mengajak anggota tim menyepakati cara memberi umpan balik dan pemeriksaan hasil kerja pegawai baru agar koreksi tidak terus dibebankan kepada satu orang.",
+            "Meminta pegawai baru mempelajari panduan kerja dan membuat daftar pertanyaan, lalu menjadwalkan waktu untuk membahas bagian yang belum dipahami."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                5,
-                3,
-                2,
-                4
+            3,
+            5,
+            4,
+            2,
+            1
             ],
-            "explanation": "Respons paling tepat: Menjelaskan alur kerja kepada pegawai baru, menunjukkan contoh yang benar, dan membuat pemeriksaan awal untuk mengurangi kesalahan berikutnya.\nAlasannya, tindakan ini kerja sama berjalan terarah tanpa mengaburkan akuntabilitas masing-masing pihak."
+            "explanation": "Skor 5 diberikan pada pendampingan langsung yang menggabungkan penjelasan alur, contoh, praktik, dan pemeriksaan perkembangan. Pembagian ulang tugas sementara dapat menjaga mutu pekerjaan, tetapi belum sekuat pendampingan langsung bila tidak disertai evaluasi kemampuan. Meninjau kesalahan sebelumnya membantu pembelajaran, namun cakupannya lebih terbatas. Menata umpan balik tim memperbaiki koordinasi, tetapi belum langsung membangun kemampuan pegawai baru. Meminta belajar mandiri dan menjadwalkan diskusi merupakan awal yang baik, tetapi dukungan dan pemantauan masih paling terbatas."
         },
         {
             "uid": "TKP-022",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dalam rapat, ide dari pegawai junior diabaikan karena dianggap belum berpengalaman. Padahal idenya cukup relevan. Anda …",
             "options": [
-                "Mendukung keputusan tim dengan mengutamakan pengalaman kerja sebagai pertimbangan untuk tidak membahas gagasan junior lebih lanjut.",
-                "Mengundang pegawai junior menjelaskan gagasannya dengan data pendukung, lalu membantu tim menilai relevansinya terhadap kebutuhan kerja.",
-                "Menerima hasil rapat dan melanjutkan pekerjaan, tanpa meminta alasan penolakan atau mengusulkan peninjauan atas gagasan tersebut.",
-                "Menyampaikan kepada pimpinan bahwa gagasan junior belum mendapat ruang yang cukup, serta mengusulkan agar gagasan itu dipertimbangkan dalam pembahasan berikutnya.",
-                "Menyampaikan gagasan pegawai junior dengan menekankan kembali pokok usulannya, tanpa menyebutkan bahwa gagasan tersebut berasal darinya."
+            "Menyampaikan kembali inti gagasan junior dan meminta tim mencatatnya sebagai salah satu bahan pertimbangan sebelum keputusan ditetapkan.",
+            "Mengundang pegawai junior menjelaskan gagasannya beserta data pendukung, lalu memfasilitasi tim menilai manfaat, risiko, dan kesesuaiannya dengan kebutuhan kerja.",
+            "Mengusulkan agar pimpinan memberi kesempatan kepada pegawai junior memaparkan gagasannya dalam pertemuan lanjutan dengan persiapan yang lebih matang.",
+            "Mengajukan pertanyaan kepada tim mengenai alasan gagasan tersebut belum dipertimbangkan, kemudian mengusulkan penilaian berdasarkan kriteria yang sama bagi semua usulan.",
+            "Menyampaikan kepada pegawai junior bahwa gagasannya dapat dibahas kembali setelah ia memperoleh pengalaman lebih banyak, sambil meneruskan agenda rapat."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                5,
-                3,
-                4,
-                2
+            3,
+            5,
+            4,
+            2,
+            1
             ],
-            "explanation": "Pertimbangan utama: Tujuan bersama, pembagian tanggung jawab, dan koordinasi tetap jelas.\nRespons yang paling tepat ialah: Mengundang pegawai junior menjelaskan gagasannya dengan data pendukung, lalu membantu tim menilai relevansinya terhadap kebutuhan kerja."
+            "explanation": "Skor tertinggi diberikan pada tindakan yang memberi ruang kepada pengusul untuk menjelaskan gagasan dan membantu tim menilainya berdasarkan data serta kebutuhan kerja, bukan senioritas. Meminta paparan lanjutan juga konstruktif, tetapi menunda kesempatan meskipun gagasan sudah relevan. Mengangkat kembali gagasan dan meminta pencatatan membantu menjaga agar ide tidak hilang, namun belum memastikan penilaian substantif. Mempertanyakan alasan tim dapat membuka diskusi, tetapi perlu diarahkan agar tidak berhenti pada perdebatan. Menunda gagasan semata-mata karena junior belum berpengalaman paling tidak mencerminkan kolaborasi yang inklusif."
         },
         {
             "uid": "TKP-023",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Anda dan rekan kerja memiliki gaya komunikasi yang berbeda. Rekanmu cenderung langsung dan singkat, sedangkan Anda membutuhkan penjelasan rinci. Akibatnya sering terjadi salah paham. Anda …",
             "options": [
-                "Tetap menggunakan pola komunikasi masing-masing dan membahas salah paham setelah dampaknya mulai terasa.",
-                "Menyesuaikan penyampaian dengan rekan, mengonfirmasi hal yang dipahami, dan menyepakati cara koordinasi yang mengurangi salah paham.",
-                "Mengajak atasan membantu memediasi bila perbedaan penafsiran terus terjadi, sehingga komunikasi kerja tetap berjalan.",
-                "Mencatat instruksi rekan dalam pesan tertulis sebagai pegangan, tanpa mengonfirmasi bagian yang masih dapat ditafsirkan berbeda.",
-                "Menyampaikan kepada rekan bahwa penjelasan yang lebih rinci akan membantu pekerjaan, lalu meminta ia mempertimbangkan penyesuaian cara berkomunikasi."
+            "Menyampaikan kepada rekan jenis informasi yang Anda perlukan, lalu mencoba menyesuaikan cara bertanya agar komunikasi lebih ringkas dan jelas.",
+            "Menyesuaikan cara menyampaikan pesan, mengonfirmasi pemahaman atas instruksi penting, dan menyepakati media atau format koordinasi yang sesuai bagi keduanya.",
+            "Mengusulkan penggunaan catatan tertulis untuk instruksi penting, kemudian mengklarifikasi bagian yang berpotensi menimbulkan penafsiran berbeda.",
+            "Mengajak rekan membicarakan pola komunikasi yang selama ini menimbulkan salah paham dan menyepakati beberapa kebiasaan komunikasi untuk pekerjaan berikutnya.",
+            "Meminta atasan membantu menyelaraskan pola komunikasi apabila perbedaan tersebut terus menghambat penyelesaian pekerjaan."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                5,
-                4,
-                2,
-                3
+            3,
+            5,
+            4,
+            2,
+            1
             ],
-            "explanation": "Tindakan yang dipilih: Menyesuaikan penyampaian dengan rekan, mengonfirmasi hal yang dipahami, dan menyepakati cara koordinasi yang mengurangi salah paham.\nLangkah tersebut tepat karena setiap pihak memahami peran serta tindak lanjut yang menjadi tanggung jawabnya."
+            "explanation": "Skor tertinggi diberikan pada penyesuaian dua arah yang disertai konfirmasi pemahaman dan kesepakatan cara koordinasi. Catatan tertulis disertai klarifikasi merupakan kontrol yang baik, tetapi belum selengkap kesepakatan komunikasi dua arah. Menyampaikan kebutuhan dan menyesuaikan pertanyaan membantu, meski belum membangun mekanisme bersama. Membicarakan pola komunikasi penting, tetapi tanpa langkah operasional yang spesifik hasilnya belum tentu konsisten. Melibatkan atasan dapat diperlukan jika hambatan berlanjut, tetapi sebagai langkah awal masih kurang langsung."
         },
         {
             "uid": "TKP-024",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Seorang rekan mengalami masalah keluarga yang membuat kinerjanya menurun. Pekerjaan tim ikut terdampak. Anda …",
             "options": [
-                "Meminta rekan memenuhi target seperti biasa sambil mengingatkan bahwa tugasnya berpengaruh pada pekerjaan tim.",
-                "Berbicara dengan rekan secara wajar tentang dukungan yang dibutuhkan, membahas penyesuaian beban kerja, dan mengoordinasikan pemenuhan target tim.",
-                "Membantu menyelesaikan sebagian tugas rekan untuk sementara agar pekerjaan tim tetap berjalan, lalu menyampaikan pengaturan tersebut kepada tim.",
-                "Menyarankan rekan mempertimbangkan cuti dan menawarkan bantuan mencari informasi tentang prosedur pengajuannya.",
-                "Menjelaskan kepada tim bahwa masalah keluarga rekan memengaruhi kinerjanya, meski belum meminta izin rekan untuk membagikan informasi itu."
+            "Mengajak rekan membicarakan pekerjaan yang paling mendesak dan menyepakati bagian yang dapat dibantu anggota tim tanpa membahas detail masalah pribadinya.",
+            "Berbicara secara pribadi dengan rekan untuk memahami dukungan yang dibutuhkan, menyepakati penyesuaian beban kerja yang wajar, dan mengoordinasikan pemenuhan target tim.",
+            "Membantu menyelesaikan tugas yang paling mendesak untuk sementara, kemudian mengajak rekan dan tim mengevaluasi pembagian pekerjaan berikutnya.",
+            "Menyarankan rekan menghubungi atasan atau bagian kepegawaian untuk membahas kemungkinan penyesuaian kerja, serta menawarkan bantuan mengatur pekerjaan tim selama proses tersebut.",
+            "Mengajak tim meninjau ulang prioritas pekerjaan dan membagi ulang tugas sementara, sambil menjaga agar informasi pribadi rekan tidak disebarluaskan."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                5,
-                4,
-                3,
-                2
+            3,
+            5,
+            2,
+            4,
+            1
             ],
-            "explanation": "Inti penilaian: Kerja sama berjalan terarah tanpa mengaburkan akuntabilitas masing-masing pihak.\nKarena itu, respons terbaik adalah: Berbicara dengan rekan secara wajar tentang dukungan yang dibutuhkan, membahas penyesuaian beban kerja, dan mengoordinasikan pemenuhan target tim."
+            "explanation": "Skor tertinggi diberikan pada pendekatan pribadi yang menghormati privasi, menggali kebutuhan dukungan, menyepakati penyesuaian yang wajar, dan menjaga target tim. Mengarahkan rekan ke atasan atau bagian kepegawaian dapat membuka dukungan formal, tetapi koordinasi pekerjaan tim masih perlu dipastikan. Membicarakan pekerjaan mendesak tanpa menggali kebutuhan rekan merupakan langkah baik, namun belum cukup menyeluruh. Membantu tugas mendesak hanya meredakan dampak sesaat bila tidak diikuti pengaturan lanjutan. Menata ulang tugas tanpa terlebih dahulu berkomunikasi dengan rekan berisiko mengabaikan kebutuhannya."
         },
         {
             "uid": "TKP-025",
@@ -4384,21 +4318,21 @@ const QUESTION_BANK = {
             "category": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
             "question": "Instansi menerapkan aplikasi baru yang belum Anda kuasai. Pelatihan hanya diberikan dalam waktu singkat, sementara pekerjaan tetap berjalan. Anda …",
             "options": [
-                "Mengusulkan penundaan penerapan untuk seluruh unit sampai tersedia pendampingan tambahan, tanpa terlebih dahulu mencoba panduan atau dukungan yang sudah tersedia.",
-                "Tetap menggunakan cara lama sambil menunggu pendampingan lanjutan, meski aplikasi baru sudah masuk dalam prosedur kerja dan belum ada arahan pengecualian.",
-                "Menggunakan fitur yang telah dikuasai untuk menyelesaikan pekerjaan, tanpa memeriksa fitur lain yang mungkin memengaruhi ketepatan hasil.",
-                "Meminta rekan yang lebih terbiasa mengoperasikan aplikasi membantu pekerjaan yang mendesak, sambil menunda latihan mandiri sampai beban kerja berkurang.",
-                "Mempelajari aplikasi melalui panduan resmi dan berlatih, lalu meminta bantuan saat menemui kendala agar pekerjaan tetap berjalan dengan tepat."
+            "Mengidentifikasi fitur yang paling dibutuhkan untuk tugas harian, mempelajarinya melalui panduan resmi, dan meminta pendampingan untuk proses yang belum dikuasai.",
+            "Mengikuti panduan penggunaan secara bertahap, berlatih pada contoh atau lingkungan uji yang tersedia, lalu menerapkan fitur yang sudah dipahami sambil mencatat kendala.",
+            "Mengatur waktu belajar bersama rekan yang lebih menguasai aplikasi dan membandingkan hasil latihan sebelum menggunakan fitur yang berdampak pada pekerjaan.",
+            "Mengusulkan sesi berbagi singkat di unit kerja agar pegawai saling menjelaskan fitur yang telah dikuasai dan menyusun daftar kendala untuk ditanyakan kepada pengelola aplikasi.",
+            "Menggunakan fitur dasar yang telah dipahami untuk pekerjaan rutin dan menghubungi petugas pendamping ketika menemui proses yang belum dapat diselesaikan."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
-                3,
-                4,
-                5
+            4,
+            5,
+            3,
+            2,
+            1
             ],
-            "explanation": "Respons terbaik: Mempelajari aplikasi melalui panduan resmi dan berlatih, lalu meminta bantuan saat menemui kendala agar pekerjaan tetap berjalan dengan tepat.\nDengan cara tersebut, teknologi digunakan secara aman, tepat, dan sesuai perlindungan data."
+            "explanation": "Skor tertinggi diberikan pada proses belajar yang terstruktur: mempelajari panduan, berlatih sebelum penerapan, menggunakan fitur yang telah dipahami, dan mencatat kendala. Memprioritaskan fitur penting serta meminta pendampingan juga efektif, tetapi kurang menekankan latihan dan pengujian sebelum penerapan. Belajar bersama rekan membantu, namun perlu tetap berlandaskan panduan resmi dan hasil latihan. Sesi berbagi memperkuat pembelajaran tim, tetapi belum menjamin penguasaan pribadi untuk pekerjaan yang sedang berjalan. Menggunakan fitur dasar dan menunggu bantuan ketika menemui kendala menjaga pekerjaan tetap berlangsung, tetapi paling terbatas dalam pengembangan kemampuan."
         },
         {
             "uid": "TKP-026",
@@ -4406,43 +4340,43 @@ const QUESTION_BANK = {
             "category": "Pelayanan Publik",
             "question": "Loket pelayanan tetap buka, tetapi salah satu petugas menemukan bahwa printer untuk mencetak dokumen hasil layanan tidak berfungsi. Beberapa pemohon sudah menunggu dan sebagian memiliki batas waktu pengambilan dokumen pada hari yang sama. Anda …",
             "options": [
-                "Menunda seluruh layanan sampai printer diperbaiki agar tidak ada dokumen yang diproses sebelum perangkat kembali normal.",
-                "Menggunakan printer pribadi atau perangkat milik rekan tanpa memastikan keamanan data dan kewenangan penggunaannya agar antrean cepat selesai.",
-                "Meminta pemohon menunggu tanpa kepastian sambil menghubungi petugas teknis untuk menanyakan perkiraan waktu perbaikan.",
-                "Memeriksa prosedur alternatif yang sah, menjelaskan pilihan tersebut kepada pemohon, mencatat layanan yang terdampak, dan memastikan dokumen tetap diterbitkan melalui kanal yang disetujui.",
-                "Meminta pemohon yang memiliki kebutuhan mendesak datang kembali setelah printer normal tanpa terlebih dahulu mencari alternatif yang tersedia."
+            "Menghubungi petugas teknis dan memberi tahu pemohon mengenai gangguan serta perkiraan pembaruan informasi, sambil memeriksa apakah ada loket lain yang dapat membantu.",
+            "Memeriksa prosedur alternatif yang sah, menjelaskan pilihan kepada pemohon, mencatat layanan terdampak, dan memastikan dokumen diterbitkan melalui kanal yang disetujui.",
+            "Mengatur antrean berdasarkan kebutuhan dan batas waktu pemohon, menyampaikan estimasi penanganan, serta berkoordinasi dengan petugas teknis dan unit layanan lain.",
+            "Menghubungi unit layanan terdekat untuk memastikan kemungkinan pencetakan melalui fasilitas resmi mereka, kemudian mengarahkan pemohon setelah memperoleh konfirmasi.",
+            "Menawarkan pemohon pilihan untuk menunggu perbaikan atau menjadwalkan pengambilan berikutnya, sambil mencatat nomor layanan agar tindak lanjut dapat diprioritaskan."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
-                3,
-                5,
-                4
+            3,
+            5,
+            4,
+            2,
+            1
             ],
-            "explanation": "Respons paling tepat: Memeriksa prosedur alternatif yang sah, menjelaskan pilihan tersebut kepada pemohon, mencatat layanan yang terdampak, dan memastikan dokumen tetap diterbitkan melalui kanal yang disetujui.\nAlasannya, tindakan ini kebutuhan warga ditangani secara responsif tanpa mengabaikan ketentuan pelayanan."
+            "explanation": "Skor tertinggi diberikan pada tindakan yang memastikan alternatif resmi, komunikasi yang jelas, pencatatan dampak, dan penerbitan dokumen melalui kanal yang disetujui. Mengatur prioritas antrean dan berkoordinasi juga responsif, tetapi perlu dipastikan ada jalur penerbitan dokumen yang sah. Menghubungi teknisi dan memeriksa loket lain merupakan langkah awal yang baik, namun belum menetapkan alternatif yang telah terkonfirmasi. Menghubungi unit lain dapat menjadi solusi, tetapi belum mencakup komunikasi dan pencatatan layanan terdampak. Memberi pilihan menunggu atau kembali membantu pemohon, tetapi belum cukup mengupayakan penyelesaian pada hari yang sama."
         },
         {
             "uid": "TKP-027",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda ditugaskan mengerjakan bidang yang belum pernah Anda tangani. Tenggat waktu relatif singkat. Anda …",
             "options": [
-                "Menunggu petunjuk rinci dari atasan sebelum memetakan pekerjaan, agar langkah yang diambil sesuai dengan arahan yang diberikan.",
-                "Menyampaikan bahwa Anda belum berpengalaman dan meminta penugasan dibatalkan, tanpa menelaah ruang lingkup pekerjaan atau dukungan yang tersedia.",
-                "Mengusulkan agar pegawai berpengalaman mengambil alih penugasan karena tenggat dan kebutuhan akurasi, sebelum mengidentifikasi bagian yang masih dapat Anda pelajari.",
-                "Menyusun hasil berdasarkan pemahaman awal demi mengejar tenggat, lalu memperbaikinya jika kemudian ditemukan kekeliruan.",
-                "Mempelajari rujukan yang tersedia, berkonsultasi dengan pihak yang kompeten, dan membagi pekerjaan ke beberapa tahap agar hasil dapat diperiksa sebelum diserahkan."
+            "Memetakan ruang lingkup dan tenggat, mempelajari rujukan yang tersedia, lalu meminta arahan atasan mengenai bagian yang memerlukan validasi atau keputusan khusus.",
+            "Menyampaikan keterbatasan pengalaman kepada atasan dan meminta pendampingan dari pegawai yang kompeten, sambil mulai mengerjakan bagian yang telah dipahami.",
+            "Mengusulkan pembagian pekerjaan dengan pegawai berpengalaman berdasarkan tingkat kesulitan, kemudian mengambil tanggung jawab pada bagian yang dapat Anda kuasai.",
+            "Mempelajari rujukan, berkonsultasi dengan pihak yang kompeten, menyusun tahapan kerja, dan meminta pemeriksaan pada titik penting sebelum hasil diserahkan.",
+            "Menyusun draf awal berdasarkan pemahaman dan sumber yang tersedia, lalu meminta rekan berpengalaman meninjau bagian yang paling berisiko sebelum tenggat."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
-                4,
-                3,
-                5
+            3,
+            4,
+            2,
+            5,
+            1
             ],
-            "explanation": "Pertimbangan utama: Tindakan dilakukan secara transparan sesuai kewenangan dan aturan.\nRespons yang paling tepat ialah: Mempelajari rujukan yang tersedia, berkonsultasi dengan pihak yang kompeten, dan membagi pekerjaan ke beberapa tahap agar hasil dapat diperiksa sebelum diserahkan."
+            "explanation": "Skor tertinggi diberikan pada pendekatan yang menggabungkan pembelajaran, konsultasi dengan pihak kompeten, tahapan kerja, dan pemeriksaan pada titik penting. Meminta pendampingan sambil mulai mengerjakan bagian yang dipahami juga bertanggung jawab, tetapi belum sejelas rencana verifikasi bertahap. Memetakan ruang lingkup dan meminta arahan membantu mengelola risiko, namun masih perlu langkah konsultasi dan pemeriksaan hasil. Membagi tugas dapat menjaga mutu, tetapi berisiko mengurangi kesempatan mengambil tanggung jawab atas bagian yang sebenarnya dapat dipelajari. Menyusun draf lalu meminta pemeriksaan hanya pada bagian paling berisiko dapat melewatkan kekeliruan di bagian lain."
         },
         {
             "uid": "TKP-028",
@@ -4450,21 +4384,21 @@ const QUESTION_BANK = {
             "category": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
             "question": "Seorang rekan mengirimkan dokumen melalui aplikasi pesan pribadi. Dokumen tersebut berisi data pribadi masyarakat. Anda …",
             "options": [
-                "Anda meneruskan dokumen melalui aplikasi pesan yang sama kepada anggota tim lain karena menganggap mereka juga membutuhkan data tersebut, tanpa memeriksa kewenangan akses atau prosedur penanganan insiden.",
-                "Anda segera meminta pengirim menarik atau menghapus kiriman dan mengirim ulang melalui kanal resmi yang aman, serta membatasi akses; namun, Anda belum melaporkan kejadian tersebut kepada penanggung jawab internal sesuai prosedur.",
-                "Anda mengunduh dokumen ke perangkat pribadi agar pekerjaan dapat segera dilakukan, lalu berencana menghapus salinan setelah dokumen resmi diterima.",
-                "Anda tidak membuka atau meneruskan dokumen, menyampaikan kejadian kepada penanggung jawab keamanan/data sesuai prosedur, menjaga bukti seperlunya, meminta pengiriman ulang melalui kanal resmi, dan memastikan akses hanya diberikan kepada petugas berwenang.",
-                "Anda tidak membuka atau meneruskan dokumen dan menunggu pengirim mengirim ulang melalui kanal resmi, tetapi belum memberi tahu penanggung jawab internal atau mencatat kejadian tersebut."
+            "Tidak meneruskan dokumen, menghubungi pengirim untuk memastikan kebutuhan pekerjaan, dan meminta pengiriman ulang melalui kanal resmi sebelum menggunakannya.",
+            "Meminta pengirim menghapus kiriman dari percakapan dan mengirim ulang melalui kanal resmi, lalu menyimpan catatan kejadian untuk disampaikan jika diminta.",
+            "Tidak membuka atau menyebarkan dokumen, segera melaporkan kejadian kepada penanggung jawab keamanan atau data sesuai prosedur, menjaga bukti seperlunya, dan meminta pengiriman ulang melalui kanal resmi dengan akses terbatas.",
+            "Mengonfirmasi kepada atasan apakah dokumen dapat dipindahkan ke penyimpanan kerja resmi, kemudian mengikuti arahan sebelum mengakses atau membagikannya.",
+            "Menghubungi pengirim dan penanggung jawab unit untuk memastikan dokumen tidak dikirim ulang melalui aplikasi pribadi, kemudian menunggu petunjuk penanganan sebelum menggunakannya."
             ],
             "correctIndex": null,
             "optionScores": [
-                1,
-                4,
-                2,
-                5,
-                3
+            3,
+            2,
+            5,
+            4,
+            1
             ],
-            "explanation": "Dokumen berisi data pribadi yang masuk melalui aplikasi pesan pribadi harus diperlakukan sebagai kemungkinan insiden penanganan data, bukan sekadar dipindahkan begitu saja ke penyimpanan lain. Respons paling kuat menghentikan akses dan penyebaran, memberi tahu penanggung jawab sesuai prosedur, menjaga bukti yang diperlukan tanpa memperluas pemrosesan, meminta pengiriman ulang melalui kanal resmi, dan memastikan hanya petugas berwenang yang dapat mengaksesnya. Meminta pengirim mengirim ulang melalui kanal resmi sudah tepat, tetapi tanpa pelaporan internal penanganan insiden belum lengkap. Mengunduh ke perangkat pribadi atau meneruskan melalui kanal yang sama memperluas risiko. Prinsip ini selaras dengan kewajiban pengamanan dan akuntabilitas pemrosesan data pribadi dalam UU 27/2022; tindakan rinci tetap mengikuti kebijakan keamanan dan prosedur insiden instansi."
+            "explanation": "Skor tertinggi diberikan pada tindakan yang membatasi akses dan penyebaran, melaporkan kemungkinan insiden melalui prosedur internal, menjaga bukti seperlunya, serta meminta pengiriman ulang melalui kanal resmi dengan akses terbatas. Meminta arahan atasan sebelum memindahkan atau mengakses dokumen merupakan langkah hati-hati, tetapi pelaporan kepada penanggung jawab keamanan/data perlu dipastikan. Meminta pengiriman ulang melalui kanal resmi dan tidak meneruskan dokumen membantu mencegah penyebaran, tetapi belum mencakup pelaporan insiden. Meminta penghapusan kiriman tanpa memastikan penanganan internal belum cukup. Menunggu petunjuk tanpa melaporkan kejadian secara tepat dapat menunda penanganan. Tindakan rinci tetap mengikuti kebijakan keamanan dan prosedur insiden instansi serta ketentuan perlindungan data pribadi."
         },
         {
             "uid": "TKP-029",
@@ -4472,43 +4406,43 @@ const QUESTION_BANK = {
             "category": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
             "question": "Atasan meminta tim mengadopsi metode kerja baru. Sebagian pegawai senior menolak karena sudah nyaman dengan metode lama. Anda …",
             "options": [
-                "Anda mulai menggunakan metode baru untuk pekerjaan sendiri dan membagikan hasilnya kepada tim, meski dampaknya pada alur kerja bersama belum dibahas.",
-                "Anda memusatkan pembahasan awal pada pegawai yang paling mendukung perubahan, lalu berencana melibatkan pegawai senior setelah uji coba berjalan.",
-                "Anda menjelaskan tujuan perubahan, menggali kekhawatiran pegawai, lalu membantu uji coba dengan indikator evaluasi yang disepakati.",
-                "Anda menunda penerapan metode baru sementara waktu dan meminta pegawai senior menyampaikan alasan keberatan sebelum tim menentukan langkah berikutnya.",
-                "Anda menjelaskan manfaat metode baru dan mulai menerapkannya dalam pekerjaan tim, sambil membuka kesempatan bagi pegawai menyampaikan kendala setelahnya."
+            "Mencoba metode baru pada bagian pekerjaan yang menjadi tanggung jawab Anda, mencatat hasilnya, dan membagikan temuan kepada tim sebagai bahan diskusi.",
+            "Mengajak pegawai senior menjelaskan kekhawatiran mereka, kemudian menyampaikan tujuan perubahan dan mengusulkan uji coba terbatas dengan indikator evaluasi bersama.",
+            "Mengusulkan agar tim memperoleh pendampingan tambahan sebelum penerapan diperluas, sambil mengidentifikasi pekerjaan yang dapat digunakan untuk uji coba awal.",
+            "Menerapkan metode baru sesuai arahan dan membantu rekan yang mengalami kendala, kemudian mengumpulkan masukan untuk disampaikan kepada atasan.",
+            "Mengadakan diskusi singkat untuk membandingkan alur kerja lama dan baru, lalu merangkum manfaat serta kendala yang perlu diperhatikan sebelum penerapan."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
-                5,
-                3,
-                4
+            3,
+            5,
+            4,
+            2,
+            1
             ],
-            "explanation": "Perubahan metode kerja perlu dikelola sebagai proses bersama, bukan dipaksakan atau dijalankan sendiri-sendiri. Menjelaskan tujuan, mendengar kekhawatiran pegawai senior, dan menguji metode baru dengan indikator yang disepakati memungkinkan tim menilai manfaat serta kendala berdasarkan bukti. Langkah ini lebih kuat daripada hanya menjelaskan manfaat lalu menerapkan metode sebelum kendala dibahas, dan lebih produktif daripada menunda perubahan tanpa rencana uji coba. Kompetensi yang diuji ialah adaptasi, komunikasi perubahan, kolaborasi, dan evaluasi perbaikan kerja—bukan keamanan informasi."
+            "explanation": "Skor tertinggi diberikan pada pengelolaan perubahan yang melibatkan pihak terdampak, menjelaskan tujuan, menguji secara terbatas, dan menetapkan indikator evaluasi. Pendampingan tambahan disertai uji coba awal juga baik, tetapi belum secara langsung menggali keberatan pegawai senior. Mencoba metode pada pekerjaan sendiri memberi bukti awal, namun belum cukup mengelola perubahan tim. Diskusi perbandingan membantu pemahaman, tetapi belum menghasilkan rencana uji coba dan evaluasi. Menerapkan metode lalu mengumpulkan masukan berisiko membuat kendala baru diketahui setelah penerapan berjalan."
         },
         {
             "uid": "TKP-030",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda memperoleh kritik bahwa kemampuan analisismu belum memadai untuk menangani persoalan kompleks. Anda …",
             "options": [
-                "Anda mencatat masukan tersebut, tetapi menunggu evaluasi kinerja berikutnya untuk menindaklanjutinya karena belum ada contoh kekurangan yang spesifik.",
-                "Anda mengajukan diri untuk tugas yang lebih sesuai dengan kemampuan saat ini, tetapi belum menyusun langkah khusus untuk meningkatkan kemampuan analisis.",
-                "Anda memetakan kemampuan yang perlu ditingkatkan, mencari pelatihan atau pendampingan, lalu memantau kemajuan secara berkala.",
-                "Anda meminta atasan meninjau kembali kritik tersebut dan menyampaikan hasil kerja yang menurut Anda relevan, sambil meminta contoh aspek yang perlu diperbaiki.",
-                "Anda membandingkan hasil kerja dan kemampuan Anda dengan rekan untuk menilai apakah kritik tersebut sebanding."
+            "Meminta contoh hasil kerja yang dinilai belum memadai, lalu membandingkannya dengan standar yang digunakan untuk memahami aspek yang perlu diperbaiki.",
+            "Mengajukan diri untuk menangani tugas analisis bertahap dengan pendampingan, sambil meminta umpan balik pada setiap tahap pekerjaan.",
+            "Memetakan kemampuan yang perlu ditingkatkan, mencari pelatihan atau pendampingan yang relevan, menerapkannya pada pekerjaan, dan mengevaluasi kemajuan secara berkala.",
+            "Mendiskusikan kritik dengan atasan, menyampaikan hasil kerja yang pernah dibuat, dan menyepakati target peningkatan kemampuan yang dapat dievaluasi.",
+            "Mempelajari contoh analisis dari rekan yang berpengalaman dan mencoba menerapkan pendekatannya pada tugas berikutnya sebelum meminta masukan."
             ],
             "correctIndex": null,
             "optionScores": [
-                2,
-                1,
-                5,
-                4,
-                3
+            3,
+            4,
+            5,
+            2,
+            1
             ],
-            "explanation": "Respons terbaik: Anda memetakan kemampuan yang perlu ditingkatkan, mencari pelatihan atau pendampingan, lalu memantau kemajuan secara berkala.\nDengan cara tersebut, tindakan dilakukan secara transparan sesuai kewenangan dan aturan."
+            "explanation": "Skor tertinggi diberikan pada rencana peningkatan yang terarah, relevan dengan kesenjangan kemampuan, diterapkan dalam pekerjaan, dan dievaluasi berkala. Meminta tugas bertahap dengan pendampingan memberi kesempatan belajar langsung, tetapi belum menyusun rencana peningkatan yang menyeluruh. Meminta contoh hasil kerja dan membandingkannya dengan standar membantu diagnosis kebutuhan, namun belum menjadi tindakan pengembangan yang lengkap. Mempelajari contoh rekan dan mencoba menerapkannya merupakan inisiatif, tetapi tanpa umpan balik dan evaluasi kemajuan hasilnya sulit diukur. Menyampaikan hasil kerja untuk membahas kritik dapat membuka dialog, tetapi perlu diarahkan pada rencana pengembangan yang konkret."
         },
         {
             "uid": "TKP-031",
@@ -4530,12 +4464,12 @@ const QUESTION_BANK = {
                 4,
                 5
             ],
-            "explanation": "Respons paling tepat: Memakai teknologi sebagai alat bantu, memeriksa hasilnya, lalu menilai kelayakannya sebelum memperluas penerapan.\nAlasannya, tindakan ini teknologi digunakan secara aman, tepat, dan sesuai perlindungan data."
+            "explanation": "Menggunakan teknologi sebagai alat bantu, memeriksa hasilnya, dan menilai kelayakannya sebelum memperluas penerapan merupakan pendekatan yang paling tepat karena memanfaatkan efisiensi teknologi tanpa mengabaikan kebutuhan verifikasi. Menggunakan hasil otomatisasi sebagai bahan awal lalu memeriksa beberapa bagian sudah menunjukkan kehati-hatian, tetapi pemeriksaannya belum dijelaskan secara menyeluruh untuk memastikan hasil layak digunakan. Menunggu kepastian dari pengembang dapat mengurangi risiko, tetapi membuat proses terlalu bergantung pada pihak lain ketika validasi terbatas sebenarnya dapat dilakukan secara internal. Meminta arahan pimpinan sebelum uji coba juga menunjukkan kehati-hatian, namun kurang adaptif apabila uji coba terbatas memang berada dalam kewenangan pengguna. Sementara itu, mencoba teknologi tanpa pemeriksaan khusus hanya karena laporan jarang ditinjau tetap menyisakan risiko kesalahan yang tidak semestinya diabaikan."
         },
         {
             "uid": "TKP-032",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menerima dua pekerjaan mendesak dari dua atasan berbeda. Keduanya mengklaim pekerjaannya harus diselesaikan terlebih dahulu. Anda …",
             "options": [
                 "Membagi waktu untuk mengerjakan kedua tugas secara bergantian, tanpa terlebih dahulu menyamakan prioritas dan kapasitas dengan kedua atasan.",
@@ -4552,12 +4486,12 @@ const QUESTION_BANK = {
                 5,
                 4
             ],
-            "explanation": "Pertimbangan utama: Keputusan dapat dipertanggungjawabkan dan tidak mengorbankan integritas.\nRespons yang paling tepat ialah: Mengklarifikasi prioritas, tenggat, dan dampak kedua pekerjaan kepada pihak terkait, lalu menyepakati urutan penyelesaiannya."
+            "explanation": "Mengklarifikasi prioritas, tenggat, dan dampak kedua pekerjaan lalu menyepakati urutan penyelesaian memungkinkan keputusan dibuat berdasarkan kebutuhan pekerjaan, bukan sekadar jabatan pihak yang memberi tugas. Mendahulukan pekerjaan dari atasan yang lebih tinggi masih dapat menjadi pertimbangan dalam kondisi tertentu, tetapi belum memastikan bahwa tugas tersebut memang memiliki prioritas yang lebih mendesak. Memulai dari pekerjaan yang paling cepat selesai dapat menghasilkan keluaran lebih awal, tetapi belum tentu menyelesaikan pekerjaan yang paling penting. Membagi waktu tanpa menyamakan prioritas berisiko membuat kedua pekerjaan tidak tertangani secara optimal, sedangkan langsung meminta salah satu atasan mencari pelaksana lain terlalu cepat karena kapasitas dan prioritas sebenarnya masih dapat dikoordinasikan."
         },
         {
             "uid": "TKP-033",
             "subtest": "TKP",
-            "category": "Adaptasi terhadap Perkembangan Teknologi Informasi dan Komunikasi",
+            "category": "Profesionalisme",
             "question": "Data yang Anda terima untuk menyusun rekomendasi kebijakan ternyata saling bertentangan. Pimpinan meminta rekomendasi hari itu juga. Anda …",
             "options": [
                 "Menggunakan data dari sumber yang paling cepat diperoleh sebagai dasar awal rekomendasi, meskipun perbedaan definisi atau periodenya belum diperiksa.",
@@ -4574,12 +4508,12 @@ const QUESTION_BANK = {
                 1,
                 5
             ],
-            "explanation": "Data yang saling bertentangan tidak boleh dipilih berdasarkan sumber yang paling cepat atau paling mendukung kesimpulan awal. Pegawai perlu memeriksa definisi indikator, periode, metode pengumpulan, kelengkapan, dan kredibilitas sumber; melakukan verifikasi cepat yang masih mungkin dalam tenggat; lalu menyampaikan rekomendasi dengan batasan dan tingkat kepastian yang jujur. Meminta pimpinan memilih sumber tanpa analisis memindahkan tanggung jawab teknis, sedangkan menunda seluruh rekomendasi tanpa menawarkan analisis sementara dapat menghambat keputusan. Kompetensi yang diuji ialah literasi data, pemecahan masalah, integritas analisis, dan komunikasi risiko—bukan perlindungan data atau keamanan teknologi."
+            "explanation": "Ketika data saling bertentangan, rekomendasi tetap perlu disusun berdasarkan verifikasi yang dapat dilakukan dalam waktu tersedia dan disertai penjelasan mengenai tingkat kepastiannya. Memeriksa sumber tepercaya secara cepat membantu membedakan perbedaan yang bersifat definisi, periode, metode, atau kualitas data sebelum informasi digunakan sebagai dasar keputusan. Menyampaikan perbedaan sumber dan meminta arahan pimpinan dapat membantu ketika terdapat pilihan kebijakan yang memang harus diputuskan pimpinan, tetapi penilaian teknis terhadap data tetap perlu dilakukan oleh pegawai. Menunda rekomendasi seluruhnya memang lebih aman daripada menggunakan data yang belum diperiksa, tetapi kurang membantu ketika keputusan tetap dibutuhkan pada hari yang sama. Menggunakan sumber yang paling cepat atau memilih data yang mendukung kesimpulan awal justru mengabaikan kualitas informasi dan dapat membuat rekomendasi menjadi bias."
         },
         {
             "uid": "TKP-034",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Program yang Anda koordinasikan tidak mencapai target meskipun seluruh tahapan sudah dijalankan. Anda …",
             "options": [
                 "Mengusulkan penyesuaian target berdasarkan capaian sementara, tanpa terlebih dahulu mengkaji dampaknya terhadap pelaporan dan pihak terkait.",
@@ -4596,13 +4530,13 @@ const QUESTION_BANK = {
                 5,
                 1
             ],
-            "explanation": "Inti penilaian: Tujuan bersama, pembagian tanggung jawab, dan koordinasi tetap jelas.\nKarena itu, respons terbaik adalah: Menelaah penyebab bersama pihak terkait, lalu menetapkan langkah korektif beserta indikator untuk memantau hasilnya."
+            "explanation": "Menelaah penyebab bersama pihak terkait kemudian menetapkan langkah korektif dan indikator pemantauan merupakan pendekatan yang paling lengkap karena kegagalan target tidak hanya dicari penyebabnya, tetapi juga diikuti perbaikan yang dapat dipantau bersama. Meninjau pelaksanaan internal setelah mempertimbangkan faktor eksternal sudah menunjukkan sikap objektif dan kemauan memperbaiki, tetapi belum menetapkan tindak lanjut yang terukur. Mengakui bahwa keputusan awal turut memengaruhi hasil dan membahas pembagian tanggung jawab dengan pimpinan menunjukkan akuntabilitas, meskipun penyelesaian masalah masih menunggu arahan. Mengusulkan penyesuaian target terlalu dini jika penyebab kegagalan belum dianalisis, sedangkan mempertimbangkan penghentian kegiatan dapat menjadi pilihan dalam evaluasi tertentu tetapi belum tentu menyelesaikan penyebab rendahnya capaian."
         },
         {
             "uid": "TKP-035",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
-            "question": "Dalam keadaan darurat, Anda harus mengambil keputusan sementara sementara atasan belum dapat dihubungi. Anda …",
+            "category": "Profesionalisme",
+            "question": "Dalam keadaan darurat, Anda harus mengambil keputusan sementara saat atasan belum dapat dihubungi. Anda …",
             "options": [
                 "Meminta masukan pihak luar mengenai langkah yang dapat ditempuh, lalu menggunakannya sebagai salah satu pertimbangan dalam bertindak.",
                 "Berupaya menghubungi atasan dan menyiapkan pilihan tindakan sementara, tetapi menunda pelaksanaan sampai mendapat arahan meskipun keadaan berkembang.",
@@ -4618,12 +4552,12 @@ const QUESTION_BANK = {
                 1,
                 4
             ],
-            "explanation": "Respons terbaik: Bertindak dalam batas kewenangan dan prosedur darurat dengan mengutamakan keselamatan, lalu segera menyampaikan keputusan kepada atasan.\nDengan cara tersebut, keputusan dapat dipertanggungjawabkan dan tidak mengorbankan integritas."
+            "explanation": "Dalam keadaan darurat, keputusan perlu tetap diambil agar situasi tidak memburuk, tetapi tindakan tersebut harus berada dalam batas kewenangan dan prosedur yang berlaku. Bertindak sesuai prosedur darurat dengan mengutamakan keselamatan kemudian segera melaporkan keputusan menjaga keseimbangan antara kecepatan, akuntabilitas, dan kewenangan. Menilai kondisi lalu bertindak dan kemudian menyampaikan ringkasan keputusan masih menunjukkan inisiatif, tetapi tidak mencatat dasar serta batas kewenangan sehingga pertanggungjawabannya lebih lemah. Menyiapkan pilihan sambil menghubungi atasan dapat menjadi langkah awal yang baik, tetapi menunda tindakan ketika keadaan terus berkembang dapat memperbesar risiko. Memantau situasi sambil menunggu atasan kurang sesuai jika keputusan sementara memang diperlukan, sedangkan meminta masukan pihak luar bukan pilihan utama ketika keputusan dapat diambil berdasarkan prosedur dan kewenangan yang tersedia."
         },
         {
             "uid": "TKP-036",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Sebuah prosedur kerja terbukti tidak efisien dan menyebabkan keterlambatan berulang. Namun, prosedur tersebut sudah lama diterapkan. Anda …",
             "options": [
                 "Mempercepat proses dengan mengurangi beberapa tahapan pemeriksaan yang dianggap berulang, sambil memantau dampaknya terhadap hasil kerja.",
@@ -4640,12 +4574,12 @@ const QUESTION_BANK = {
                 4,
                 1
             ],
-            "explanation": "Respons paling tepat: Mencatat bukti keterlambatan, menyiapkan beberapa alternatif perbaikan, lalu mengajukannya melalui mekanisme yang berlaku.\nAlasannya, tindakan ini tindakan dilakukan secara transparan sesuai kewenangan dan aturan."
+            "explanation": "Mencatat bukti keterlambatan, menyiapkan beberapa alternatif perbaikan, dan mengajukannya melalui mekanisme yang berlaku merupakan langkah yang paling tepat karena masalah didukung data dan perubahan tetap dilakukan melalui kewenangan yang jelas. Tetap menjalankan prosedur sambil mendokumentasikan kendala dapat menjaga kepatuhan selama belum ada perubahan, tetapi belum cukup aktif untuk mendorong perbaikan. Mengumpulkan pandangan rekan kerja juga bermanfaat untuk memahami masalah, namun perlu dilanjutkan dengan analisis dan usulan yang lebih konkret. Mengurangi tahapan pemeriksaan tanpa persetujuan berisiko mengubah prosedur yang masih berlaku, sedangkan mengubah tahapan terlebih dahulu lalu memberi tahu pihak terkait menempatkan pelaksanaan sebelum mekanisme persetujuan."
         },
         {
             "uid": "TKP-037",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menemukan bahwa target kinerja unit hanya tercapai apabila beberapa pekerjaan diselesaikan dengan kualitas minimal. Jika kualitas ditingkatkan, target kuantitas mungkin tidak tercapai. Anda …",
             "options": [
                 "Memusatkan waktu pada pekerjaan bermutu tinggi dan mengatur ulang sebagian target setelah membahas konsekuensinya dengan pimpinan.",
@@ -4662,7 +4596,7 @@ const QUESTION_BANK = {
                 3,
                 5
             ],
-            "explanation": "Pertimbangan utama: Kejujuran, objektivitas, kepatuhan prosedur, dan akuntabilitas tetap terjaga.\nRespons yang paling tepat ialah: Mengidentifikasi kendala kapasitas, menjelaskan dampak pilihan mutu dan kuantitas kepada pimpinan, lalu mengusulkan penyesuaian sumber daya atau proses kerja."
+            "explanation": "Mengidentifikasi kendala kapasitas, menjelaskan konsekuensi mutu dan kuantitas kepada pimpinan, lalu mengusulkan penyesuaian sumber daya atau proses kerja merupakan pendekatan yang paling menyeluruh karena masalah tidak diselesaikan dengan menurunkan mutu, tetapi dengan mencari cara agar tuntutan kinerja dapat dipenuhi secara bertanggung jawab. Menetapkan mutu pada batas minimum yang masih memenuhi persyaratan dapat menjaga kepatuhan, tetapi tetap berisiko menjadikan kuantitas sebagai fokus utama ketika kualitas sudah diketahui menjadi masalah. Memprioritaskan pekerjaan sesuai indikator sambil memenuhi persyaratan wajib masih realistis, namun penyampaian kendala baru dilakukan dalam evaluasi berikutnya sehingga peluang perbaikan lebih cepat belum dimanfaatkan. Memusatkan waktu pada pekerjaan bermutu tinggi dapat menjaga kualitas, tetapi mengatur ulang target perlu didukung analisis kapasitas dan pembahasan yang lebih lengkap. Memberikan pedoman umum lalu membiarkan setiap pegawai menentukan tingkat pemeriksaan terlalu longgar untuk kondisi ketika kualitas keluaran memang menjadi perhatian."
         },
         {
             "uid": "TKP-038",
@@ -4684,7 +4618,7 @@ const QUESTION_BANK = {
                 5,
                 3
             ],
-            "explanation": "Tindakan yang dipilih: Mengajak anggota tim menyepakati cara berkomunikasi yang saling menghormati dan mendukung pencapaian tujuan bersama.\nLangkah tersebut tepat karena perbedaan ditangani secara terbuka tanpa stereotip atau pengucilan."
+            "explanation": "Mengajak anggota tim menyepakati cara berkomunikasi yang saling menghormati dapat menangani sumber kesalahpahaman secara langsung sekaligus menjaga setiap anggota tetap terlibat dalam pencapaian tujuan bersama. Mengingatkan anggota untuk menyampaikan informasi secara jelas dan memberi ruang penyesuaian juga membantu, tetapi penyelesaiannya belum menghasilkan kesepakatan bersama yang lebih terarah. Mengusulkan pola komunikasi yang mudah dipahami banyak anggota merupakan langkah yang cukup konstruktif, meskipun pendekatan tersebut perlu memastikan kebutuhan anggota dengan kebiasaan komunikasi berbeda tetap terakomodasi. Menyerahkan koordinasi terlebih dahulu dan baru mengevaluasi kemudian cenderung pasif ketika kesalahpahaman sudah terjadi, sedangkan langsung meminta arahan pimpinan belum diperlukan sebelum upaya penyelesaian dalam tim dilakukan."
         },
         {
             "uid": "TKP-039",
@@ -4706,7 +4640,7 @@ const QUESTION_BANK = {
                 1,
                 5
             ],
-            "explanation": "Inti penilaian: Komunikasi berlangsung inklusif dan mempertimbangkan pihak yang terdampak.\nKarena itu, respons terbaik adalah: Meminta bantuan rekan atau fasilitas penerjemahan, kemudian mengonfirmasi inti keluhan kepada warga untuk mencegah salah penafsiran."
+            "explanation": "Meminta bantuan rekan atau fasilitas penerjemahan kemudian mengonfirmasi kembali inti keluhan merupakan cara yang paling aman untuk memastikan warga dapat menyampaikan kebutuhan tanpa terjadi salah penafsiran. Meminta warga menuliskan keluhan dapat membantu menjaga detail informasi dan memastikan tindak lanjut, tetapi tidak semua warga dapat menyampaikan persoalan secara tertulis dengan mudah. Meminta warga mengulang secara perlahan sambil memastikan kembali catatan juga merupakan cara yang baik untuk memperjelas komunikasi, tetapi belum tentu cukup apabila kendala pemahaman tetap ada. Menggunakan konteks percakapan untuk memperkirakan maksud warga berisiko membuat petugas bertindak berdasarkan asumsi, sedangkan menunda pelayanan sampai bantuan tersedia dapat menghambat pemenuhan kebutuhan warga ketika bantuan komunikasi sebenarnya dapat diupayakan segera."
         },
         {
             "uid": "TKP-040",
@@ -4728,7 +4662,7 @@ const QUESTION_BANK = {
                 5,
                 1
             ],
-            "explanation": "Respons terbaik: Memastikan tujuan, dasar kewenangan, kebutuhan data, dan pengamanan akses sebelum berbagi data sesuai aturan.\nDengan cara tersebut, teknologi digunakan secara aman, tepat, dan sesuai perlindungan data."
+            "explanation": "Sebelum data masyarakat dibagikan, perlu dipastikan bahwa pertukaran tersebut memang memiliki tujuan yang jelas, dasar kewenangan yang memadai, kebutuhan data yang relevan, dan pengamanan akses yang sesuai. Pendekatan ini memungkinkan koordinasi tetap berjalan tanpa mengabaikan perlindungan data. Meminta jaminan tertulis dari mitra dapat memberikan tambahan kepastian, tetapi dokumen tersebut saja belum menjawab apakah data memang boleh dan perlu dibagikan. Menunda seluruh pertukaran sampai ada arahan lebih lanjut terlalu luas apabila kebutuhan koordinasi masih dapat dinilai dan dipenuhi secara terbatas sesuai aturan. Menyetujui pertukaran berdasarkan kebutuhan koordinasi atau langsung membagikan data yang tersedia berisiko mengabaikan pembatasan akses, tujuan penggunaan, dan dasar kewenangan sebelum data diberikan."
         },
         {
             "uid": "TKP-041",
@@ -4750,7 +4684,7 @@ const QUESTION_BANK = {
                 1,
                 3
             ],
-            "explanation": "Kelompok yang merasa tidak diterima perlu didengar langsung agar penyebab rendahnya penggunaan layanan dapat diketahui, bukan diasumsikan. Pendekatan tanpa menghakimi, identifikasi hambatan, dan perbaikan akses serta komunikasi menyelesaikan masalah pada tingkat layanan. Menawarkan jalur atau pendampingan yang disesuaikan setelah mengonfirmasi kebutuhan merupakan langkah cukup proaktif, tetapi belum selengkap penelusuran hambatan dan perbaikan sistem. Meminta pengaduan resmi sebagai satu-satunya pintu tindak lanjut dapat menambah hambatan bagi kelompok yang sejak awal merasa tidak diterima."
+            "explanation": "Ketika suatu kelompok merasa tidak diterima, langkah yang paling tepat adalah memahami penyebabnya secara langsung dan memperbaiki layanan berdasarkan kebutuhan yang ditemukan. Pendekatan yang membuka ruang bagi warga untuk menyampaikan hambatan tanpa menghakimi dapat menghasilkan perbaikan akses sekaligus komunikasi pelayanan yang lebih inklusif. Menawarkan jalur atau pendampingan khusus sudah menunjukkan upaya menyesuaikan pelayanan, tetapi sebaiknya didahului pemahaman yang lebih menyeluruh agar solusi tidak dibangun berdasarkan perkiraan. Menyampaikan informasi layanan dan meminta petugas mencermati pemanfaatannya dapat menjadi langkah awal, namun masih bersifat pemantauan dan belum langsung menggali penyebab masalah. Meminta warga mengajukan pengaduan resmi dapat menyediakan dasar administratif, tetapi justru dapat menambah beban bagi kelompok yang sudah merasa kurang diterima. Mengarahkan warga ke lembaga lain tanpa menelaah hambatan pada layanan sendiri berarti menghindari persoalan yang seharusnya diperbaiki."
         },
         {
             "uid": "TKP-042",
@@ -4772,7 +4706,7 @@ const QUESTION_BANK = {
                 3,
                 1
             ],
-            "explanation": "Pertimbangan utama: Komunikasi berlangsung inklusif dan mempertimbangkan pihak yang terdampak.\nRespons yang paling tepat ialah: Menegur dengan cara yang proporsional, menjelaskan dampaknya, dan menjaga lingkungan kerja tetap saling menghormati."
+            "explanation": "Candaan yang merendahkan identitas budaya perlu ditanggapi dengan cara yang menjaga martabat pihak yang terdampak sekaligus tidak memperkeruh hubungan kerja. Menegur secara proporsional dan menjelaskan dampaknya dapat menghentikan perilaku tersebut serta membantu rekan memahami batas komunikasi yang pantas di lingkungan kerja. Menyampaikan keberatan setelah suasana lebih tenang juga merupakan pendekatan yang konstruktif, tetapi responsnya lebih tertunda ketika ketidaknyamanan sudah terlihat. Mengalihkan pembicaraan dapat mencegah candaan berlanjut pada saat itu, tetapi belum menyentuh perilaku yang menjadi masalah. Menggunakan sindiran serupa berisiko memperpanjang pola komunikasi yang merendahkan, sedangkan membawa kejadian ke media sosial tanpa persetujuan pihak yang terdampak dapat memperluas persoalan dan mengabaikan kepentingan serta privasinya."
         },
         {
             "uid": "TKP-043",
@@ -4794,12 +4728,12 @@ const QUESTION_BANK = {
                 3,
                 4
             ],
-            "explanation": "Tindakan yang dipilih: Mengatur giliran bicara secara adil dan aktif mengundang kelompok yang belum terdengar untuk menyampaikan pandangan.\nLangkah tersebut tepat karena setiap pihak dihormati dan memperoleh ruang partisipasi yang setara."
+            "explanation": "Forum yang melibatkan banyak kelompok perlu memberi ruang yang wajar agar kebutuhan yang berbeda tidak tertutup hanya karena sebagian peserta lebih vokal. Mengatur giliran secara adil sekaligus mengundang kelompok yang belum terdengar membuat partisipasi menjadi lebih seimbang dan membantu forum memperoleh gambaran kebutuhan yang lebih lengkap. Meminta masukan tertulis dapat menjadi alternatif untuk tetap menampung pandangan yang belum tersampaikan, tetapi kurang ideal apabila digunakan dengan menghentikan kesempatan dialog langsung. Membatasi pembicaraan pada perwakilan dapat membantu ketertiban, namun belum tentu menjamin kelompok yang kurang vokal benar-benar terwakili. Mengandalkan suara terbanyak sebelum seluruh kebutuhan terdengar berisiko mengabaikan kelompok minoritas, sedangkan menjadikan kelompok paling vokal sebagai dasar utama kesimpulan semakin mempersempit keterwakilan dalam forum."
         },
         {
             "uid": "TKP-044",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda mendapat pekerjaan tambahan menjelang tenggat, sementara pekerjaan rutinmu belum selesai. Anda …",
             "options": [
                 "Menerima pekerjaan tambahan dan mulai mengerjakannya bersamaan dengan tugas rutin, sambil menyesuaikan urutan kerja selama proses berlangsung.",
@@ -4816,12 +4750,12 @@ const QUESTION_BANK = {
                 4,
                 3
             ],
-            "explanation": "Inti penilaian: Keputusan dapat dipertanggungjawabkan dan tidak mengorbankan integritas.\nKarena itu, respons terbaik adalah: Menyusun prioritas berdasarkan urgensi dan dampak, mengomunikasikan kapasitas, dan menyepakati penyesuaian tenggat bila diperlukan."
+            "explanation": "Ketika beberapa pekerjaan memiliki tenggat yang berdekatan, prioritas sebaiknya ditentukan berdasarkan urgensi, dampak, dan kapasitas yang tersedia, bukan sekadar dikerjakan bersamaan atau dimulai dari tugas yang paling mudah. Mengomunikasikan kapasitas dan menyepakati penyesuaian tenggat membuat pembagian pekerjaan dapat dipertanggungjawabkan serta mengurangi risiko kualitas pekerjaan menurun. Meminta atasan menentukan penjadwalan tugas tambahan juga dapat menjadi langkah yang wajar, terutama ketika terdapat benturan prioritas, tetapi masih menempatkan penyelesaian masalah terutama pada keputusan atasan. Mengusulkan bantuan rekan dapat meningkatkan kapasitas, namun perlu mempertimbangkan pembagian tugas dan tanggung jawab sebelum pekerjaan dialihkan. Mengerjakan beberapa tugas sekaligus tanpa menetapkan prioritas dapat membuat seluruh pekerjaan kehilangan fokus, sedangkan memilih tugas yang paling mudah tidak menjamin pekerjaan yang paling mendesak atau berdampak besar tertangani terlebih dahulu."
         },
         {
             "uid": "TKP-045",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda sudah bekerja keras selama beberapa bulan, tetapi hasil evaluasi kinerjamu belum sesuai harapan. Rekan lain mendapat penilaian lebih tinggi. Anda …",
             "options": [
                 "Mengurangi keterlibatan pada tugas tambahan untuk sementara karena merasa upaya selama ini belum memperoleh pengakuan yang sepadan.",
@@ -4838,7 +4772,7 @@ const QUESTION_BANK = {
                 1,
                 2
             ],
-            "explanation": "Respons terbaik: Meminta atasan menjelaskan indikator penilaian, mengevaluasi kekurangan, dan menyusun rencana peningkatan kinerja.\nDengan cara tersebut, tindakan dilakukan secara transparan sesuai kewenangan dan aturan."
+            "explanation": "Hasil evaluasi yang belum sesuai harapan sebaiknya dijadikan dasar untuk memahami standar kinerja dan menentukan perbaikan yang dapat dilakukan, bukan semata-mata dibandingkan dengan hasil rekan. Meminta penjelasan mengenai indikator penilaian, mengevaluasi kekurangan, dan menyusun rencana peningkatan memungkinkan perbaikan dilakukan berdasarkan ukuran yang jelas serta dapat ditindaklanjuti. Mempertimbangkan perpindahan unit masih dapat menjadi pilihan apabila setelah evaluasi terdapat ketidaksesuaian yang berkelanjutan, tetapi belum menjadi langkah utama sebelum kekurangan kinerja dipahami dan diupayakan perbaikannya. Mengurangi keterlibatan pada tugas tambahan karena merasa kurang dihargai dapat mengurangi kontribusi tanpa menyelesaikan persoalan kinerja. Meminta penjelasan dengan membandingkan capaian dengan rekan juga kurang tepat karena penilaian seharusnya dibahas berdasarkan indikator yang berlaku, bukan menjadikan kinerja orang lain sebagai dasar untuk memperdebatkan hasil secara terbuka. Mempertahankan cara kerja tanpa mengevaluasi kekurangan paling tidak membantu proses perbaikan karena mengabaikan informasi dari evaluasi."
         },
         {
             "uid": "TKP-HC2-001",
@@ -4865,7 +4799,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-002",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Atasan meminta Anda menandai pekerjaan sebagai selesai meskipun verifikasi akhir belum dilakukan. Ia beralasan target unit akan terlihat buruk jika status belum ditutup.",
             "options": [
                 "Memperbarui status sesuai arahan atasan dengan pertimbangan bahwa atasan akan bertanggung jawab atas laporan unit.",
@@ -4887,7 +4821,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-003",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Unit Anda membutuhkan data dari unit lain. Mereka lambat merespons karena merasa permintaanmu menambah beban kerja dan tidak sesuai prioritas mereka.",
             "options": [
                 "Menggunakan data periode sebelumnya sebagai bahan sementara, sambil meminta unit terkait mengonfirmasi apakah data tersebut masih relevan.",
@@ -4953,7 +4887,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-006",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menyadari analisis yang sudah dikirim kepada pimpinan mengandung kesalahan rumus sehingga rekomendasi berpotensi keliru. Rapat keputusan dimulai 30 menit lagi.",
             "options": [
                 "Menyiapkan perhitungan ulang dan menyampaikan koreksi ketika hasil analisis menjadi bagian pembahasan rapat.",
@@ -4997,7 +4931,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-008",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Seorang rekan satu tim belum menyelesaikan bagian tugasnya, sementara tenggat laporan bersama semakin dekat. Keterlambatan itu dapat memengaruhi hasil kerja seluruh tim. Anda akan …",
             "options": [
                 "Menyelesaikan bagian tugas sendiri dan mencatat keterlambatan rekan untuk dibahas setelah tenggat, tanpa mengoordinasikan solusi saat ini.",
@@ -5019,7 +4953,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-009",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Target penyelesaian meningkat dua kali lipat tanpa tambahan personel. Jika dipaksakan, kualitas verifikasi berisiko turun.",
             "options": [
                 "Mengajukan lembur tambahan sebagai langkah sementara untuk mengejar target, tanpa lebih dahulu menata prioritas atau menetapkan batas dan pemantauan beban.",
@@ -5041,7 +4975,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-010",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Setelah layanan selesai, pemohon mengirim voucher belanja kepada Anda melalui pesan pribadi. Ia menyatakan voucher itu bukan imbalan, hanya ungkapan terima kasih.",
             "options": [
                 "Menerima voucher tersebut dan menyampaikan kepada tim bahwa pemohon telah memberikan tanda terima kasih, agar pemberian itu diketahui bersama.",
@@ -5063,7 +4997,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-011",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dua anggota tim saling menyalahkan atas keterlambatan proyek. Keduanya memiliki bukti parsial dan mulai menolak berkoordinasi.",
             "options": [
                 "Mengambil alih sementara pekerjaan yang tertunda agar jadwal tetap bergerak, lalu membahas pembagian tanggung jawab setelah proyek kembali sesuai rencana.",
@@ -5129,7 +5063,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-014",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menemukan bukti transaksi yang tidak sesuai prosedur, tetapi nilai nominalnya kecil dan tidak memengaruhi target unit.",
             "options": [
                 "Mengingatkan rekan terkait dalam forum kerja agar transaksi berikutnya mengikuti prosedur.",
@@ -5151,7 +5085,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-015",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Anda memimpin tim dengan anggota baru yang belum berpengalaman. Tenggat dekat, tetapi semua pekerjaan jika Anda ambil sendiri akan menimbulkan bottleneck.",
             "options": [
                 "Mendelegasikan tugas kepada anggota baru dan meminta mereka berinisiatif, tanpa memberikan penjelasan awal yang rinci.",
@@ -5173,7 +5107,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-016",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Dua tugas mendesak datang bersamaan. Satu berdampak pada keselamatan publik dengan tenggat satu jam; lainnya merupakan laporan rutin pimpinan dengan tenggat hari ini.",
             "options": [
                 "Mulai mengerjakan kedua tugas secara bergantian, lalu menyesuaikan pembagian waktu sambil melihat perkembangan masing-masing.",
@@ -5239,7 +5173,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-019",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Unit Anda mengejar kecepatan, sedangkan unit kepatuhan menuntut pemeriksaan lebih rinci. Perbedaan ini membuat proses saling tertahan.",
             "options": [
                 "Menyusun usulan alur pemeriksaan yang lebih cepat untuk dibahas bersama, tetapi belum menetapkan target waktu dan mekanisme evaluasi.",
@@ -5283,7 +5217,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-021",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Jurnalis meminta Anda mengonfirmasi dugaan pelanggaran yang sedang diperiksa internal. Anda bukan juru bicara dan informasi belum final.",
             "options": [
                 "Menyampaikan bahwa belum ada kesimpulan dan meminta jurnalis menunggu, tanpa memastikan informasi tersebut telah disetujui untuk disampaikan.",
@@ -5305,7 +5239,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-022",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda melihat rekan mengubah hasil verifikasi untuk membantu kenalannya. Ia meminta Anda diam karena mereka sudah lama bekerja bersama.",
             "options": [
                 "Membetulkan data yang diubah, tetapi tidak mencatat perubahan atau melaporkan temuan melalui mekanisme yang berlaku.",
@@ -5327,7 +5261,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-023",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Anggota tim mengulang kesalahan yang sama meskipun sudah diberi teguran. Anda menemukan bahwa instruksi awal tidak memiliki contoh dan standar hasil yang jelas.",
             "options": [
                 "Memindahkan anggota ke tugas lain setelah kesalahan berulang, dengan langsung mengalihkan tugas sebelum mengidentifikasi penyebab atau kebutuhan pembinaan.",
@@ -5393,7 +5327,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-026",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Sebuah keberhasilan proyek dipublikasikan dengan hanya mencantumkan nama unit Anda, padahal unit lain berkontribusi besar. Pimpinan meminta Anda tidak mempermasalahkan hal itu.",
             "options": [
                 "Menerima publikasi yang sudah terbit dan menyimpan catatan kontribusi unit lain untuk evaluasi internal, tanpa meminta perubahan atribusi.",
@@ -5415,7 +5349,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-027",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Rekan satu tim sakit mendadak dan tugasnya berisiko melewati tenggat. Anda sendiri memiliki pekerjaan penting dengan tenggat berdekatan.",
             "options": [
                 "Menyelesaikan pekerjaan sendiri terlebih dahulu dan menyampaikan kepada tim bahwa tugas rekan mungkin perlu dialihkan jika tenggat terancam.",
@@ -5481,7 +5415,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-030",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Sebelum sistem baru diluncurkan, ditemukan satu risiko keamanan berpeluang kecil tetapi berdampak sangat besar. Tim peluncuran khawatir penundaan merusak reputasi.",
             "options": [
                 "Menunda peluncuran untuk meminta penilaian tambahan, tetapi belum menetapkan langkah mitigasi atau kriteria keputusan.",
@@ -5525,7 +5459,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-032",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Pengaduan yang sama muncul dari banyak warga. Tim selama ini menyelesaikan tiap kasus satu per satu, tetapi tidak menelusuri penyebab utamanya.",
             "options": [
                 "Memberi jawaban umum kepada pelapor dan menutup aduan yang telah ditangani, tanpa memeriksa lebih lanjut apakah masalah serupa masih terjadi.",
@@ -5547,7 +5481,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-033",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Pimpinan meminta laporan segera, tetapi data dari satu sumber belum tervalidasi. Jika ditunda, rapat mundur; jika dikirim, ada risiko salah keputusan.",
             "options": [
                 "Menahan pengiriman sampai proses validasi selesai, sambil memberi kabar kepada pimpinan bahwa laporan akan menyusul.",
@@ -5569,7 +5503,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-034",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dalam penanganan bencana, beberapa instansi mengumpulkan data korban dengan format berbeda sehingga terjadi hitung ganda.",
             "options": [
                 "Menyusun rekap gabungan dari angka yang tersedia untuk kebutuhan awal, dengan menandainya sebagai sementara sebelum pemeriksaan duplikasi.",
@@ -5635,7 +5569,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-037",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menjadi anggota panel seleksi. Salah satu kandidat adalah mantan rekan kerja yang pernah membantumu, tetapi memenuhi syarat formal.",
             "options": [
                 "Menilai kandidat menggunakan persyaratan dan rubrik yang sama, serta memastikan penilaian didasarkan pada bukti yang relevan.",
@@ -5679,7 +5613,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-039",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Masalah warga muncul akibat proses yang melibatkan tiga unit. Masing-masing menyatakan masalah bukan tanggung jawabnya.",
             "options": [
                 "Meminta pimpinan menetapkan unit penanggung jawab, sambil mengumpulkan informasi agar tindak lanjut dapat dilakukan setelah keputusan diberikan.",
@@ -5701,7 +5635,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-040",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Saat mengerjakan laporan penting, tiga permintaan kecil masuk bersamaan. Salah satunya terkait kesalahan data yang akan dipakai untuk keputusan dalam satu jam.",
             "options": [
                 "Membagi waktu antara laporan dan ketiga permintaan, serta memberi kabar kepada peminta jika ada pekerjaan yang tertunda.",
@@ -5745,7 +5679,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-042",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Kesalahan proses yang sama terjadi untuk ketiga kalinya meskipun pelaksana berbeda. Tim cenderung memberi sanksi kepada petugas terakhir.",
             "options": [
                 "Mencatat kejadian dan mengingatkan petugas untuk lebih cermat, sambil mengamati apakah kesalahan serupa masih terjadi.",
@@ -5789,7 +5723,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-044",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Anggota tim enggan melaporkan risiko karena pimpinan sebelumnya sering menyalahkan pembawa kabar buruk.",
             "options": [
                 "Mengumpulkan laporan anonim untuk dibahas dalam rapat, lalu meminta tim menentukan tindak lanjut setelah isu diprioritaskan.",
@@ -5811,7 +5745,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC2-045",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Survei menunjukkan kepuasan tinggi, tetapi jumlah responden sangat rendah dan sebagian besar berasal dari pengguna yang berhasil menyelesaikan layanan.",
             "options": [
                 "Menunda penggunaan hasil survei untuk penilaian menyeluruh sambil mengumpulkan responden tambahan dari kanal yang sudah tersedia.",
@@ -5965,7 +5899,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-007",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dua unit saling menyalahkan atas keterlambatan data yang dibutuhkan untuk keputusan pimpinan. Anda menjadi penghubung kedua unit.",
             "options": [
                 "Mengadakan pembahasan singkat berdasarkan kronologi, menetapkan penanggung jawab dan tenggat, lalu mencatat kesepakatan serta tindak lanjutnya.",
@@ -6009,7 +5943,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-009",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Tim lintas fungsi memiliki anggota yang dominan berbicara sehingga ide anggota junior tidak terdengar. Anda sebagai fasilitator akan …",
             "options": [
                 "Mengatur giliran bicara dan meminta masukan tertulis dari seluruh anggota sebelum tim menetapkan keputusan.",
@@ -6031,7 +5965,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-010",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Mitra kerja terlambat menyerahkan bahan karena perubahan personel. Tenggat laporan Anda tetap. Langkah paling efektif?",
             "options": [
                 "Menentukan bagian laporan yang paling kritis, menyepakati jadwal pemulihan dengan mitra, lalu memberi atasan pembaruan tentang risiko terhadap tenggat.",
@@ -6053,7 +5987,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-011",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Dalam rapat, dua pihak berbeda pendapat tentang metode kerja. Keduanya memiliki data pendukung. Anda sebaiknya …",
             "options": [
                 "Mengajak kedua pihak menyepakati kriteria penilaian dan melakukan uji terbatas untuk membandingkan hasil masing-masing metode.",
@@ -6075,7 +6009,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-012",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Seorang kolega sering tidak membagikan pembaruan penting sehingga pekerjaan tim terhambat. Anda akan …",
             "options": [
                 "Menghubunginya secara pribadi, menjelaskan dampak konkret keterlambatan informasi, lalu menyepakati cara dan waktu pembaruan yang jelas.",
@@ -6339,7 +6273,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-024",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menerima tugas baru yang berada di luar pengalaman utama, sementara tenggatnya singkat.",
             "options": [
                 "Mempelajari kebutuhan tugas, meminta arahan untuk aspek kritis, dan menyusun rencana kerja realistis disertai pembaruan mengenai risiko.",
@@ -6361,7 +6295,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-025",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Dalam evaluasi kinerja, Anda menerima dua umpan balik yang bertentangan: satu menyebut pekerjaan Anda akurat, sedangkan lainnya menilai koordinasi Anda lambat. Penilaian akan menjadi dasar rencana pengembangan. Anda akan …",
             "options": [
                 "Menerima nilai rata-rata dari kedua penilaian sebagai dasar sementara, lalu menyesuaikannya bila bukti tambahan tersedia.",
@@ -6383,7 +6317,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-026",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Atasan meminta Anda menyelesaikan pekerjaan yang tidak realistis dalam satu hari, padahal dua pekerjaan prioritas lain juga berjalan.",
             "options": [
                 "Menyampaikan kapasitas dan risiko secara objektif, mengusulkan prioritas atau penyesuaian tenggat, lalu mengonfirmasi keputusan atasan.",
@@ -6405,7 +6339,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-027",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda diminta menandatangani notulen rapat yang tidak sesuai dengan keputusan sebenarnya.",
             "options": [
                 "Meminta sekretariat mengoreksi notulen berdasarkan catatan rapat, lalu menandatanganinya setelah isinya sesuai dengan keputusan.",
@@ -6427,7 +6361,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-028",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Rekan meminta Anda mengisi daftar hadir untuknya karena ia terlambat tetapi sedang menuju kantor.",
             "options": [
                 "Menolak mencatat kehadiran yang tidak sesuai fakta dan menyarankan rekan tersebut melaporkan keterlambatannya melalui prosedur yang berlaku.",
@@ -6471,7 +6405,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-030",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Seorang anggota tim berkinerja tinggi meminta pengecualian prosedur karena merasa hasil kerjanya selalu baik.",
             "options": [
                 "Menerapkan standar yang sama kepadanya dan membahas kemungkinan perbaikan prosedur melalui jalur resmi jika prosedur itu tidak efisien.",
@@ -6647,7 +6581,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-038",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Anda diminta menyusun laporan bersama unit lain, tetapi format indikator yang digunakan kedua unit berbeda.",
             "options": [
                 "Menggabungkan data kedua unit dengan mencantumkan sumber masing-masing, tanpa menyelaraskan arti indikator yang digunakan.",
@@ -6669,7 +6603,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-039",
             "subtest": "TKP",
-            "category": "Jejaring Kerja dan Kolaborasi",
+            "category": "Jejaring Kerja",
             "question": "Mitra eksternal menawarkan bantuan menyelesaikan pekerjaan, tetapi meminta akses penuh ke sistem internal.",
             "options": [
                 "Memberikan akses sistem yang diminta setelah mitra menyatakan akan mematuhi aturan penggunaan, tanpa membatasi akses berdasarkan kebutuhan pekerjaan.",
@@ -6801,7 +6735,7 @@ const QUESTION_BANK = {
         {
             "uid": "TKP-HC3-045",
             "subtest": "TKP",
-            "category": "Profesionalisme dan Integritas",
+            "category": "Profesionalisme",
             "question": "Anda menemukan rekan menyalin sebagian besar laporan lama tanpa memperbarui data dan konteks.",
             "options": [
                 "Menggunakan laporan lama sebagai acuan dan meminta rekan memperbarui bagian yang terlihat berubah.",
