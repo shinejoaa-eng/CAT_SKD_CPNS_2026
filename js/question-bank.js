@@ -1824,7 +1824,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Kepentingan nasional dalam ketahanan pangan tidak berarti kebutuhan daerah asal harus diabaikan, tetapi juga tidak membenarkan penahanan seluruh pasokan ketika wilayah lain mengalami kekurangan. Pemerintah perlu menggunakan data kebutuhan dan ketersediaan aktual, menjaga cadangan minimum yang diperlukan, serta mengoordinasikan distribusi antardaerah. Perkiraan produksi tahunan saja tidak cukup untuk menentukan surplus karena kondisi stok dan kebutuhan dapat berubah. Pengiriman tanpa memperhatikan kebutuhan lokal juga berisiko menimbulkan kekurangan baru. UU 18/2012 tentang Pangan sebagaimana diubah terakhir melalui UU 6/2023 menempatkan ketersediaan, keterjangkauan, dan pemenuhan pangan secara merata sebagai bagian penting kebijakan pangan. Prinsip ini sejalan dengan persatuan nasional dan kepentingan bersama. <Cite refs={['turn351925search0','turn351925search41']} />"
+            "explanation": "Kepentingan nasional dalam ketahanan pangan tidak berarti kebutuhan daerah asal harus diabaikan, tetapi juga tidak membenarkan penahanan seluruh pasokan ketika wilayah lain mengalami kekurangan. Pemerintah perlu menggunakan data kebutuhan dan ketersediaan aktual, menjaga cadangan minimum yang diperlukan, serta mengoordinasikan distribusi antardaerah. Perkiraan produksi tahunan saja tidak cukup untuk menentukan surplus karena kondisi stok dan kebutuhan dapat berubah. Pengiriman tanpa memperhatikan kebutuhan lokal juga berisiko menimbulkan kekurangan baru. UU 18/2012 tentang Pangan sebagaimana diubah terakhir melalui UU 6/2023 menempatkan ketersediaan, keterjangkauan, dan pemenuhan pangan secara merata sebagai bagian penting kebijakan pangan. Prinsip ini sejalan dengan persatuan nasional dan kepentingan bersama."
         },
         {
             "uid": "TWK-HC3-024",
@@ -1934,8 +1934,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Otonomi daerah memberikan kewenangan fiskal dalam batas yang ditetapkan peraturan perundang-undangan. Pemerintah daerah tidak dapat menciptakan pungutan wajib baru hanya berdasarkan kebijakan kepala daerah atau alasan bahwa kendaraan dari luar wilayah menggunakan jalan daerah. Pasal 23A UUD 1945 mengatur bahwa pajak dan pungutan lain yang bersifat memaksa harus diatur dengan undang-undang. Pasal 6 ayat (1) UU 1/2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah juga melarang pemerintah daerah memungut pajak di luar jenis yang telah ditentukan undang-undang. Kebijakan semacam itu berisiko melampaui kewenangan sekaligus menghambat kesatuan kegiatan ekonomi nasional. <Cite refs={['turn351925search2','turn351925search38']} />"
-        },
+            "explanation": "Otonomi daerah memberikan kewenangan fiskal dalam batas yang ditetapkan peraturan perundang-undangan. Pemerintah daerah tidak dapat menciptakan pungutan wajib baru hanya berdasarkan kebijakan kepala daerah atau alasan bahwa kendaraan dari luar wilayah menggunakan jalan daerah. Pasal 23A UUD 1945 mengatur bahwa pajak dan pungutan lain yang bersifat memaksa harus diatur dengan undang-undang. Pasal 6 ayat (1) UU 1/2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah juga melarang pemerintah daerah memungut pajak di luar jenis yang telah ditentukan undang-undang. Kebijakan semacam itu berisiko melampaui kewenangan sekaligus menghambat kesatuan kegiatan ekonomi nasional."
         {
             "uid": "TWK-HC3-029",
             "subtest": "TWK",
@@ -1956,8 +1955,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Wawancara seleksi harus mengukur kompetensi yang relevan dengan tujuan seleksi, bukan kemampuan memahami idiom lokal yang tidak berkaitan dengan persyaratan. Penggunaan bahasa yang dapat dipahami seluruh peserta dan rubrik penilaian terstandar membantu menjaga validitas serta konsistensi hasil. Normalisasi nilai setelah wawancara tidak otomatis menghilangkan bias yang sudah terjadi selama proses penilaian. Memberikan tambahan waktu juga tidak menyelesaikan persoalan apabila materi yang diuji memang tidak relevan dengan kompetensi kandidat. Prinsip penggunaan Bahasa Indonesia dalam komunikasi resmi dan pelayanan administrasi publik diatur dalam Pasal 30 dan Pasal 33 UU 24/2009. <Cite refs={['turn338293search1','turn338293search4']} />"
-        },
+            "explanation": "Wawancara seleksi harus mengukur kompetensi yang relevan dengan tujuan seleksi, bukan kemampuan memahami idiom lokal yang tidak berkaitan dengan persyaratan. Penggunaan bahasa yang dapat dipahami seluruh peserta dan rubrik penilaian terstandar membantu menjaga validitas serta konsistensi hasil. Normalisasi nilai setelah wawancara tidak otomatis menghilangkan bias yang sudah terjadi selama proses penilaian. Memberikan tambahan waktu juga tidak menyelesaikan persoalan apabila materi yang diuji memang tidak relevan dengan kompetensi kandidat. Prinsip penggunaan Bahasa Indonesia dalam komunikasi resmi dan pelayanan administrasi publik diatur dalam Pasal 30 dan Pasal 33 UU 24/2009."
         {
             "uid": "TWK-HC3-030",
             "subtest": "TWK",
