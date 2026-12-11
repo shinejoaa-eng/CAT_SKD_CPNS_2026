@@ -978,7 +978,7 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
     document.getElementById("btn-reshuffle-session").addEventListener("click", () => {
       openConfirmModal({
         title: `Mulai Sesi Baru #${sessionCounter + 1} (Soal Berganti)?`,
-        body: "Sistem mengambil kombinasi soal secara acak dari seluruh bank 330 soal. Soal yang belum pernah muncul diprioritaskan; pengulangan diperbolehkan jika diperlukan agar sesi tetap lengkap dan bervariasi.",
+        body: "Sistem mengambil kombinasi soal secara acak dari seluruh bank soal.",
         showStats: false,
         confirmText: "Ya, Muat Sesi Baru",
         confirmClass: "bg-[#2563EB] hover:bg-blue-700",
