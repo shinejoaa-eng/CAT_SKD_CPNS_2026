@@ -350,7 +350,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Mengorganisasi pengaduan, mengumpulkan bukti secara sah, dan berkoordinasi dengan perwakilan Indonesia serta otoritas terkait.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
+            "explanation": "Mengorganisasi pengaduan, mengumpulkan bukti secara sah, dan berkoordinasi dengan perwakilan Indonesia serta otoritas terkait.\nDasar materi: nilai-nilai Pancasila dalam Pembukaan UUD 1945. Penilaian harus menghubungkan tindakan dengan sila yang relevan—kemanusiaan, persatuan, musyawarah, atau keadilan sosial—serta mempertimbangkan martabat manusia, hak warga, dan kepentingan bersama."
         },
         {
             "uid": "TWK-HC-017",
@@ -460,7 +460,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Norma undang-undang diuji terhadap UUD 1945 di Mahkamah Konstitusi, sedangkan norma peraturan menteri diuji terhadap undang-undang di Mahkamah Agung.\nDasar materi: Pasal 24A ayat (1) UUD 1945 menempatkan pengujian peraturan di bawah undang-undang terhadap undang-undang pada Mahkamah Agung; Pasal 24C ayat (1) menempatkan pengujian undang-undang terhadap UUD 1945 pada Mahkamah Konstitusi. Pasal 9 ayat (1)–(2) UU 12/2011 sebagaimana diubah terakhir dengan UU 13/2022 menegaskan pembagian jalur tersebut. Karena stimulus menyebut peraturan menteri yang membatasi hak yang diberikan undang-undang, pengujian peraturan menteri terhadap undang-undang diajukan ke Mahkamah Agung; pengujian undang-undangnya terhadap UUD 1945 merupakan jalur terpisah di Mahkamah Konstitusi."
+            "explanation": "Norma undang-undang diuji terhadap UUD 1945 di Mahkamah Konstitusi, sedangkan norma peraturan menteri diuji terhadap undang-undang di Mahkamah Agung.\nDasar materi: Pasal 24A ayat (1) UUD 1945 menempatkan pengujian peraturan di bawah undang-undang terhadap undang-undang pada Mahkamah Agung; Pasal 24C ayat (1) menempatkan pengujian undang-undang terhadap UUD 1945 pada Mahkamah Konstitusi. Pasal 9 ayat (1)–(2) UU 12/2011 sebagaimana diubah terakhir dengan UU 13/2022 menegaskan pembagian jalur tersebut. Karena stimulus menyebut peraturan menteri yang membatasi hak yang diberikan undang-undang, pengujian peraturan menteri terhadap undang-undang diajukan ke Mahkamah Agung; pengujian undang-undangnya terhadap UUD 1945 merupakan jalur terpisah di Mahkamah Konstitusi."
         },
         {
             "uid": "TWK-HC-022",
@@ -482,7 +482,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Mempertahankan jaminan hak dan standar minimum nasional, sambil memberi ruang adaptasi metode layanan sesuai kewenangan dan kondisi lokal tanpa diskriminasi.\nDasar materi: Pasal 18, Pasal 18A, dan Pasal 28I ayat (2) UUD 1945 serta UU 23/2014 tentang Pemerintahan Daerah. Otonomi memberi ruang pengaturan pelaksanaan sesuai kondisi daerah dalam pembagian kewenangan, tetapi tidak membenarkan diskriminasi atau penghilangan standar hak dasar warga."
+            "explanation": "Mempertahankan jaminan hak dan standar minimum nasional, sambil memberi ruang adaptasi metode layanan sesuai kewenangan dan kondisi lokal tanpa diskriminasi.\nDasar materi: Pasal 18, Pasal 18A, dan Pasal 28I ayat (2) UUD 1945 serta UU 23/2014 tentang Pemerintahan Daerah. Otonomi memberi ruang pengaturan pelaksanaan sesuai kondisi daerah dalam pembagian kewenangan, tetapi tidak membenarkan diskriminasi atau penghilangan standar hak dasar warga."
         },
         {
             "uid": "TWK-HC-023",
@@ -504,7 +504,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Perppu berlaku setelah diundangkan, tetapi harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan. Jika tidak mendapat persetujuan DPR, Perppu harus dicabut.\nDasar materi: Pasal 22 ayat (1)–(3) UUD 1945 dan Pasal 87 UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan. Presiden berwenang menetapkan Perppu dalam hal ihwal kegentingan yang memaksa. Perppu harus memperoleh persetujuan DPR pada persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut. Mulai berlakunya peraturan juga perlu memperhatikan ketentuan pengundangan."
+            "explanation": "Perppu berlaku setelah diundangkan, tetapi harus diajukan kepada DPR pada persidangan berikutnya untuk memperoleh persetujuan. Jika tidak mendapat persetujuan DPR, Perppu harus dicabut.\nDasar materi: Pasal 22 ayat (1)–(3) UUD 1945 dan Pasal 87 UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan. Presiden berwenang menetapkan Perppu dalam hal ihwal kegentingan yang memaksa. Perppu harus memperoleh persetujuan DPR pada persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut. Mulai berlakunya peraturan juga perlu memperhatikan ketentuan pengundangan."
         },
         {
             "uid": "TWK-HC-024",
@@ -526,7 +526,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Rancangan tersebut otomatis sah menjadi undang-undang dan wajib diundangkan meskipun Presiden tidak menandatanganinya.\nDasar materi: Pasal 20 ayat (5) UUD 1945. RUU yang telah disetujui bersama tetap sah menjadi undang-undang dan wajib diundangkan apabila tidak disahkan Presiden dalam 30 hari sejak persetujuan bersama."
+            "explanation": "Rancangan tersebut otomatis sah menjadi undang-undang dan wajib diundangkan meskipun Presiden tidak menandatanganinya.\nDasar materi: Pasal 20 ayat (5) UUD 1945. RUU yang telah disetujui bersama tetap sah menjadi undang-undang dan wajib diundangkan apabila tidak disahkan Presiden dalam 30 hari sejak persetujuan bersama."
         },
         {
             "uid": "TWK-HC-025",
@@ -548,7 +548,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: BPK memeriksa pengelolaan dan tanggung jawab keuangan negara serta menyampaikan hasilnya kepada lembaga perwakilan; dugaan tindak pidana dapat ditindaklanjuti aparat penegak hukum sesuai kewenangan.\nDasar materi: Pasal 23E–23G UUD 1945 dan UU 15/2006 tentang Badan Pemeriksa Keuangan. BPK memeriksa pengelolaan dan tanggung jawab keuangan negara serta menyampaikan hasil pemeriksaan kepada lembaga perwakilan sesuai kewenangannya; penetapan tindak pidana bukan kewenangan BPK."
+            "explanation": "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara serta menyampaikan hasilnya kepada lembaga perwakilan; dugaan tindak pidana dapat ditindaklanjuti aparat penegak hukum sesuai kewenangan.\nDasar materi: Pasal 23E–23G UUD 1945 dan UU 15/2006 tentang Badan Pemeriksa Keuangan. BPK memeriksa pengelolaan dan tanggung jawab keuangan negara serta menyampaikan hasil pemeriksaan kepada lembaga perwakilan sesuai kewenangannya; penetapan tindak pidana bukan kewenangan BPK."
         },
         {
             "uid": "TWK-HC-026",
@@ -570,7 +570,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Usul tidak memenuhi syarat awal karena pengusul kurang dari sepertiga anggota MPR; jumlah kehadiran dan suara setuju tidak dapat memperbaiki kekurangan itu.\nDasar materi: Pasal 37 ayat (1)–(4) UUD 1945. Usul perubahan diajukan sekurang-kurangnya 1/3 anggota MPR; sidang dihadiri sekurang-kurangnya 2/3 anggota; putusan disetujui sekurang-kurangnya 50% ditambah satu dari seluruh anggota MPR. Syarat pengusul, kehadiran, dan persetujuan merupakan tahap yang berbeda."
+            "explanation": "Usul tidak memenuhi syarat awal karena pengusul kurang dari sepertiga anggota MPR; jumlah kehadiran dan suara setuju tidak dapat memperbaiki kekurangan itu.\nDasar materi: Pasal 37 ayat (1)–(4) UUD 1945. Usul perubahan diajukan sekurang-kurangnya 1/3 anggota MPR; sidang dihadiri sekurang-kurangnya 2/3 anggota; putusan disetujui sekurang-kurangnya 50% ditambah satu dari seluruh anggota MPR. Syarat pengusul, kehadiran, dan persetujuan merupakan tahap yang berbeda."
         },
         {
             "uid": "TWK-HC-027",
@@ -592,7 +592,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Melakukan uji konsekuensi terhadap bagian yang dimohon, membuka informasi yang tidak dikecualikan, dan menyamarkan bagian yang sah untuk dirahasiakan.\nDasar materi: Pasal 28F UUD 1945 dan UU 14/2008 tentang Keterbukaan Informasi Publik, terutama prinsip informasi terbuka serta pengecualian yang bersifat ketat dan terbatas. Badan publik perlu melakukan uji konsekuensi untuk informasi yang dikecualikan dan membuka bagian dokumen yang dapat dipisahkan."
+            "explanation": "Melakukan uji konsekuensi terhadap bagian yang dimohon, membuka informasi yang tidak dikecualikan, dan menyamarkan bagian yang sah untuk dirahasiakan.\nDasar materi: Pasal 28F UUD 1945 dan UU 14/2008 tentang Keterbukaan Informasi Publik, terutama prinsip informasi terbuka serta pengecualian yang bersifat ketat dan terbatas. Badan publik perlu melakukan uji konsekuensi untuk informasi yang dikecualikan dan membuka bagian dokumen yang dapat dipisahkan."
         },
         {
             "uid": "TWK-HC-028",
@@ -614,7 +614,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Hak interpelasi, karena DPR meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas.\nDasar materi: Pasal 20A ayat (2) UUD 1945. Hak interpelasi digunakan untuk meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas; hak angket dan hak menyatakan pendapat memiliki fungsi serta prasyarat berbeda."
+            "explanation": "Hak interpelasi, karena DPR meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas.\nDasar materi: Pasal 20A ayat (2) UUD 1945. Hak interpelasi digunakan untuk meminta keterangan pemerintah mengenai kebijakan penting, strategis, dan berdampak luas; hak angket dan hak menyatakan pendapat memiliki fungsi serta prasyarat berbeda."
         },
         {
             "uid": "TWK-HC-029",
@@ -636,7 +636,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi setelah undang-undang terbentuk, bukan pengujian rancangan undang-undang sebelum berlaku sebagai undang-undang. Dasar materi: Pasal 24C ayat (1) UUD 1945 memberikan kewenangan kepada Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD. Pengujian konstitusional tersebut merupakan pengujian norma undang-undang yang telah menjadi hukum positif, bukan mekanisme pemeriksaan pendahuluan terhadap rancangan undang-undang."
+            "explanation": "Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi setelah undang-undang terbentuk, bukan pengujian rancangan undang-undang sebelum berlaku sebagai undang-undang. Dasar materi: Pasal 24C ayat (1) UUD 1945 memberikan kewenangan kepada Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD. Pengujian konstitusional tersebut merupakan pengujian norma undang-undang yang telah menjadi hukum positif, bukan mekanisme pemeriksaan pendahuluan terhadap rancangan undang-undang."
         },
         {
             "uid": "TWK-HC-030",
@@ -658,7 +658,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Ombudsman Republik Indonesia, karena mengawasi penyelenggaraan pelayanan publik dan menerima laporan dugaan maladministrasi.\nDasar materi: UU 37/2008 tentang Ombudsman Republik Indonesia, khususnya ketentuan fungsi, tugas, dan wewenang Ombudsman dalam menerima serta memeriksa laporan dugaan maladministrasi pelayanan publik; dibaca bersama UU 25/2009 tentang Pelayanan Publik."
+            "explanation": "Ombudsman Republik Indonesia, karena mengawasi penyelenggaraan pelayanan publik dan menerima laporan dugaan maladministrasi.\nDasar materi: UU 37/2008 tentang Ombudsman Republik Indonesia, khususnya ketentuan fungsi, tugas, dan wewenang Ombudsman dalam menerima serta memeriksa laporan dugaan maladministrasi pelayanan publik; dibaca bersama UU 25/2009 tentang Pelayanan Publik."
         },
         {
             "uid": "TWK-HC2-001",
@@ -680,7 +680,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Formula perlu menggabungkan jumlah penduduk, kesenjangan capaian, dan kebutuhan biaya pelayanan secara transparan. Sila kelima Pancasila tidak selalu menuntut pembagian nominal yang sama. Keadilan sosial dapat memerlukan alokasi berbeda berdasarkan kebutuhan dan hambatan nyata. Namun, satu indikator saja tidak cukup karena jumlah penduduk, biaya, dan kesenjangan capaian mengukur dimensi kebutuhan yang berbeda. Formula harus dapat dipertanggungjawabkan dan dievaluasi."
+            "explanation": "Formula perlu menggabungkan jumlah penduduk, kesenjangan capaian, dan kebutuhan biaya pelayanan secara transparan. Sila kelima Pancasila tidak selalu menuntut pembagian nominal yang sama. Keadilan sosial dapat memerlukan alokasi berbeda berdasarkan kebutuhan dan hambatan nyata. Namun, satu indikator saja tidak cukup karena jumlah penduduk, biaya, dan kesenjangan capaian mengukur dimensi kebutuhan yang berbeda. Formula harus dapat dipertanggungjawabkan dan dievaluasi."
         },
         {
             "uid": "TWK-HC2-002",
@@ -702,7 +702,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Perjanjian tersebut memerlukan persetujuan DPR karena memenuhi beberapa kriteria konstitusional. Pasal 11 ayat (2) UUD 1945 mengatur bahwa Presiden dalam membuat perjanjian internasional lainnya yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat, terkait beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang harus memperoleh persetujuan DPR. Persetujuan DPR bukan sekadar pengawasan setelah perjanjian berlaku."
+            "explanation": "Perjanjian tersebut memerlukan persetujuan DPR karena memenuhi beberapa kriteria konstitusional. Pasal 11 ayat (2) UUD 1945 mengatur bahwa Presiden dalam membuat perjanjian internasional lainnya yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat, terkait beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang harus memperoleh persetujuan DPR. Persetujuan DPR bukan sekadar pengawasan setelah perjanjian berlaku."
         },
         {
             "uid": "TWK-HC2-003",
@@ -724,7 +724,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Kebutuhan teknis harus dibuktikan melalui kajian yang dapat diverifikasi, termasuk pengujian alternatif dan alasan objektif apabila spesifikasi membatasi persaingan. Spesifikasi yang mengarah pada satu produk tidak otomatis selalu dilarang dalam setiap keadaan, tetapi alasan kompatibilitas tidak boleh hanya menjadi klaim unit pengguna. Prinsip pengadaan menuntut persaingan, transparansi, keadilan, dan akuntabilitas. Dasar materi: prinsip pengadaan dalam Perpres 16/2018 sebagaimana telah diubah, termasuk Perpres 46/2025."
+            "explanation": "Kebutuhan teknis harus dibuktikan melalui kajian yang dapat diverifikasi, termasuk pengujian alternatif dan alasan objektif apabila spesifikasi membatasi persaingan. Spesifikasi yang mengarah pada satu produk tidak otomatis selalu dilarang dalam setiap keadaan, tetapi alasan kompatibilitas tidak boleh hanya menjadi klaim unit pengguna. Prinsip pengadaan menuntut persaingan, transparansi, keadilan, dan akuntabilitas. Dasar materi: prinsip pengadaan dalam Perpres 16/2018 sebagaimana telah diubah, termasuk Perpres 46/2025."
         },
         {
             "uid": "TWK-HC2-004",
@@ -746,7 +746,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Budaya lokal dapat diintegrasikan secara kontekstual tanpa menghilangkan kerangka pendidikan nasional maupun memaksakan satu identitas budaya kepada seluruh peserta didik. Bhinneka Tunggal Ika menempatkan keragaman sebagai bagian dari identitas bersama. Penyeragaman tidak sama dengan persatuan, sedangkan pengakuan terhadap budaya lokal tidak berarti meniadakan identitas nasional. Dasar materi: Pasal 32 UUD 1945 mengenai kebudayaan nasional dan penghormatan terhadap bahasa daerah."
+            "explanation": "Budaya lokal dapat diintegrasikan secara kontekstual tanpa menghilangkan kerangka pendidikan nasional maupun memaksakan satu identitas budaya kepada seluruh peserta didik. Bhinneka Tunggal Ika menempatkan keragaman sebagai bagian dari identitas bersama. Penyeragaman tidak sama dengan persatuan, sedangkan pengakuan terhadap budaya lokal tidak berarti meniadakan identitas nasional. Dasar materi: Pasal 32 UUD 1945 mengenai kebudayaan nasional dan penghormatan terhadap bahasa daerah."
         },
         {
             "uid": "TWK-HC2-005",
@@ -768,7 +768,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Temuan harus diverifikasi, didokumentasikan, dan disampaikan melalui mekanisme yang sah disertai rekomendasi koreksi. Nasionalisme bukan kepatuhan tanpa kritik terhadap keputusan pimpinan. Kepentingan negara dan masyarakat justru menuntut informasi yang akurat serta pertanggungjawaban atas dampak kebijakan. Publikasi tanpa proses verifikasi dan kanal yang tepat juga bukan langkah pertama yang paling akuntabel."
+            "explanation": "Temuan harus diverifikasi, didokumentasikan, dan disampaikan melalui mekanisme yang sah disertai rekomendasi koreksi. Nasionalisme bukan kepatuhan tanpa kritik terhadap keputusan pimpinan. Kepentingan negara dan masyarakat justru menuntut informasi yang akurat serta pertanggungjawaban atas dampak kebijakan. Publikasi tanpa proses verifikasi dan kanal yang tepat juga bukan langkah pertama yang paling akuntabel."
         },
         {
             "uid": "TWK-HC2-006",
@@ -790,7 +790,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Grasi merupakan kewenangan Presiden dengan memperhatikan pertimbangan Mahkamah Agung. Pasal 14 ayat (1) UUD 1945 mengatur bahwa Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung. Hal ini berbeda dari amnesti dan abolisi yang diberikan Presiden dengan memperhatikan pertimbangan DPR. Pertimbangan MA tidak memindahkan kewenangan pemberian grasi dari Presiden."
+            "explanation": "Grasi merupakan kewenangan Presiden dengan memperhatikan pertimbangan Mahkamah Agung. Pasal 14 ayat (1) UUD 1945 mengatur bahwa Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung. Hal ini berbeda dari amnesti dan abolisi yang diberikan Presiden dengan memperhatikan pertimbangan DPR. Pertimbangan MA tidak memindahkan kewenangan pemberian grasi dari Presiden."
         },
         {
             "uid": "TWK-HC2-007",
@@ -812,7 +812,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Wakil rakyat perlu memastikan pihak yang terdampak telah dipertimbangkan sebelum mengambil keputusan yang dapat dipertanggungjawabkan. Prinsip perwakilan dalam sila keempat tidak berarti mengikuti suara terbanyak secara mekanis. Mandat perwakilan harus dijalankan dengan hikmat kebijaksanaan, pertimbangan kepentingan umum, dan tanggung jawab terhadap seluruh warga yang terdampak."
+            "explanation": "Wakil rakyat perlu memastikan pihak yang terdampak telah dipertimbangkan sebelum mengambil keputusan yang dapat dipertanggungjawabkan. Prinsip perwakilan dalam sila keempat tidak berarti mengikuti suara terbanyak secara mekanis. Mandat perwakilan harus dijalankan dengan hikmat kebijaksanaan, pertimbangan kepentingan umum, dan tanggung jawab terhadap seluruh warga yang terdampak."
         },
         {
             "uid": "TWK-HC2-008",
@@ -834,7 +834,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Pegawai perlu mengidentifikasi risiko, mengusulkan solusi yang sah dan terkelola, serta menjaga kesinambungan pelayanan melalui transisi aman. Bela negara dalam tugas sipil dapat diwujudkan dengan melindungi kepentingan publik, menjaga keandalan layanan, dan bertanggung jawab atas pengelolaan sumber daya negara. Membatasi akses saja tidak menyelesaikan risiko perangkat lunak yang tidak terkelola."
+            "explanation": "Pegawai perlu mengidentifikasi risiko, mengusulkan solusi yang sah dan terkelola, serta menjaga kesinambungan pelayanan melalui transisi aman. Bela negara dalam tugas sipil dapat diwujudkan dengan melindungi kepentingan publik, menjaga keandalan layanan, dan bertanggung jawab atas pengelolaan sumber daya negara. Membatasi akses saja tidak menyelesaikan risiko perangkat lunak yang tidak terkelola."
         },
         {
             "uid": "TWK-HC2-009",
@@ -856,7 +856,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Naskah bahasa Indonesia tetap harus digunakan sesuai ketentuan, dan perbedaan substansi perlu diselaraskan sebelum perjanjian ditetapkan. Pasal 31 ayat (1)–(2) UU 24/2009 mewajibkan penggunaan bahasa Indonesia dalam perjanjian yang melibatkan lembaga negara, instansi pemerintah, lembaga swasta Indonesia, atau warga negara Indonesia; apabila melibatkan pihak asing, perjanjian juga ditulis dalam bahasa nasional pihak asing dan/atau bahasa Inggris. Ketentuan mengenai bahasa yang digunakan jika terjadi perbedaan penafsiran perlu dirumuskan secara jelas."
+            "explanation": "Naskah bahasa Indonesia tetap harus digunakan sesuai ketentuan, dan perbedaan substansi perlu diselaraskan sebelum perjanjian ditetapkan. Pasal 31 ayat (1)–(2) UU 24/2009 mewajibkan penggunaan bahasa Indonesia dalam perjanjian yang melibatkan lembaga negara, instansi pemerintah, lembaga swasta Indonesia, atau warga negara Indonesia; apabila melibatkan pihak asing, perjanjian juga ditulis dalam bahasa nasional pihak asing dan/atau bahasa Inggris. Ketentuan mengenai bahasa yang digunakan jika terjadi perbedaan penafsiran perlu dirumuskan secara jelas."
         },
         {
             "uid": "TWK-HC2-010",
@@ -878,7 +878,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Perubahan indikator harus ditelusuri, dibandingkan dengan dasar awal, dan didokumentasikan sebelum laporan disahkan. Integritas pelaporan menuntut konsistensi metodologi, keterlacakan perubahan, dan akuntabilitas. Perubahan indikator tidak otomatis membuktikan tindak pidana, tetapi tidak boleh diterima tanpa dasar dan prosedur yang dapat diuji. Menjaga versi sebelumnya penting untuk memastikan jejak audit tetap utuh."
+            "explanation": "Perubahan indikator harus ditelusuri, dibandingkan dengan dasar awal, dan didokumentasikan sebelum laporan disahkan. Integritas pelaporan menuntut konsistensi metodologi, keterlacakan perubahan, dan akuntabilitas. Perubahan indikator tidak otomatis membuktikan tindak pidana, tetapi tidak boleh diterima tanpa dasar dan prosedur yang dapat diuji. Menjaga versi sebelumnya penting untuk memastikan jejak audit tetap utuh."
         },
         {
             "uid": "TWK-HC2-011",
@@ -900,7 +900,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: DPD memiliki kewenangan konstitusional untuk mengajukan dan ikut membahas rancangan undang-undang dalam bidang tertentu yang berkaitan dengan daerah, tetapi tidak memiliki kewenangan persetujuan akhir bersama Presiden. Pasal 22D ayat (1) dan (2) UUD 1945 mengatur kewenangan tersebut, termasuk bidang otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah. Kewenangan DPD tidak identik dengan kewenangan legislasi DPR."
+            "explanation": "DPD memiliki kewenangan konstitusional untuk mengajukan dan ikut membahas rancangan undang-undang dalam bidang tertentu yang berkaitan dengan daerah, tetapi tidak memiliki kewenangan persetujuan akhir bersama Presiden. Pasal 22D ayat (1) dan (2) UUD 1945 mengatur kewenangan tersebut, termasuk bidang otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah. Kewenangan DPD tidak identik dengan kewenangan legislasi DPR."
         },
         {
             "uid": "TWK-HC2-012",
@@ -944,7 +944,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Integrasi data harus memiliki dasar pemrosesan yang sah, tujuan yang jelas, pembatasan data sesuai kebutuhan, pengendalian akses, serta pembagian tanggung jawab yang dapat diaudit. Tujuan pelayanan publik tidak otomatis membenarkan akses tanpa batas terhadap seluruh data pribadi. Dasar materi: UU 27/2022 tentang Pelindungan Data Pribadi, khususnya prinsip pemrosesan data pribadi dan kewajiban pengendali data pribadi. Persetujuan bukan satu-satunya kemungkinan dasar pemrosesan; dasar yang digunakan harus sesuai dengan ketentuan hukum dan tujuan pemrosesan."
+            "explanation": "Integrasi data harus memiliki dasar pemrosesan yang sah, tujuan yang jelas, pembatasan data sesuai kebutuhan, pengendalian akses, serta pembagian tanggung jawab yang dapat diaudit. Tujuan pelayanan publik tidak otomatis membenarkan akses tanpa batas terhadap seluruh data pribadi. Dasar materi: UU 27/2022 tentang Pelindungan Data Pribadi, khususnya prinsip pemrosesan data pribadi dan kewajiban pengendali data pribadi. Persetujuan bukan satu-satunya kemungkinan dasar pemrosesan; dasar yang digunakan harus sesuai dengan ketentuan hukum dan tujuan pemrosesan."
         },
         {
             "uid": "TWK-HC2-014",
@@ -988,7 +988,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Kepentingan pembangunan daerah perlu dipertimbangkan bersama dampak lintas wilayah dan kepentingan nasional. Nasionalisme dalam kerangka NKRI bukan penyeragaman seluruh kebijakan daerah, tetapi memastikan kewenangan daerah dijalankan tanpa mengabaikan keterhubungan, keadilan, dan kepentingan masyarakat di wilayah lain. Koordinasi dan kajian dampak perlu dilakukan sebelum keputusan final."
+            "explanation": "Kepentingan pembangunan daerah perlu dipertimbangkan bersama dampak lintas wilayah dan kepentingan nasional. Nasionalisme dalam kerangka NKRI bukan penyeragaman seluruh kebijakan daerah, tetapi memastikan kewenangan daerah dijalankan tanpa mengabaikan keterhubungan, keadilan, dan kepentingan masyarakat di wilayah lain. Koordinasi dan kajian dampak perlu dilakukan sebelum keputusan final."
         },
         {
             "uid": "TWK-HC2-016",
@@ -1010,7 +1010,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Penilaian kebijakan tidak boleh dibatasi pada pemilik lahan yang dibebaskan apabila dampak lingkungan berpotensi mengenai masyarakat yang lebih luas. Sila kedua dan kelima Pancasila menuntut penghormatan terhadap martabat manusia dan keadilan sosial. Manfaat ekonomi harus dinilai bersama risiko sosial dan lingkungan. Partisipasi masyarakat, pencegahan dampak, serta pemulihan harus mengikuti ketentuan hukum yang berlaku."
+            "explanation": "Penilaian kebijakan tidak boleh dibatasi pada pemilik lahan yang dibebaskan apabila dampak lingkungan berpotensi mengenai masyarakat yang lebih luas. Sila kedua dan kelima Pancasila menuntut penghormatan terhadap martabat manusia dan keadilan sosial. Manfaat ekonomi harus dinilai bersama risiko sosial dan lingkungan. Partisipasi masyarakat, pencegahan dampak, serta pemulihan harus mengikuti ketentuan hukum yang berlaku."
         },
         {
             "uid": "TWK-HC2-017",
@@ -1032,7 +1032,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Komisi Yudisial menjalankan kewenangan yang berkaitan dengan kehormatan, keluhuran martabat, dan perilaku hakim, bukan bertindak sebagai pengadilan banding atau kasasi. Pasal 24B UUD 1945 mengatur kewenangan Komisi Yudisial dalam mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim. Keberatan terhadap substansi putusan harus diselesaikan melalui mekanisme upaya hukum sesuai hukum acara."
+            "explanation": "Komisi Yudisial menjalankan kewenangan yang berkaitan dengan kehormatan, keluhuran martabat, dan perilaku hakim, bukan bertindak sebagai pengadilan banding atau kasasi. Pasal 24B UUD 1945 mengatur kewenangan Komisi Yudisial dalam mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim. Keberatan terhadap substansi putusan harus diselesaikan melalui mekanisme upaya hukum sesuai hukum acara."
         },
         {
             "uid": "TWK-HC2-018",
@@ -1076,7 +1076,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Kepentingan ekonomi tidak menghapus kewajiban untuk menilai kesesuaian perjanjian dengan konstitusi dan hukum nasional serta konsekuensi kewajiban internasional. Nasionalisme tidak berarti menolak semua mekanisme internasional, tetapi memastikan komitmen dibuat secara sadar, melalui kewenangan dan prosedur yang tepat, serta tidak mengabaikan kepentingan nasional dan perlindungan hukum. Dasar materi: Pasal 11 UUD 1945 dan prinsip kedaulatan negara dalam hubungan internasional."
+            "explanation": "Kepentingan ekonomi tidak menghapus kewajiban untuk menilai kesesuaian perjanjian dengan konstitusi dan hukum nasional serta konsekuensi kewajiban internasional. Nasionalisme tidak berarti menolak semua mekanisme internasional, tetapi memastikan komitmen dibuat secara sadar, melalui kewenangan dan prosedur yang tepat, serta tidak mengabaikan kepentingan nasional dan perlindungan hukum. Dasar materi: Pasal 11 UUD 1945 dan prinsip kedaulatan negara dalam hubungan internasional."
         },
         {
             "uid": "TWK-HC2-020",
@@ -1098,7 +1098,7 @@ const QUESTION_BANK = {
                 0,
                 0
             ],
-            "explanation": "Inti jawaban: Perbaikan harus menghilangkan ambiguitas pelaku dan urutan tindakan, bukan hanya mengganti kosakata. Dalam bahasa peraturan, subjek, kewenangan, tahapan, dan hubungan antarprosedur perlu dinyatakan secara eksplisit. Rumusan yang jelas mencegah dua unit menerapkan tafsir berbeda terhadap kewajiban yang sama."
+            "explanation": "Perbaikan harus menghilangkan ambiguitas pelaku dan urutan tindakan, bukan hanya mengganti kosakata. Dalam bahasa peraturan, subjek, kewenangan, tahapan, dan hubungan antarprosedur perlu dinyatakan secara eksplisit. Rumusan yang jelas mencegah dua unit menerapkan tafsir berbeda terhadap kewajiban yang sama."
         },
         {
             "uid": "TWK-HC2-021",
@@ -1935,6 +1935,7 @@ const QUESTION_BANK = {
                 0
             ],
             "explanation": "Otonomi daerah memberikan kewenangan fiskal dalam batas yang ditetapkan peraturan perundang-undangan. Pemerintah daerah tidak dapat menciptakan pungutan wajib baru hanya berdasarkan kebijakan kepala daerah atau alasan bahwa kendaraan dari luar wilayah menggunakan jalan daerah. Pasal 23A UUD 1945 mengatur bahwa pajak dan pungutan lain yang bersifat memaksa harus diatur dengan undang-undang. Pasal 6 ayat (1) UU 1/2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah juga melarang pemerintah daerah memungut pajak di luar jenis yang telah ditentukan undang-undang. Kebijakan semacam itu berisiko melampaui kewenangan sekaligus menghambat kesatuan kegiatan ekonomi nasional."
+        },
         {
             "uid": "TWK-HC3-029",
             "subtest": "TWK",
@@ -1956,6 +1957,7 @@ const QUESTION_BANK = {
                 0
             ],
             "explanation": "Wawancara seleksi harus mengukur kompetensi yang relevan dengan tujuan seleksi, bukan kemampuan memahami idiom lokal yang tidak berkaitan dengan persyaratan. Penggunaan bahasa yang dapat dipahami seluruh peserta dan rubrik penilaian terstandar membantu menjaga validitas serta konsistensi hasil. Normalisasi nilai setelah wawancara tidak otomatis menghilangkan bias yang sudah terjadi selama proses penilaian. Memberikan tambahan waktu juga tidak menyelesaikan persoalan apabila materi yang diuji memang tidak relevan dengan kompetensi kandidat. Prinsip penggunaan Bahasa Indonesia dalam komunikasi resmi dan pelayanan administrasi publik diatur dalam Pasal 30 dan Pasal 33 UU 24/2009."
+        },
         {
             "uid": "TWK-HC3-030",
             "subtest": "TWK",
