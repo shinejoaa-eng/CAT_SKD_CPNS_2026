@@ -162,6 +162,17 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       }
     }
 
+    // ==================== STATIC QUESTION BANK ====================
+    // Bank statis 330 soal bersama untuk seluruh sesi. Pemilihan soal dilakukan acak saat runtime.
+    // Audit revisi: dua soal verbal analogi diganti menjadi penalaran induktif; rasionalisasi numerik yang keliru diperbaiki; opsi tetap diacak saat runtime.
+    // ================================================================
+    // BANK SOAL — EDIT BAGIAN INI UNTUK MENAMBAH / MENGUBAH SOAL
+    // Struktur setiap soal:
+    // uid, subtest, category, question, options, correctIndex,
+    // optionScores (khusus TKP), dan explanation.
+    // PG: correctIndex adalah indeks jawaban benar (dimulai dari 0).
+    // TKP: optionScores berisi skor untuk setiap opsi (1 sampai 5).
+    // Pastikan jumlah options dan optionScores tetap konsisten.
     const MASTER_TWK_POOL = QUESTION_BANK.TWK;
     const MASTER_TIU_POOL = QUESTION_BANK.TIU;
     const MASTER_TKP_POOL = QUESTION_BANK.TKP;
@@ -455,10 +466,10 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
 
     document.getElementById("btn-reset-history-home").addEventListener("click", () => {
       openConfirmModal({
-        title: "Reset Riwayat Soal?",
-        body: "Seluruh riwayat soal yang pernah ditampilkan akan dihapus.",
+        title: "Reset Riwayat Bank Soal?",
+        body: "Seluruh riwayat soal yang pernah ditampilkan akan dihapus. Soal akan muncul kembali dalam sesi berikutnya.",
         showStats: false,
-        confirmText: "Ya, Bersihkan Riwayat Soal",
+        confirmText: "Ya, Bersihkan Riwayat",
         confirmClass: "bg-[#2563EB] hover:bg-blue-700",
         onConfirm: () => {
           usedIdsBySubtest = { TWK: [], TIU_VERBAL: [], TKP: [] };
@@ -542,6 +553,138 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       document.getElementById("stat-unanswered-mob").textContent = unanswered;
     }
 
+    function renderRichText(container, rawText) {
+      if (!container) return;
+      const lines = String(rawText ?? "").replace(/\r\n?/g, "\n").split("\n");
+      const fragment = document.createDocumentFragment();
+      const isTableSeparator = (line) =>
+        /^\s*\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(line);
+      const splitCells = (line) => {
+        let value = line.trim();
+        if (value.startsWith("|")) value = value.slice(1);
+        if (value.endsWith("|")) value = value.slice(0, -1);
+        return value.split("|").map((cell) => cell.trim());
+      };
+
+      const appendSafeHtml = (target, html) => {
+        const template = document.createElement("template");
+        template.innerHTML = html;
+        const allowedTags = new Set([
+          "A", "B", "BR", "DIV", "EM", "G", "I", "LINE", "P", "PATH",
+          "POLYGON", "POLYLINE", "RECT", "CIRCLE", "ELLIPSE", "SPAN", "STRONG",
+          "SVG", "TEXT", "TSPAN", "U"
+        ]);
+        const allowedAttributes = new Set([
+          "class", "style", "viewBox", "width", "height", "xmlns", "x", "y",
+          "x1", "x2", "y1", "y2", "cx", "cy", "r", "rx", "ry", "d",
+          "points", "fill", "stroke", "stroke-width", "stroke-linecap",
+          "stroke-linejoin", "transform", "text-anchor", "font-size", "font-weight",
+          "dominant-baseline", "preserveAspectRatio"
+        ]);
+        const walker = document.createTreeWalker(template.content, NodeFilter.SHOW_ELEMENT);
+        const elements = [];
+        while (walker.nextNode()) elements.push(walker.currentNode);
+        elements.forEach((el) => {
+          if (!allowedTags.has(el.tagName.toUpperCase())) {
+            el.replaceWith(document.createTextNode(el.textContent || ""));
+            return;
+          }
+          [...el.attributes].forEach((attr) => {
+            const name = attr.name;
+            const value = attr.value;
+            if (!allowedAttributes.has(name) || /^on/i.test(name) || /javascript:|data:text\/html|expression\s*\(|url\s*\(/i.test(value)) {
+              el.removeAttribute(name);
+            }
+          });
+        });
+        target.appendChild(template.content.cloneNode(true));
+      };
+
+      const appendParagraph = (paragraphLines) => {
+        if (!paragraphLines.length) return;
+        const content = paragraphLines.join("\n");
+        const hasHtmlMarkup = /<\/?(?:div|span|p|br|b|strong|i|em|u|svg|g|rect|circle|path|polygon|polyline|line|text|tspan)\b/i.test(content);
+        if (hasHtmlMarkup) {
+          const block = document.createElement("div");
+          block.className = "my-2 whitespace-pre-line";
+          appendSafeHtml(block, content);
+          fragment.appendChild(block);
+        } else {
+          const p = document.createElement("p");
+          p.className = "my-2 whitespace-pre-line";
+          p.textContent = content;
+          fragment.appendChild(p);
+        }
+      };
+
+      let paragraph = [];
+      for (let i = 0; i < lines.length;) {
+        const isTable = lines[i].includes("|") && i + 1 < lines.length && isTableSeparator(lines[i + 1]);
+        if (isTable) {
+          appendParagraph(paragraph);
+          paragraph = [];
+
+          const headers = splitCells(lines[i]);
+          const separators = splitCells(lines[i + 1]);
+          const wrapper = document.createElement("div");
+          wrapper.className = "my-4 w-full overflow-x-auto rounded-xl border border-slate-200 bg-white";
+          const table = document.createElement("table");
+          table.className = "min-w-full border-collapse text-sm sm:text-base";
+          const thead = document.createElement("thead");
+          thead.className = "bg-slate-100 text-slate-800";
+          const headerRow = document.createElement("tr");
+
+          headers.forEach((header, index) => {
+            const th = document.createElement("th");
+            th.className = "border-b border-slate-200 px-4 py-3 font-bold whitespace-nowrap";
+            th.scope = "col";
+            th.textContent = header;
+            const alignment = (separators[index] || "").startsWith(":")
+              ? ((separators[index] || "").endsWith(":") ? "center" : "left")
+              : ((separators[index] || "").endsWith(":") ? "right" : "center");
+            th.style.textAlign = alignment;
+            headerRow.appendChild(th);
+          });
+          thead.appendChild(headerRow);
+          table.appendChild(thead);
+
+          const tbody = document.createElement("tbody");
+          i += 2;
+          while (i < lines.length && lines[i].includes("|") && lines[i].trim() !== "") {
+            const cells = splitCells(lines[i]);
+            const row = document.createElement("tr");
+            row.className = "odd:bg-white even:bg-slate-50";
+            headers.forEach((_, index) => {
+              const td = document.createElement("td");
+              td.className = "border-b border-slate-100 px-4 py-3 text-slate-700 whitespace-nowrap";
+              td.textContent = cells[index] ?? "";
+              const separator = separators[index] || "";
+              td.style.textAlign = separator.startsWith(":")
+                ? (separator.endsWith(":") ? "center" : "left")
+                : (separator.endsWith(":") ? "right" : "center");
+              row.appendChild(td);
+            });
+            tbody.appendChild(row);
+            i += 1;
+          }
+          table.appendChild(tbody);
+          wrapper.appendChild(table);
+          fragment.appendChild(wrapper);
+          continue;
+        }
+
+        if (lines[i].trim() === "") {
+          appendParagraph(paragraph);
+          paragraph = [];
+        } else {
+          paragraph.push(lines[i]);
+        }
+        i += 1;
+      }
+      appendParagraph(paragraph);
+      container.replaceChildren(fragment);
+    }
+
     function renderCurrentQuestion() {
       const q = state.questions[state.currentIndex];
       if (!q) return;
@@ -567,7 +710,7 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
         statusBadge.className = "text-xs sm:text-sm font-semibold px-3.5 py-1 rounded-full bg-slate-200 text-slate-700";
       }
 
-        document.getElementById("question-text").innerHTML = q.question;
+        renderRichText(document.getElementById("question-text"), q.question);
         
       const figWrapper = document.getElementById("question-figure-wrapper");
       const figEl = document.getElementById("question-figure");
@@ -917,6 +1060,7 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
       const overallBadge = document.getElementById("result-overall-badge");
       const overallDesc = document.getElementById("result-overall-desc");
 
+      // Semua nilai ambang di aplikasi adalah target latihan; aplikasi tidak menetapkan kelulusan resmi.
       const thresholdName = "target latihan proporsional";
       if (passAll) {
         overallBadge.className = "inline-flex items-center gap-2 px-4 py-2 rounded-xl font-extrabold text-base sm:text-lg bg-emerald-100 text-emerald-900 border border-emerald-300";
@@ -1117,15 +1261,18 @@ const STORAGE_KEY_USED = "cpns_2026_used_ids_v6_random_reuse";
             </div>
             ${statusBadge}
           </div>
-          <div class="text-sm sm:text-base text-slate-900 font-medium leading-relaxed">${q.question}</div>
+          <div class="review-question-content text-sm sm:text-base text-slate-900 font-medium leading-relaxed"></div>
           ${q.customSvg ? `<div class="p-4 rounded-xl bg-white border border-slate-200 flex justify-center">${q.customSvg}</div>` : ""}
           <div class="space-y-2">${optionsHtml}</div>
           ${answerReference}
           <div class="rounded-xl bg-white border border-slate-200 p-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
-            <strong class="text-[#0F294A]">Pembahasan &amp; Rasionalisasi:</strong> ${q.explanation}
+            <strong class="text-[#0F294A]">Pembahasan &amp; Rasionalisasi:</strong>
+            <div class="review-explanation-content mt-2"></div>
           </div>
         `;
         container.appendChild(card);
+        renderRichText(card.querySelector(".review-question-content"), q.question);
+        renderRichText(card.querySelector(".review-explanation-content"), q.explanation);
       });
     }
 
